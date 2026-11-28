@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-11-28",
   "cutoffAt": "2026-11-28T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-11-28T16:45:08.912Z",
   "createdAt": "2026-11-27T16:44:55.246Z",
-  "updatedAt": "2026-11-28T15:16:21.733Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-11-28T16:45:08.935Z",
+  "finalizedAt": "2026-11-28T16:45:08.935Z",
+  "status": "final",
   "news": {
     "date": "2026-11-28",
     "cutoffAt": "2026-11-28T16:00:00.000Z",
@@ -68,10 +68,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.5,
+        "score": 61.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.8,
+          "engagement": 24.5,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -103,10 +103,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.3,
+        "score": 59.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 11.5,
+          "engagement": 10.6,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -212,10 +212,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.8,
+        "score": 49.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.3,
+          "engagement": 16.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -352,10 +352,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.8,
+        "score": 43.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.8,
+          "engagement": 18.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -403,43 +403,6 @@
         "importance": "一般"
       },
       {
-        "id": "topic-0e683117190b9e37aa5d",
-        "title": "2026年全球系统重要性银行名单出炉 我国五大银行分组保持不变",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://bank.eastmoney.com/a/202611283942115525.html",
-        "summary": "日前，金融稳定理事会（FSB）公布2026年全球系统重要性银行（G-SIB）名单，共计29家机构进入名单，数量与上年保持一致。其中，工商银行、农业银行、中国银行、建设银行、交通银行等5家中资银行进入名单，与2025年保持一致。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-28T00:21:00.000Z",
-        "date": "2026-11-28",
-        "time": "08:21",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://bank.eastmoney.com/a/202611283942115525.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547156"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 42.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 17.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "海外",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
         "id": "topic-8307d10cb2a7a1346ccb",
         "title": "中信证券：AH两地上市公司数量或仍将快速提升",
         "source": "财联社",
@@ -471,6 +434,43 @@
         },
         "category": "公司",
         "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-0e683117190b9e37aa5d",
+        "title": "2026年全球系统重要性银行名单出炉 我国五大银行分组保持不变",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://bank.eastmoney.com/a/202611283942115525.html",
+        "summary": "日前，金融稳定理事会（FSB）公布2026年全球系统重要性银行（G-SIB）名单，共计29家机构进入名单，数量与上年保持一致。其中，工商银行、农业银行、中国银行、建设银行、交通银行等5家中资银行进入名单，与2025年保持一致。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-28T00:21:00.000Z",
+        "date": "2026-11-28",
+        "time": "08:21",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://bank.eastmoney.com/a/202611283942115525.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547156"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "银行"
+        ],
         "rank": 13,
         "importance": "一般"
       },
@@ -531,10 +531,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 41.5,
+        "score": 41.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -671,10 +671,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 40.5,
+        "score": 40.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -720,11 +720,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-11-28T15:16:05.481Z",
-    "collectedAt": "2026-11-28T15:16:05.481Z",
-    "latestPublishedAt": "2026-11-28T15:03:21.000Z",
-    "totalCandidates": 376,
-    "financeCandidates": 198,
+    "asOf": "2026-11-28T16:45:03.150Z",
+    "collectedAt": "2026-11-28T16:45:03.150Z",
+    "latestPublishedAt": "2026-11-28T15:55:50.000Z",
+    "totalCandidates": 379,
+    "financeCandidates": 199,
     "sources": [
       {
         "id": "cls",
@@ -732,8 +732,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 20,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -743,8 +743,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -754,7 +754,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -765,8 +765,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -782,8 +782,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-11-28T16:45:08.935Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-11-27T16:44:50.011Z"

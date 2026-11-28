@@ -1,10 +1,10 @@
 {
   "date": "2026-11-28",
   "cutoffAt": "2026-11-28T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-11-27T16:44:54.220Z",
-  "lastSavedAt": "2026-11-28T15:16:20.369Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-11-28T16:45:08.912Z",
+  "sealedAt": "2026-11-28T16:00:53.328Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 75.9,
+        "score": 75.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.6,
-          "recency": 23.4,
+          "engagement": 29.4,
+          "recency": 22,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.2,
+        "score": 59.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.6,
-          "recency": 21.2,
+          "engagement": 22.4,
+          "recency": 19.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -75,6 +75,42 @@
           "有色金属"
         ],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-055d08eb0cb3426cadba",
+        "title": "日本多家食品企业拟涨价 最高涨20%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547290",
+        "summary": "财联社11月28日电，日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-28T13:23:50.000Z",
+        "date": "2026-11-28",
+        "time": "21:23",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547290"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942397280.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 58.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.8,
+          "recency": 20.1,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -99,17 +135,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.1,
+        "score": 58.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.2,
-          "recency": 16.3,
+          "engagement": 25.3,
+          "recency": 15.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-b20f928c628fcb9add43",
@@ -133,16 +169,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.1,
+        "score": 56.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.4,
-          "recency": 10.1,
+          "recency": 9.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -167,118 +203,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.8,
+        "score": 56.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.9,
-          "recency": 5.9,
+          "recency": 5.6,
           "emphasis": 6.5
         },
         "category": "海外",
         "sectors": [],
-        "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-a868ba5f6430d0d579e9",
-        "title": "天有为：收到福田汽车多款仪表及显示屏项目定点通知",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547245",
-        "summary": "财联社11月28日电，据天有为消息，公司收到福田汽车多款仪表及显示屏项目定点通知，产品生命周期5—10年，预计2027年开始量产。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-11-28T09:11:16.000Z",
-        "date": "2026-11-28",
-        "time": "17:11",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547245"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942367655.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.6,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24,
-          "recency": 15.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-ea0890e84ed3da70c988",
-        "title": "前10个月黑龙江省货物贸易进出口总值同比增长9.7%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547214",
-        "summary": "财联社11月28日电，据哈尔滨海关统计，2026年前10个月，黑龙江省货物贸易进出口总值2830.1亿元，比去年同期增长9.7%。其中，出口877.3亿元，增长21.2%；进口1952.8亿元，增长5.2%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-11-28T05:35:54.000Z",
-        "date": "2026-11-28",
-        "time": "13:35",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547214"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942354067.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27.7,
-          "recency": 11.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-493c0c39c40a4b3c419d",
-        "title": "崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547199",
-        "summary": "财联社11月28日电，乘联分会崔东树发文称，2026年1-10月汽车生产2641万台，同比降4%，收入90589亿元增1.9%，成本80809亿元增3.2%，利润2867亿元降26%，销售利润率3.2%；其中10月的汽车生产305万台，同比降8%，销售收入10154亿元降3.3…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-11-28T04:24:18.000Z",
-        "date": "2026-11-28",
-        "time": "12:24",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547199"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942353620.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 28.3,
-          "recency": 10.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
         "importance": "关注"
       },
       {
@@ -303,16 +237,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 56.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.1,
-          "recency": 18.2,
+          "engagement": 21.8,
+          "recency": 17.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -337,83 +271,149 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.7,
+        "score": 56.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.1,
-          "recency": 18.1,
+          "engagement": 21.8,
+          "recency": 17,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "医药生物"
         ],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-5149fc4557f2d0b107dd",
+        "title": "农业农村部：加强小麦冬春田管 全力夯实明年夏粮生产基础",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611283942394789.html",
+        "summary": "记者从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开。受超强厄尔尼诺影响，今年冬季我国气温总体偏高、寒潮频次偏多，冷暖起伏大、阶段性低温雨雪冰冻风险突出，给粮食生产带来不利影响。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-28T12:43:00.000Z",
+        "date": "2026-11-28",
+        "time": "20:43",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942394789.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547277"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 56,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.5,
+          "recency": 19,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ea0890e84ed3da70c988",
+        "title": "前10个月黑龙江省货物贸易进出口总值同比增长9.7%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547214",
+        "summary": "财联社11月28日电，据哈尔滨海关统计，2026年前10个月，黑龙江省货物贸易进出口总值2830.1亿元，比去年同期增长9.7%。其中，出口877.3亿元，增长21.2%；进口1952.8亿元，增长5.2%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-28T05:35:54.000Z",
+        "date": "2026-11-28",
+        "time": "13:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547214"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942354067.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 55.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 27.7,
+          "recency": 10.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
         "rank": 10,
         "importance": "关注"
       },
       {
-        "id": "topic-055d08eb0cb3426cadba",
-        "title": "日本多家食品企业拟涨价 最高涨20%",
+        "id": "topic-a868ba5f6430d0d579e9",
+        "title": "天有为：收到福田汽车多款仪表及显示屏项目定点通知",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547290",
-        "summary": "财联社11月28日电，日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至…",
+        "sourceUrl": "https://www.cls.cn/detail/2547245",
+        "summary": "财联社11月28日电，据天有为消息，公司收到福田汽车多款仪表及显示屏项目定点通知，产品生命周期5—10年，预计2027年开始量产。",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-28T13:23:50.000Z",
+        "publishedAt": "2026-11-28T09:11:16.000Z",
         "date": "2026-11-28",
-        "time": "21:23",
+        "time": "17:11",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547290"
+            "url": "https://www.cls.cn/detail/2547245"
           },
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942397280.html"
+            "url": "http://finance.eastmoney.com/a/202611283942367655.html"
           }
         ],
         "sourceCount": 2,
-        "score": 55.6,
+        "score": 55.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.8,
-          "recency": 21.4,
+          "engagement": 23.8,
+          "recency": 14.2,
           "emphasis": 0
         },
-        "category": "海外",
-        "sectors": [
-          "食品饮料"
-        ],
+        "category": "行业",
+        "sectors": [],
         "rank": 11,
         "importance": "一般"
       },
       {
-        "id": "topic-24dba5a5e5884dc0fb73",
-        "title": "《AIGC内容生产行业自律公约》发布",
+        "id": "topic-493c0c39c40a4b3c419d",
+        "title": "崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547215",
-        "summary": "财联社11月28日电，在2026中国文化产业发展大会上，《AIGC内容生产行业自律公约》正式发布。《公约》引导市场主体在拥抱技术创新的同时，坚守价值导向，严守版权保护底线，厘清人机创作边界，防范技术滥用风险。中国民营文化产业商会会长吴建荣表示，在积极拥抱AI技术的同时，我们也需…",
+        "sourceUrl": "https://www.cls.cn/detail/2547199",
+        "summary": "财联社11月28日电，乘联分会崔东树发文称，2026年1-10月汽车生产2641万台，同比降4%，收入90589亿元增1.9%，成本80809亿元增3.2%，利润2867亿元降26%，销售利润率3.2%；其中10月的汽车生产305万台，同比降8%，销售收入10154亿元降3.3…",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-28T05:45:54.000Z",
+        "publishedAt": "2026-11-28T04:24:18.000Z",
         "date": "2026-11-28",
-        "time": "13:45",
+        "time": "12:24",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547215"
+            "url": "https://www.cls.cn/detail/2547199"
           },
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942359362.html"
+            "url": "http://finance.eastmoney.com/a/202611283942353620.html"
           }
         ],
         "sourceCount": 2,
-        "score": 54.8,
+        "score": 55.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26,
-          "recency": 11.3,
+          "engagement": 28.3,
+          "recency": 9.5,
           "emphasis": 0
         },
         "category": "行业",
@@ -443,11 +443,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.7,
+        "score": 54.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.5,
-          "recency": 4.3,
+          "recency": 4,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -458,32 +458,32 @@
         "importance": "一般"
       },
       {
-        "id": "topic-5149fc4557f2d0b107dd",
-        "title": "农业农村部：加强小麦冬春田管 全力夯实明年夏粮生产基础",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202611283942394789.html",
-        "summary": "记者从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开。受超强厄尔尼诺影响，今年冬季我国气温总体偏高、寒潮频次偏多，冷暖起伏大、阶段性低温雨雪冰冻风险突出，给粮食生产带来不利影响。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-28T12:43:00.000Z",
+        "id": "topic-24dba5a5e5884dc0fb73",
+        "title": "《AIGC内容生产行业自律公约》发布",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547215",
+        "summary": "财联社11月28日电，在2026中国文化产业发展大会上，《AIGC内容生产行业自律公约》正式发布。《公约》引导市场主体在拥抱技术创新的同时，坚守价值导向，严守版权保护底线，厘清人机创作边界，防范技术滥用风险。中国民营文化产业商会会长吴建荣表示，在积极拥抱AI技术的同时，我们也需…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-28T05:45:54.000Z",
         "date": "2026-11-28",
-        "time": "20:43",
+        "time": "13:45",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942394789.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547215"
           },
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547277"
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942359362.html"
           }
         ],
         "sourceCount": 2,
-        "score": 54.5,
+        "score": 54.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.8,
-          "recency": 20.2,
+          "engagement": 26,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "行业",
@@ -513,11 +513,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.2,
+        "score": 53.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.1,
-          "recency": 9.6,
+          "recency": 9.1,
           "emphasis": 0
         },
         "category": "行业",
@@ -547,11 +547,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.9,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.5,
-          "recency": 9.9,
+          "recency": 9.3,
           "emphasis": 0
         },
         "category": "公司",
@@ -581,11 +581,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.8,
+        "score": 53.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.2,
-          "recency": 12.1,
+          "recency": 11.4,
           "emphasis": 0
         },
         "category": "行业",
@@ -594,32 +594,32 @@
         "importance": "一般"
       },
       {
-        "id": "topic-e0fec6aac4f39fa0392b",
-        "title": "内蒙古百亿元基金投向106个项目 带动项目总投资3792.25亿元",
+        "id": "topic-020d4111031ab30459a5",
+        "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547189",
-        "summary": "财联社11月28日电，据内蒙古日报，今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作组，加强谋划储备新型政策性金融工具项目。2026年内蒙古共获得投放基金197.22亿元，比2025年增长131%。今年，内蒙古依托联审联批工作机制全面推动重大项目前期推…",
+        "sourceUrl": "https://www.cls.cn/detail/2547297",
+        "summary": "财联社11月28日电，英国海上贸易行动办公室当地时间28日称，登上也门近海一艘货船的武装人员已离开该船，船员安全。此前，英国海上贸易行动办公室发布通报称，一艘货船在也门巴尔哈夫西南约64海里处的亚丁湾海域遭武装人员劫持。据该货船船长报告，协调世界时当天6时30分（也门亚丁时间9…",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-28T03:04:55.000Z",
+        "publishedAt": "2026-11-28T14:54:06.000Z",
         "date": "2026-11-28",
-        "time": "11:04",
+        "time": "22:54",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547189"
+            "url": "https://www.cls.cn/detail/2547297"
           },
           {
             "name": "东方财富",
-            "url": "http://stock.eastmoney.com/a/202611283942344062.html"
+            "url": "http://finance.eastmoney.com/a/202611283942411059.html"
           }
         ],
         "sourceCount": 2,
-        "score": 51.4,
+        "score": 52.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.8,
-          "recency": 9.1,
+          "engagement": 12.1,
+          "recency": 22.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -628,32 +628,32 @@
         "importance": "一般"
       },
       {
-        "id": "topic-57bf380a95da96b2eb3b",
-        "title": "上海航运交易所：海岬型船运价快速上涨 干散货租金指数较大幅度上行",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547163",
-        "summary": "财联社11月28日电，据上海航运交易所，本周，国际干散货运输市场三大船型运价整体上涨，尤其海岬型船市场表现强劲，带动远东干散货租金指数较大幅度上涨。分船型来看，海岬型船太平洋市场本周发货人集中出货，船运需求迅速增加，市场可用运力收紧，运价快速涨至10月以来新高。巴拿马型船市场，…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-11-28T00:42:22.000Z",
+        "id": "topic-21a08de9f5f5a4a62011",
+        "title": "香港：吸引更多大湾区龙头企业在港设立企业财资中心",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611283942397157.html",
+        "summary": "11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，香港资本市场正是大湾区科创与先进制造业企业接轨国际资本、实现全球化布局的最佳跳板。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-28T14:11:19.000Z",
         "date": "2026-11-28",
-        "time": "08:42",
+        "time": "22:11",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547163"
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942397157.html"
           },
           {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942329155.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547291"
           }
         ],
         "sourceCount": 2,
-        "score": 50.3,
+        "score": 51.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.4,
-          "recency": 7.4,
+          "engagement": 12.7,
+          "recency": 21.5,
           "emphasis": 0
         },
         "category": "行业",
@@ -662,45 +662,45 @@
         "importance": "一般"
       },
       {
-        "id": "topic-c090ce5a46f5ef43460d",
-        "title": "北京科锐：目前公司配网业务在手订单充足",
+        "id": "topic-cfc0598feaa58d33ed4e",
+        "title": "国家能源局负责人会见世界能源理事会董事会主席",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547252",
-        "summary": "财联社11月28日电，北京科锐11月27日在机构调研时表示，今年以来公司在两网框架招标项目中标额保持稳定增长，目前公司配网业务在手订单充足。",
+        "sourceUrl": "https://www.cls.cn/detail/2547275",
+        "summary": "财联社11月28日电，据国家能源局官微消息，11月26日，中国国家能源局副局长汪剑波在青岛会见世界能源理事会董事会主席阿德南·阿敏，双方就加强中国与世界能源理事会合作等议题开展交流。",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-28T09:50:09.000Z",
+        "publishedAt": "2026-11-28T12:31:03.000Z",
         "date": "2026-11-28",
-        "time": "17:50",
+        "time": "20:31",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547252"
+            "url": "https://www.cls.cn/detail/2547275"
           },
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611283942378186.html"
+            "url": "http://finance.eastmoney.com/a/202611283942391010.html"
           }
         ],
         "sourceCount": 2,
-        "score": 50.1,
+        "score": 51.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.7,
-          "recency": 15.9,
+          "engagement": 15,
+          "recency": 18.7,
           "emphasis": 0
         },
-        "category": "公司",
+        "category": "行业",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-11-28T15:16:05.481Z",
-    "collectedAt": "2026-11-28T15:16:05.481Z",
-    "latestPublishedAt": "2026-11-28T15:03:21.000Z",
-    "totalCandidates": 376,
-    "financeCandidates": 198,
+    "asOf": "2026-11-28T16:45:03.150Z",
+    "collectedAt": "2026-11-28T16:45:03.150Z",
+    "latestPublishedAt": "2026-11-28T15:55:50.000Z",
+    "totalCandidates": 379,
+    "financeCandidates": 199,
     "sources": [
       {
         "id": "cls",
@@ -708,8 +708,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 20,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -719,8 +719,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -730,7 +730,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -741,8 +741,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-11-28T15:16:05.481Z",
-        "lastSuccessAt": "2026-11-28T15:16:05.481Z",
+        "checkedAt": "2026-11-28T16:45:03.150Z",
+        "lastSuccessAt": "2026-11-28T16:45:03.150Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -760,7 +760,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-11-28",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-11-28T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-11-28",
@@ -1795,5 +1796,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-11-28T16:00:00.000Z",
+    "completedAt": "2026-11-28T16:45:08.912Z",
+    "newsCollectedAt": "2026-11-28T16:45:03.150Z",
+    "marketCollectedAt": "2026-11-28T15:16:05.675Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

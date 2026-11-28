@@ -1,0 +1,1309 @@
+{
+  "version": 4,
+  "date": "2026-11-29",
+  "cutoffAt": "2026-11-29T16:00:00.000Z",
+  "dayEndCompletedAt": null,
+  "createdAt": "2026-11-28T16:00:57.703Z",
+  "updatedAt": "2026-11-29T15:49:18.831Z",
+  "finalizedAt": null,
+  "status": "developing",
+  "news": {
+    "date": "2026-11-29",
+    "cutoffAt": "2026-11-29T16:00:00.000Z",
+    "items": [
+      {
+        "id": "topic-05025a850747b0cb1376",
+        "title": "韩国金融业拟启动10.76万亿韩元股市稳定基金",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547483",
+        "summary": "据报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元股市稳定基金（证券市场稳定基金）出资款达成共识，并正加快基金启动准备工作。韩国股市稳定基金出资机构的投资管理委员会29日在首尔召开会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴（Capital Call），要求相关…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T10:51:59.000Z",
+        "date": "2026-11-29",
+        "time": "18:51",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547483"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942492457.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 65.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.8,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-8cad6c4d397592159798",
+        "title": "*ST瑞茂：涉嫌信息披露违法违规 被证监会立案",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547424",
+        "summary": "【*ST瑞茂：收到证监会立案告知书】财联社11月29日电，*ST瑞茂(600180.SH)公告称，公司于2026年11月29日收到证监会出具的《立案告知书》，因涉嫌信息披露违法违规，证监会决定对公司立案。立案调查期间，公司将积极配合调查工作，并严格履行信息披露义务。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T07:32:20.000Z",
+        "date": "2026-11-29",
+        "time": "15:32",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547424"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17.2,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-a13a3b457d762a6b7c4c",
+        "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组成立",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547367",
+        "summary": "财联社11月29日电，近日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T04:14:48.000Z",
+        "date": "2026-11-29",
+        "time": "12:14",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547367"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942442960.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-8d90e1972bba0d906179",
+        "title": "融资保证金比例降至80%明起施行 各证券公司已做好准备",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547423",
+        "summary": "财联社11月29日电，此前，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例由100%调低至80%，相关规则调整明起正式施行。记者了解到，目前各家证券公司已做好准备。降低融资保证金比例，有助于适度提高杠杆比例、释放融资空间、提升市场流动性，促进市场长…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T07:22:26.000Z",
+        "date": "2026-11-29",
+        "time": "15:22",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547423"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942466055.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 43.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-12c999927c2bf723c010",
+        "title": "韩国考虑将股市稳定基金规模扩大至20万亿韩元 暂不倾向全面禁止卖空",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547380",
+        "summary": "财联社11月29日电，据报道，韩国股市波动加剧，金融监管部门正讨论扩大证券市场稳定基金规模，现有10.76万亿韩元的基金可能增至最高20万亿韩元。在卖空政策方面，监管部门目前倾向于维持现行制度，而非全面禁止卖空，重点加强对非法卖空及个股交易集中度的监控。韩国监管部门认为，卖空制…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T05:00:53.000Z",
+        "date": "2026-11-29",
+        "time": "13:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547380"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://hk.eastmoney.com/a/202611293942450355.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-c9a4a64721e39502705c",
+        "title": "摩尔线程：拟5亿元至10亿元回购公司股份",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547426",
+        "summary": "财联社11月29日电，摩尔线程(688795.SH)公告称，公司拟以自有资金和/或自筹资金(包括但不限于股票回购专项贷款)通过集中竞价交易方式回购股份，回购资金总额不低于5亿元且不超过10亿元，回购价格不超过511元/股。本次回购股份拟用于员工持股计划或股权激励，回购期限为董事…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T07:33:45.000Z",
+        "date": "2026-11-29",
+        "time": "15:33",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547426"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942467632.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-e53f4b5d579aa4d467be",
+        "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942438995.html",
+        "summary": "当地时间11月27日，OpenAI在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T02:50:01.000Z",
+        "date": "2026-11-29",
+        "time": "10:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942438995.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547352"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 40.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "消费电子"
+        ],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-d31220cf80587e668d20",
+        "title": "高市早苗涉嫌违规收受企业捐款",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547334",
+        "summary": "财联社11月29日电，据日本杂志《周刊文春》电子版11月28日报道，日本首相高市早苗从同一集团下属的4家公司收受了总额达3000万日元（约合125万元人民币）的企业捐款。报道称，相关捐款涉嫌规避《政治资金规正法》规定的企业捐款上限。日本《政治资金规正法》对企业捐款设有上限。资本…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T01:47:08.000Z",
+        "date": "2026-11-29",
+        "time": "09:47",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547334"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942432375.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 40,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-532c4a6155768ccda6a9",
+        "title": "开源证券：春季躁动抢跑的国内条件已基本具备 海外风险是最大的制约",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547498",
+        "summary": "财联社11月29日电，开源证券发布研报称，复盘了历史上五次年末政策催化下的春季躁动抢跑行情，2012年、2014年抢跑成功，2008年、2018年、2023年则呈现两段式演绎。抢跑成功需要关注三个条件：政策能够直接作用于流动性或风险偏好、前期市场调整充分、外部环境及其他不利因素…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T12:01:30.000Z",
+        "date": "2026-11-29",
+        "time": "20:01",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547498"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://stock.eastmoney.com/a/202611293942502275.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 37.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-c0cc1a632bd5f1629d5d",
+        "title": "广东品胜电子股份有限公司召回部分PISEN牌移动电源",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942488969.html",
+        "summary": "据广东深圳市场监督管理局网站消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回2025年5月1日至2026年7月31日期间制造的部分PISEN牌移动电源，六款产品共计11860个。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T09:54:55.000Z",
+        "date": "2026-11-29",
+        "time": "17:54",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942488969.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547461"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 36.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-654f2f02f65b01101a62",
+        "title": "刘国中在山东调研时强调 扎实做好冬季农业生产工作",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942507771.html",
+        "summary": "中共中央政治局委员、国务院副总理刘国中11月29日到山东调研。他强调，要深入学习贯彻党的二十届五中全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述，按照党中央、国务院部署，压紧压实责任，强化工作举措，毫不放松抓好冬季农业生产工作，扎实做好“菜篮子”产品稳产保供，为经济社…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T13:07:27.000Z",
+        "date": "2026-11-29",
+        "time": "21:07",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942507771.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547508"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 36.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-be3d724a21b7ba6e1d7e",
+        "title": "湘财股份：上交所终止审核其换股吸收合并大智慧事项",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942482521.html",
+        "summary": "湘财股份(600095.SH)公告称，公司收到上交所《关于终止对湘财股份有限公司换股吸收合并上海大智慧股份有限公司并募集配套资金暨关联交易审核的决定》，上交所决定终止对公司换股吸收合并大智慧并募集配套资金暨关联交易的审核。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T08:40:42.000Z",
+        "date": "2026-11-29",
+        "time": "16:40",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942482521.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547452"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 36.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-76a11c053e220918c386",
+        "title": "万丰股份：拟2500万元至5000万元回购公司股份",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547427",
+        "summary": "财联社11月29日电，万丰股份(603172.SH)公告称，公司拟以自有资金和自筹资金通过集中竞价交易方式回购股份，回购资金总额不低于2500万元且不超过5000万元，回购价格不超过20元/股。其中，用于员工持股计划或股权激励的资金不低于1000万元且不超过2000万元；用于维…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T07:35:36.000Z",
+        "date": "2026-11-29",
+        "time": "15:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547427"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942468161.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 35.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ddc919a8b6eb8df11839",
+        "title": "赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547351",
+        "summary": "财联社11月29日电，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程11月28日开工建设。作为“十五五”时期华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T02:47:08.000Z",
+        "date": "2026-11-29",
+        "time": "10:47",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547351"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942438483.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 34.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-369a02c6eacec3e07954",
+        "title": "*ST瑞茂：收到证监会立案告知书",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942467420.html",
+        "summary": "*ST瑞茂(600180.SH)公告称，公司于2026年11月29日收到证监会出具的《立案告知书》，因涉嫌信息披露违法违规，证监会决定对公司立案。立案调查期间，公司将积极配合调查工作，并严格履行信息披露义务。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T07:32:38.000Z",
+        "date": "2026-11-29",
+        "time": "15:32",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942467420.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 33.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-905da1b7df2a92cf4d35",
+        "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547479",
+        "summary": "财联社11月29日电，利弗莫尔证券显示，合肥优艾智合机器人股份有限公司更新聆讯后资料集，意味着该公司港交所IPO通过聆讯。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T10:36:33.000Z",
+        "date": "2026-11-29",
+        "time": "18:36",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547479"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942490832.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 33.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 13.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e2fa4c869e0067f4edad",
+        "title": "德国经济学家建议将大众汽车卖给中国",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942438311.html",
+        "summary": "近日，德国基尔世界经济研究所所长莫里茨·舒拉里克在一场高级别工业会议上建议，干脆将德国大众汽车集团卖给中国。当时大众汽车集团柏林代表处负责人迈克尔·扬森正作为嘉宾在台下就座，该言论引发现场一片哗然。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T02:42:14.000Z",
+        "date": "2026-11-29",
+        "time": "10:42",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942438311.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 29.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-12a23a05017c09c698c8",
+        "title": "黄金销量暴增！水贝商户：人多到挤不进来",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611283942400914.html",
+        "summary": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-28T17:27:58.000Z",
+        "date": "2026-11-29",
+        "time": "01:27",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611283942400914.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 27.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-1f13f7f2b05bd8fa7c4a",
+        "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://bank.eastmoney.com/a/202611293942430260.html",
+        "summary": "美国联邦监管机构于当地时间周五（11月27日）晚间关闭了总部位于印第安纳州的联合忠诚银行（UnitedFidelity），这是自2024年4月以来美国最大的银行倒闭事件。联邦存款保险公司（FDIC）宣布，第一公民银行（First Citizens）已同意接管联合忠诚银行全部的存…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T01:20:52.000Z",
+        "date": "2026-11-29",
+        "time": "09:20",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://bank.eastmoney.com/a/202611293942430260.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 27.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-680dcd7c1ed3f1669f2c",
+        "title": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942426082.html",
+        "summary": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T00:35:13.000Z",
+        "date": "2026-11-29",
+        "time": "08:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942426082.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 27.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 20,
+        "importance": "一般"
+      }
+    ],
+    "asOf": "2026-11-29T15:49:00.498Z",
+    "collectedAt": "2026-11-29T15:49:00.498Z",
+    "latestPublishedAt": "2026-11-29T15:32:00.000Z",
+    "totalCandidates": 268,
+    "financeCandidates": 118,
+    "sources": [
+      {
+        "id": "cls",
+        "name": "财联社",
+        "home": "https://www.cls.cn/telegraph",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-11-29T15:49:00.498Z",
+        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
+        "count": 13,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "eastmoney",
+        "name": "东方财富",
+        "home": "https://kuaixun.eastmoney.com/",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-11-29T15:49:00.498Z",
+        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
+        "count": 100,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "wallstreet",
+        "name": "华尔街见闻",
+        "home": "https://wallstreetcn.com/live/global",
+        "kind": "快讯",
+        "status": "error",
+        "checkedAt": "2026-11-29T15:49:00.498Z",
+        "lastSuccessAt": "2026-11-24T04:41:08.064Z",
+        "count": 0,
+        "message": "fetch failed"
+      },
+      {
+        "id": "cctv",
+        "name": "央视新闻联播",
+        "home": "https://tv.cctv.com/lm/xwlb/",
+        "kind": "权威发布",
+        "status": "ok",
+        "checkedAt": "2026-11-29T15:49:00.498Z",
+        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
+        "count": 1,
+        "message": "提取标题、可用来源摘要及原文链接"
+      }
+    ],
+    "ranking": {
+      "name": "全日重要度",
+      "description": "从所选北京时间日期内全部已采集的财经标题筛选前 20：跨站覆盖 35%、源内互动分位 25%、来源重点标记 25%、宏观政策及行业影响关键词 15%。不做时效衰减，早间重要消息与晚间消息使用相同口径；跨站近似去重后保留出处。算法筛选并非人工定论，也不代表全网完整覆盖。缺少的互动信号计 0。",
+      "weights": {
+        "coverage": 35,
+        "engagement": 25,
+        "emphasis": 25,
+        "impact": 15,
+        "recency": 0
+      }
+    },
+    "status": "developing",
+    "finalizedAt": null,
+    "mode": "daily",
+    "legacy": false,
+    "coverageStart": "2026-11-28T16:45:04.300Z"
+  },
+  "close": null,
+  "closeStatus": "weekend",
+  "marketOverview": {
+    "date": "2026-11-29",
+    "collectedAt": "2026-11-29T15:49:00.568Z",
+    "markets": [
+      {
+        "id": "sh",
+        "name": "上证指数",
+        "code": "000001.SH",
+        "category": "A股",
+        "value": "3,606.49",
+        "rawValue": 3606.49,
+        "previousClose": 3476.88,
+        "change": 3.73,
+        "time": "11-27 16:14:27",
+        "asOf": "2026-11-27T08:14:27.000Z",
+        "sourceLocalTime": "20261127161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000001"
+      },
+      {
+        "id": "sz",
+        "name": "深证成指",
+        "code": "399001.SZ",
+        "category": "A股",
+        "value": "10,814.02",
+        "rawValue": 10814.02,
+        "previousClose": 10084.04,
+        "change": 7.24,
+        "time": "11-27 16:14:12",
+        "asOf": "2026-11-27T08:14:12.000Z",
+        "sourceLocalTime": "20261127161412",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399001"
+      },
+      {
+        "id": "cy",
+        "name": "创业板指",
+        "code": "399006.SZ",
+        "category": "A股",
+        "value": "2,443.96",
+        "rawValue": 2443.96,
+        "previousClose": 2189.82,
+        "change": 11.61,
+        "time": "11-27 16:14:27",
+        "asOf": "2026-11-27T08:14:27.000Z",
+        "sourceLocalTime": "20261127161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399006"
+      },
+      {
+        "id": "kc",
+        "name": "科创 50",
+        "code": "000688.SH",
+        "category": "A股",
+        "value": "1,346.25",
+        "rawValue": 1346.25,
+        "previousClose": 1169.99,
+        "change": 15.07,
+        "time": "11-27 16:14:09",
+        "asOf": "2026-11-27T08:14:09.000Z",
+        "sourceLocalTime": "20261127161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000688"
+      },
+      {
+        "id": "hk",
+        "name": "恒生指数",
+        "code": "HSI · 延迟",
+        "category": "全球",
+        "value": "22,694.77",
+        "rawValue": 22694.77,
+        "previousClose": 22226.88,
+        "change": 2.11,
+        "time": "11-27 18:30:57",
+        "asOf": "2026-11-27T10:30:57.000Z",
+        "sourceLocalTime": "2026/11/27 18:30:57",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSI"
+      },
+      {
+        "id": "sp",
+        "name": "标普 500",
+        "code": "SPX",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-11-27",
+        "expectedTradeDate": "2026-11-27",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.INX",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-11-27",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "nas",
+        "name": "纳斯达克",
+        "code": "IXIC",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-11-27",
+        "expectedTradeDate": "2026-11-27",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.IXIC",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-11-27",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "hs300",
+        "name": "沪深 300",
+        "code": "000300.SH",
+        "category": "A股",
+        "value": "4,063.06",
+        "rawValue": 4063.06,
+        "previousClose": 3900.55,
+        "change": 4.17,
+        "time": "11-27 16:14:09",
+        "asOf": "2026-11-27T08:14:09.000Z",
+        "sourceLocalTime": "20261127161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000300"
+      },
+      {
+        "id": "sz50",
+        "name": "上证 50",
+        "code": "000016.SH",
+        "category": "A股",
+        "value": "2,834.68",
+        "rawValue": 2834.68,
+        "previousClose": 2753.71,
+        "change": 2.94,
+        "time": "11-27 16:14:27",
+        "asOf": "2026-11-27T08:14:27.000Z",
+        "sourceLocalTime": "20261127161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000016"
+      },
+      {
+        "id": "zz500",
+        "name": "中证 500",
+        "code": "000905.SH",
+        "category": "A股",
+        "value": "6,313.63",
+        "rawValue": 6313.63,
+        "previousClose": 5863.34,
+        "change": 7.68,
+        "time": "11-27 16:14:09",
+        "asOf": "2026-11-27T08:14:09.000Z",
+        "sourceLocalTime": "20261127161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000905"
+      },
+      {
+        "id": "zz1000",
+        "name": "中证 1000",
+        "code": "000852.SH",
+        "category": "A股",
+        "value": "5,982.91",
+        "rawValue": 5982.91,
+        "previousClose": 5531.84,
+        "change": 8.15,
+        "time": "11-27 16:14:27",
+        "asOf": "2026-11-27T08:14:27.000Z",
+        "sourceLocalTime": "20261127161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000852"
+      },
+      {
+        "id": "bj50",
+        "name": "北证 50",
+        "code": "899050.BJ",
+        "category": "A股",
+        "value": "851.79",
+        "rawValue": 851.79,
+        "previousClose": 752.44,
+        "change": 13.2,
+        "time": "11-27 15:32:31",
+        "asOf": "2026-11-27T07:32:31.000Z",
+        "sourceLocalTime": "20261127153231",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-11-27",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/bj899050"
+      },
+      {
+        "id": "hktech",
+        "name": "恒生科技",
+        "code": "HSTECH · 延迟",
+        "category": "全球",
+        "value": "3,637.88",
+        "rawValue": 3637.88,
+        "previousClose": 3417.38,
+        "change": 6.45,
+        "time": "11-27 16:09:22",
+        "asOf": "2026-11-27T08:09:22.000Z",
+        "sourceLocalTime": "2026/11/27 16:09:22",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-11-27",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSTECH"
+      },
+      {
+        "id": "dji",
+        "name": "道琼斯",
+        "code": "DJI",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-11-27",
+        "expectedTradeDate": "2026-11-27",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.DJI",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-11-27",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "oil",
+        "name": "布伦特原油",
+        "code": "USD / 桶 · 期货",
+        "category": "商品汇率",
+        "value": "90.70",
+        "rawValue": 90.7,
+        "change": -1.06,
+        "time": "03:59:58",
+        "asOf": "2026-11-27T19:59:58.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-11-28",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-28",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_OIL"
+      },
+      {
+        "id": "gold",
+        "name": "纽约黄金",
+        "code": "USD / 盎司 · 期货",
+        "category": "商品汇率",
+        "value": "3,684.27",
+        "rawValue": 3684.27,
+        "change": 3.36,
+        "time": "03:44:58",
+        "asOf": "2026-11-27T19:44:58.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-11-28",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-28",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_GC"
+      },
+      {
+        "id": "copper",
+        "name": "LME 铜",
+        "code": "USD / 吨",
+        "category": "商品汇率",
+        "value": "12,295.80",
+        "rawValue": 12295.8,
+        "change": 0.37,
+        "time": "02:59:55",
+        "asOf": "2026-11-27T18:59:55.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-11-28",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-28",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_CAD"
+      },
+      {
+        "id": "nk",
+        "name": "日经 225",
+        "code": "N225",
+        "category": "全球",
+        "value": "58,711.11",
+        "change": 2.11,
+        "time": "14:30:00",
+        "asOf": "2026-11-27T06:30:00.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-11-27",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-27",
+        "group": "亚太",
+        "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+      },
+      {
+        "id": "fx",
+        "name": "美元 / 离岸人民币",
+        "code": "USD / CNH",
+        "category": "商品汇率",
+        "value": "6.6551",
+        "change": -0.09,
+        "time": "05:59:00",
+        "asOf": "2026-11-27T21:59:00.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-11-28",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-11-28",
+        "group": "汇率",
+        "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+      },
+      {
+        "id": "bond",
+        "name": "中国 10Y 国债",
+        "code": "到期收益率 · 日度",
+        "category": "商品汇率",
+        "value": "1.5972%",
+        "rawValue": 1.5972,
+        "change": 0.006,
+        "time": "11-27 · 日度",
+        "asOf": null,
+        "quoteDate": "2026-11-27",
+        "frequency": "daily",
+        "source": "东方财富",
+        "status": "daily",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "日度 · 2026-11-27",
+        "group": "利率",
+        "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+      }
+    ],
+    "sources": [
+      {
+        "id": "quotes",
+        "name": "腾讯财经",
+        "status": "ok",
+        "lastSuccessAt": "2026-11-29T15:49:00.568Z"
+      },
+      {
+        "id": "trends",
+        "name": "腾讯财经分钟线",
+        "status": "ok",
+        "lastSuccessAt": "2026-11-29T15:49:00.568Z"
+      },
+      {
+        "id": "extra",
+        "name": "东方财富跨市场",
+        "status": "ok",
+        "lastSuccessAt": "2026-11-29T15:49:00.568Z"
+      },
+      {
+        "id": "intraday",
+        "name": "东方财富分时",
+        "status": "error",
+        "lastSuccessAt": "2026-11-29T15:06:21.437Z",
+        "message": "fetch failed"
+      },
+      {
+        "id": "candles",
+        "name": "东方财富日 K",
+        "status": "error",
+        "lastSuccessAt": "2026-11-29T14:21:35.536Z",
+        "message": "fetch failed"
+      },
+      {
+        "id": "sectors",
+        "name": "东方财富板块",
+        "status": "ok",
+        "lastSuccessAt": "2026-11-29T15:49:00.568Z"
+      },
+      {
+        "id": "up",
+        "name": "东方财富涨停池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "down",
+        "name": "东方财富跌停池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "broken",
+        "name": "东方财富炸板池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "bond",
+        "name": "东方财富国债收益率",
+        "status": "ok",
+        "lastSuccessAt": "2026-11-29T15:49:00.568Z"
+      },
+      {
+        "id": "breadth",
+        "name": "东方财富全 A 股情绪",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "有效当日报价不足，未计算情绪指标"
+      },
+      {
+        "id": "overnight",
+        "name": "腾讯财经 · 隔夜日 K 收盘",
+        "status": "waiting",
+        "lastSuccessAt": null
+      }
+    ],
+    "overnight": {
+      "policy": "previous-us-session-close",
+      "aShareDate": "2026-11-29",
+      "usTradeDate": "2026-11-27",
+      "status": "waiting",
+      "lockedAt": null
+    },
+    "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
+  },
+  "closeMessage": "周末无 A 股收盘记录",
+  "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
+}
