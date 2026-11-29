@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "up": 4958,
+  "down": 525,
+  "flat": 95,
+  "moneyEffect": 3.02,
+  "temperature": 88.9,
+  "sampleCount": 5578,
+  "totalListed": 5931,
+  "excludedCount": 353,
+  "complete": true,
+  "asOf": "2026-11-30T08:12:01.000Z",
+  "oldestQuoteAt": "2026-11-30T07:33:41.000Z",
+  "collectedAt": "2026-11-30T13:51:40.355Z",
+  "collectionStartedAt": "2026-11-30T13:51:29.848Z",
+  "isCloseSample": true,
+  "source": {
+    "name": "东方财富 · 全 A 股行情",
+    "url": "https://quote.eastmoney.com/center/gridlist.html#hs_a_board"
+  },
+  "scope": "沪深京 A 股当日有成交且报价有效的股票；剔除停牌、无有效报价与非当日行情",
+  "method": "日涨跌幅中位数；市场温度 = 上涨家数 / 有效成交家数 × 100",
+  "finalizedAt": "2026-11-30T13:51:40.355Z"
+}

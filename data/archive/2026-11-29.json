@@ -1,10 +1,10 @@
 {
   "date": "2026-11-29",
   "cutoffAt": "2026-11-29T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-11-28T16:00:57.689Z",
-  "lastSavedAt": "2026-11-29T15:49:18.487Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-11-29T16:29:14.599Z",
+  "sealedAt": "2026-11-29T16:29:10.884Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 69.2,
+        "score": 68.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.6,
-          "recency": 16.6,
+          "recency": 16.3,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -63,16 +63,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.7,
+        "score": 57.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.9,
-          "recency": 12.4,
+          "recency": 12.2,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-04248f6fc7134f08800a",
+        "title": "欧佩克+：关于所需石油产量水平的决定将于2027年6月或更早做出",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547533",
+        "summary": "财联社11月29日电，欧佩克+称，关于所需石油产量水平的决定将于2027年6月或更早做出。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T15:44:54.000Z",
+        "date": "2026-11-29",
+        "time": "23:44",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547533"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942533377.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 57.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15.5,
+          "recency": 24.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -97,17 +131,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.9,
+        "score": 56.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.4,
-          "recency": 20,
+          "engagement": 19.7,
+          "recency": 19.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-532c4a6155768ccda6a9",
@@ -134,13 +168,13 @@
         "score": 56.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.8,
-          "recency": 18.2,
+          "engagement": 21,
+          "recency": 18,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -165,16 +199,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 55.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.8,
-          "recency": 12.6,
+          "engagement": 25.9,
+          "recency": 12.4,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -202,45 +236,11 @@
         "score": 53.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.3,
-          "recency": 10.2,
+          "engagement": 26.4,
+          "recency": 10,
           "emphasis": 0
         },
         "category": "海外",
-        "sectors": [],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-c0cc1a632bd5f1629d5d",
-        "title": "广东品胜电子股份有限公司召回部分PISEN牌移动电源",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202611293942488969.html",
-        "summary": "据广东深圳市场监督管理局网站消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回2025年5月1日至2026年7月31日期间制造的部分PISEN牌移动电源，六款产品共计11860个。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-29T09:54:55.000Z",
-        "date": "2026-11-29",
-        "time": "17:54",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942488969.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547461"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 52.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 19.7,
-          "recency": 15.3,
-          "emphasis": 0
-        },
-        "category": "公司",
         "sectors": [],
         "rank": 7,
         "importance": "关注"
@@ -270,8 +270,8 @@
         "score": 52.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.3,
-          "recency": 9.5,
+          "engagement": 25.5,
+          "recency": 9.4,
           "emphasis": 0
         },
         "category": "行业",
@@ -303,11 +303,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.3,
+        "score": 50.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.4,
-          "recency": 8.5,
+          "engagement": 24.5,
+          "recency": 8.3,
           "emphasis": 0
         },
         "category": "行业",
@@ -318,32 +318,32 @@
         "importance": "关注"
       },
       {
-        "id": "topic-be3d724a21b7ba6e1d7e",
-        "title": "湘财股份：上交所终止审核其换股吸收合并大智慧事项",
+        "id": "topic-c0cc1a632bd5f1629d5d",
+        "title": "广东品胜电子股份有限公司召回部分PISEN牌移动电源",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202611293942482521.html",
-        "summary": "湘财股份(600095.SH)公告称，公司收到上交所《关于终止对湘财股份有限公司换股吸收合并上海大智慧股份有限公司并募集配套资金暨关联交易审核的决定》，上交所决定终止对公司换股吸收合并大智慧并募集配套资金暨关联交易的审核。",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942488969.html",
+        "summary": "据广东深圳市场监督管理局网站消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回2025年5月1日至2026年7月31日期间制造的部分PISEN牌移动电源，六款产品共计11860个。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-11-29T08:40:42.000Z",
+        "publishedAt": "2026-11-29T09:54:55.000Z",
         "date": "2026-11-29",
-        "time": "16:40",
+        "time": "17:54",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942482521.html"
+            "url": "http://finance.eastmoney.com/a/202611293942488969.html"
           },
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547452"
+            "url": "https://www.cls.cn/detail/2547461"
           }
         ],
         "sourceCount": 2,
-        "score": 50,
+        "score": 48.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.8,
-          "recency": 13.8,
+          "engagement": 16.4,
+          "recency": 15.1,
           "emphasis": 0
         },
         "category": "公司",
@@ -352,35 +352,31 @@
         "importance": "关注"
       },
       {
-        "id": "topic-905da1b7df2a92cf4d35",
-        "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+        "id": "topic-f2f2a34a9696262c05e0",
+        "title": "下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547479",
-        "summary": "财联社11月29日电，利弗莫尔证券显示，合肥优艾智合机器人股份有限公司更新聆讯后资料集，意味着该公司港交所IPO通过聆讯。",
+        "sourceUrl": "https://www.cls.cn/detail/2547513",
+        "summary": "1、融资保证金比例调整自11月30日起正式实施，沪深北交易所将投资者融资买入证券的最低保证金比例由100%下调至80%，同时将存量合约纳入调整范围。 2、黄仁勋将于12月3日出席美国国会参议院听证会。 3、经济数据方面，中国11月官方制造业PMI，德国、意大利11月CPI将于1…",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-29T10:36:33.000Z",
+        "publishedAt": "2026-11-29T13:36:56.000Z",
         "date": "2026-11-29",
-        "time": "18:36",
+        "time": "21:36",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547479"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942490832.html"
+            "url": "https://www.cls.cn/detail/2547513"
           }
         ],
-        "sourceCount": 2,
-        "score": 49.6,
+        "sourceCount": 1,
+        "score": 48.8,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 15.9,
-          "recency": 16.2,
-          "emphasis": 0
+          "coverage": 0,
+          "engagement": 21.8,
+          "recency": 20.5,
+          "emphasis": 6.5
         },
-        "category": "公司",
+        "category": "行业",
         "sectors": [],
         "rank": 11,
         "importance": "一般"
@@ -407,16 +403,114 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.7,
+        "score": 48.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.4,
-          "recency": 7.8,
+          "engagement": 23.6,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-be3d724a21b7ba6e1d7e",
+        "title": "湘财股份：上交所终止审核其换股吸收合并大智慧事项",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202611293942482521.html",
+        "summary": "湘财股份(600095.SH)公告称，公司收到上交所《关于终止对湘财股份有限公司换股吸收合并上海大智慧股份有限公司并募集配套资金暨关联交易审核的决定》，上交所决定终止对公司换股吸收合并大智慧并募集配套资金暨关联交易的审核。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T08:40:42.000Z",
+        "date": "2026-11-29",
+        "time": "16:40",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942482521.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547452"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 45.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.8,
+          "recency": 13.6,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-905da1b7df2a92cf4d35",
+        "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2547479",
+        "summary": "财联社11月29日电，利弗莫尔证券显示，合肥优艾智合机器人股份有限公司更新聆讯后资料集，意味着该公司港交所IPO通过聆讯。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-11-29T10:36:33.000Z",
+        "date": "2026-11-29",
+        "time": "18:36",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2547479"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202611293942490832.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 45.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 11.8,
+          "recency": 16,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-bca4619b1fe6a1656061",
+        "title": "伊朗里亚尔兑美元汇率跌至300万里亚尔兑换1美元的历史低点",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://forex.eastmoney.com/a/202611293942509179.html",
+        "summary": "据伊朗货币追踪平台Bonbast数据，伊朗里亚尔兑美元汇率跌至300万里亚尔兑换1美元的历史低点。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-11-29T13:13:14.000Z",
+        "date": "2026-11-29",
+        "time": "21:13",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "http://forex.eastmoney.com/a/202611293942509179.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 44,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.1,
+          "recency": 19.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -441,46 +535,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.9,
+        "score": 43.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.8,
-          "recency": 12.6,
+          "engagement": 13.6,
+          "recency": 12.4,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bca4619b1fe6a1656061",
-        "title": "伊朗里亚尔兑美元汇率跌至300万里亚尔兑换1美元的历史低点",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://forex.eastmoney.com/a/202611293942509179.html",
-        "summary": "据伊朗货币追踪平台Bonbast数据，伊朗里亚尔兑美元汇率跌至300万里亚尔兑换1美元的历史低点。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-29T13:13:14.000Z",
-        "date": "2026-11-29",
-        "time": "21:13",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://forex.eastmoney.com/a/202611293942509179.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 43.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.3,
-          "recency": 20.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -501,80 +565,76 @@
           }
         ],
         "sourceCount": 1,
-        "score": 43.2,
+        "score": 43.1,
         "signals": {
           "coverage": 0,
-          "engagement": 20.5,
-          "recency": 22.7,
+          "engagement": 20.7,
+          "recency": 22.4,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 15,
+        "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-ddc919a8b6eb8df11839",
-        "title": "赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元",
+        "id": "topic-c7b43f19347bf2eddb34",
+        "title": "东方财富策略陈果团队：上周五市场已开启反弹行情 市场最悲观的阶段或已过去",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547351",
-        "summary": "财联社11月29日电，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程11月28日开工建设。作为“十五五”时期华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总…",
+        "sourceUrl": "https://www.cls.cn/detail/2547509",
+        "summary": "财联社11月29日电，东方财富策略陈果团队发文称，11月27日国常会释放了强烈的稳市信号，A股市场的重要政策底或已确立。11月以来，股票回购增持再贷款、互换便利、融资保证金比例等相关政策持续加码。本次国常会直接提出加力发挥“国家队”稳市作用，优化中央汇金公司的类“平准基金”功能…",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-29T02:47:08.000Z",
+        "publishedAt": "2026-11-29T13:11:54.000Z",
         "date": "2026-11-29",
-        "time": "10:47",
+        "time": "21:11",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547351"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942438483.html"
+            "url": "https://www.cls.cn/detail/2547509"
           }
         ],
-        "sourceCount": 2,
-        "score": 42.8,
+        "sourceCount": 1,
+        "score": 40.7,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 16.9,
-          "recency": 8.4,
+          "coverage": 0,
+          "engagement": 20.9,
+          "recency": 19.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-8cad6c4d397592159798",
-        "title": "*ST瑞茂：涉嫌信息披露违法违规 被证监会立案",
+        "id": "topic-7d54d8b98b66dec28a66",
+        "title": "独家|奕境汽车将与宇树科技达成战略合作 涉终端场景融合、产品研发共创、智慧工厂改造等",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2547424",
-        "summary": "【*ST瑞茂：收到证监会立案告知书】财联社11月29日电，*ST瑞茂(600180.SH)公告称，公司于2026年11月29日收到证监会出具的《立案告知书》，因涉嫌信息披露违法违规，证监会决定对公司立案。立案调查期间，公司将积极配合调查工作，并严格履行信息披露义务。",
+        "sourceUrl": "https://www.cls.cn/detail/2547517",
+        "summary": "财联社记者今日从知情人士处获悉，奕境汽车将与宇树科技展开战略合作，双方最快下周一完成签约。据悉，合作内容覆盖“研产供销服”全生态链条，将分阶段落地终端场景融合、产品研发共创、智慧工厂改造三个板块。首先，宇树机器人将进驻奕境门店展厅，在门店场景下承担迎宾、导购、互动陪伴等职能，并…",
         "summarySource": "财联社",
-        "publishedAt": "2026-11-29T07:32:20.000Z",
+        "publishedAt": "2026-11-29T14:14:17.000Z",
         "date": "2026-11-29",
-        "time": "15:32",
+        "time": "22:14",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2547424"
+            "url": "https://www.cls.cn/detail/2547517"
           }
         ],
         "sourceCount": 1,
-        "score": 39.7,
+        "score": 39.8,
         "signals": {
           "coverage": 0,
-          "engagement": 20.6,
-          "recency": 12.5,
-          "emphasis": 6.5
+          "engagement": 18.2,
+          "recency": 21.6,
+          "emphasis": 0
         },
-        "category": "政策",
+        "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -595,71 +655,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.6,
+        "score": 39.5,
         "signals": {
           "coverage": 0,
-          "engagement": 26.8,
-          "recency": 12.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-755fe63c1ffb9e0e6179",
-        "title": "深市回购增持力度强劲 月内披露相关公告近800家次",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202611293942512829.html",
-        "summary": "今年以来，深圳证券交易所市场（以下简称“深市”）回购增持热潮不断。数据显示，年内深市公司披露回购计划542家次，回购金额上限1877.87亿元，披露重要股东增持计划232家次，增持金额上限320.22亿元。进入11月份，深市回购增持阵营持续扩容。数据显示，月内深市公司披露回购计…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-29T13:42:14.000Z",
-        "date": "2026-11-29",
-        "time": "21:42",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942512829.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 39,
-        "signals": {
-          "coverage": 0,
-          "engagement": 18,
-          "recency": 21,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-e05cb8aa78297ea3ed39",
-        "title": "市场情绪大幅回升 A股明天又要数涨停板？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202611293942453098.html",
-        "summary": "“行情总在狂热中见顶，在低沉处反转”，这一内在规律在今年6月与最新都一一清晰上演。11月27日，市场突然大涨，主要指数走出了3%~14%不等的超级行情，当天，超5300只个股上涨，多达439只个股涨停。连续超跌之后，大反攻已经来了。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-29T05:18:04.000Z",
-        "date": "2026-11-29",
-        "time": "13:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202611293942453098.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 37.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.5,
-          "recency": 10.4,
+          "engagement": 26.9,
+          "recency": 12.6,
           "emphasis": 0
         },
         "category": "行业",
@@ -668,11 +668,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-11-29T15:49:00.498Z",
-    "collectedAt": "2026-11-29T15:49:00.498Z",
-    "latestPublishedAt": "2026-11-29T15:32:00.000Z",
-    "totalCandidates": 268,
-    "financeCandidates": 118,
+    "asOf": "2026-11-29T16:29:10.886Z",
+    "collectedAt": "2026-11-29T16:29:10.886Z",
+    "latestPublishedAt": "2026-11-29T15:50:56.000Z",
+    "totalCandidates": 273,
+    "financeCandidates": 121,
     "sources": [
       {
         "id": "cls",
@@ -680,9 +680,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-29T15:49:00.498Z",
-        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
-        "count": 13,
+        "checkedAt": "2026-11-29T16:29:10.886Z",
+        "lastSuccessAt": "2026-11-29T16:29:10.886Z",
+        "count": 14,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -691,8 +691,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-29T15:49:00.498Z",
-        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
+        "checkedAt": "2026-11-29T16:29:10.886Z",
+        "lastSuccessAt": "2026-11-29T16:29:10.886Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -702,7 +702,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-11-29T15:49:00.498Z",
+        "checkedAt": "2026-11-29T16:29:10.886Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -713,8 +713,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-11-29T15:49:00.498Z",
-        "lastSuccessAt": "2026-11-29T15:49:00.498Z",
+        "checkedAt": "2026-11-29T16:29:10.886Z",
+        "lastSuccessAt": "2026-11-29T16:29:10.886Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -732,7 +732,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-11-29",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-11-29T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-11-29",
@@ -1769,5 +1770,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-11-29T16:00:00.000Z",
+    "completedAt": "2026-11-29T16:29:14.599Z",
+    "newsCollectedAt": "2026-11-29T16:29:10.886Z",
+    "marketCollectedAt": "2026-11-29T15:49:00.568Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
