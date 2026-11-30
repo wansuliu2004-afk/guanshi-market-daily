@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-11-30",
   "cutoffAt": "2026-11-30T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-11-30T16:43:29.908Z",
   "createdAt": "2026-11-29T16:29:14.614Z",
-  "updatedAt": "2026-11-30T15:48:32.025Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-11-30T16:43:29.934Z",
+  "finalizedAt": "2026-11-30T16:43:29.934Z",
+  "status": "final",
   "news": {
     "date": "2026-11-30",
     "cutoffAt": "2026-11-30T16:00:00.000Z",
@@ -142,7 +142,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.7,
+        "score": 59.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 18.4,
@@ -249,10 +249,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54,
+        "score": 53.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
+          "engagement": 17.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -389,10 +389,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.7,
+        "score": 49.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
+          "engagement": 17.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -713,7 +713,7 @@
         "score": 46.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 9.4,
+          "engagement": 9.5,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -724,11 +724,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-11-30T15:48:22.305Z",
-    "collectedAt": "2026-11-30T15:48:22.305Z",
-    "latestPublishedAt": "2026-11-30T15:37:08.000Z",
-    "totalCandidates": 1013,
-    "financeCandidates": 695,
+    "asOf": "2026-11-30T16:43:21.739Z",
+    "collectedAt": "2026-11-30T16:43:21.739Z",
+    "latestPublishedAt": "2026-11-30T15:56:28.000Z",
+    "totalCandidates": 1018,
+    "financeCandidates": 699,
     "sources": [
       {
         "id": "cls",
@@ -736,9 +736,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-30T15:48:22.305Z",
-        "lastSuccessAt": "2026-11-30T15:48:22.305Z",
-        "count": 5,
+        "checkedAt": "2026-11-30T16:43:21.739Z",
+        "lastSuccessAt": "2026-11-30T16:43:21.739Z",
+        "count": 4,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -747,8 +747,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-11-30T15:48:22.305Z",
-        "lastSuccessAt": "2026-11-30T15:48:22.305Z",
+        "checkedAt": "2026-11-30T16:43:21.739Z",
+        "lastSuccessAt": "2026-11-30T16:43:21.739Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -758,7 +758,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-11-30T15:48:22.305Z",
+        "checkedAt": "2026-11-30T16:43:21.739Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -769,8 +769,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-11-30T15:48:22.305Z",
-        "lastSuccessAt": "2026-11-30T15:48:22.305Z",
+        "checkedAt": "2026-11-30T16:43:21.739Z",
+        "lastSuccessAt": "2026-11-30T16:43:21.739Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -786,8 +786,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-11-30T16:43:29.934Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-11-29T16:29:12.030Z"
