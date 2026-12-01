@@ -5,8 +5,8 @@
     "home": "https://www.cls.cn/telegraph",
     "kind": "快讯",
     "status": "ok",
-    "checkedAt": "2026-12-01T15:42:44.800Z",
-    "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+    "checkedAt": "2026-12-02T15:46:25.311Z",
+    "lastSuccessAt": "2026-12-02T15:46:25.311Z",
     "count": 8,
     "message": "提取标题、可用来源摘要及原文链接"
   },
@@ -16,8 +16,8 @@
     "home": "https://kuaixun.eastmoney.com/",
     "kind": "快讯",
     "status": "ok",
-    "checkedAt": "2026-12-01T15:42:44.800Z",
-    "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+    "checkedAt": "2026-12-02T15:46:25.311Z",
+    "lastSuccessAt": "2026-12-02T15:46:25.311Z",
     "count": 100,
     "message": "提取标题、可用来源摘要及原文链接"
   },
@@ -27,7 +27,7 @@
     "home": "https://wallstreetcn.com/live/global",
     "kind": "快讯",
     "status": "error",
-    "checkedAt": "2026-12-01T15:42:44.800Z",
+    "checkedAt": "2026-12-02T15:46:25.311Z",
     "lastSuccessAt": "2026-11-24T04:41:08.064Z",
     "count": 0,
     "message": "fetch failed"
@@ -37,10 +37,10 @@
     "name": "央视新闻联播",
     "home": "https://tv.cctv.com/lm/xwlb/",
     "kind": "权威发布",
-    "status": "empty",
-    "checkedAt": "2026-12-01T15:42:44.800Z",
-    "lastSuccessAt": "2026-12-01T15:42:44.800Z",
-    "count": 0,
-    "message": "暂无带独立标题的可用条目"
+    "status": "ok",
+    "checkedAt": "2026-12-02T15:46:25.311Z",
+    "lastSuccessAt": "2026-12-02T15:46:25.311Z",
+    "count": 3,
+    "message": "提取标题、可用来源摘要及原文链接"
   }
 ]

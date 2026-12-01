@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "cutoffAt": "2026-12-01T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-11-30T16:43:29.153Z",
-  "lastSavedAt": "2026-12-01T15:43:03.146Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-01T17:30:18.683Z",
+  "sealedAt": "2026-12-01T17:30:14.330Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 75.3,
+        "score": 75.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.4,
-          "recency": 23.9,
+          "engagement": 28.6,
+          "recency": 23.3,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 73.5,
+        "score": 73,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.5,
-          "recency": 20,
+          "recency": 19.5,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -99,51 +99,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 71.4,
+        "score": 71,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.7,
-          "recency": 19.7,
+          "recency": 19.3,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
         "rank": 3,
         "importance": "重磅"
-      },
-      {
-        "id": "topic-763803814cac63d80315",
-        "title": "3连板先导基电：SOFC业务未签署正式采购订单 市场传闻内容与公司实际业务不符",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550001",
-        "summary": "财联社12月1日电，先导基电(600641.SH)公告称，公司股票连续3个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。经自查及向控股股东、实际控制人核实，不存在应披露而未披露的重大事项。公司SOFC相关业务未签署正式采购订单，市场传闻内容与公司实际业务不符。2…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-01T13:07:15.000Z",
-        "date": "2026-12-01",
-        "time": "21:07",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550001"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612013944323520.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 63.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 26.3,
-          "recency": 20.1,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 4,
-        "importance": "关注"
       },
       {
         "id": "topic-35175fce5518f6abdd3b",
@@ -167,14 +133,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.4,
+        "score": 64,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.7,
-          "recency": 24.2,
+          "engagement": 22.8,
+          "recency": 23.7,
           "emphasis": 0
         },
         "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-763803814cac63d80315",
+        "title": "3连板先导基电：SOFC业务未签署正式采购订单 市场传闻内容与公司实际业务不符",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2550001",
+        "summary": "财联社12月1日电，先导基电(600641.SH)公告称，公司股票连续3个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。经自查及向控股股东、实际控制人核实，不存在应披露而未披露的重大事项。公司SOFC相关业务未签署正式采购订单，市场传闻内容与公司实际业务不符。2…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-01T13:07:15.000Z",
+        "date": "2026-12-01",
+        "time": "21:07",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2550001"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202612013944323520.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 63.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 26.3,
+          "recency": 19.7,
+          "emphasis": 0
+        },
+        "category": "公司",
         "sectors": [],
         "rank": 5,
         "importance": "关注"
@@ -201,16 +201,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.9,
+        "score": 62.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.7,
-          "recency": 23.7,
+          "engagement": 21.8,
+          "recency": 23.1,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [],
         "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-d488aecd642f8525a56c",
+        "title": "摩根资管：美联储加息前 目前美国债券市场“好得不能再好”",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2550084",
+        "summary": "财联社12月1日电，摩根资产管理的Bob Michele表示，美国债券市场“目前近乎完美”，10年期美国国债收益率在5%左右，加上一批高评级公司债发行，可能有助于投资者抵御美联储未来两到三次预期加息带来的影响。Michele周二表示，展望明年，经济衰退风险仍然较低，并指出美国及…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-01T15:35:01.000Z",
+        "date": "2026-12-01",
+        "time": "23:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2550084"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://forex.eastmoney.com/a/202612013944523137.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 61.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.9,
+          "recency": 24.1,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -235,16 +269,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.6,
+        "score": 60.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
-          "recency": 23.9,
+          "engagement": 19.9,
+          "recency": 23.4,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -269,48 +303,14 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.6,
+        "score": 56.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.6,
-          "recency": 11.4,
+          "recency": 11.2,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-29dd8e69a09eaeb77a27",
-        "title": "承德露露：拟2.5亿元至5亿元回购股份",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2549973",
-        "summary": "财联社12月1日电，承德露露(000848.SZ)公告称，公司拟以自有资金或自筹资金回购股份，回购资金总额不低于2.5亿元且不超过5亿元，回购价格不超过11.53元/股。回购股份将用于注销并减少注册资本及实施股权激励计划或员工持股计划，其中注销股份数量不低于实际回购总量的60%…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-01T12:58:05.000Z",
-        "date": "2026-12-01",
-        "time": "20:58",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2549973"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612013944313062.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.6,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 17.2,
-          "recency": 19.9,
-          "emphasis": 0
-        },
-        "category": "公司",
         "sectors": [],
         "rank": 9,
         "importance": "关注"
@@ -337,11 +337,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.6,
+        "score": 54.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.5,
-          "recency": 8.1,
+          "recency": 7.9,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -371,16 +371,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.6,
+        "score": 54.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.3,
-          "recency": 7.8,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-29dd8e69a09eaeb77a27",
+        "title": "承德露露：拟2.5亿元至5亿元回购股份",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2549973",
+        "summary": "财联社12月1日电，承德露露(000848.SZ)公告称，公司拟以自有资金或自筹资金回购股份，回购资金总额不低于2.5亿元且不超过5亿元，回购价格不超过11.53元/股。回购股份将用于注销并减少注册资本及实施股权激励计划或员工持股计划，其中注销股份数量不低于实际回购总量的60%…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-01T12:58:05.000Z",
+        "date": "2026-12-01",
+        "time": "20:58",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2549973"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202612013944313062.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.4,
+          "recency": 19.4,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -405,11 +439,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.5,
+        "score": 54.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 28,
-          "recency": 9.1,
+          "recency": 8.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -417,7 +451,7 @@
           "半导体",
           "房地产"
         ],
-        "rank": 12,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -442,16 +476,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.3,
+        "score": 54.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.2,
-          "recency": 8.1,
+          "recency": 7.9,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -476,16 +510,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.3,
+        "score": 54.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 7.8,
+          "recency": 7.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -510,18 +544,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54,
+        "score": 53.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.6,
-          "recency": 7.8,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -546,16 +580,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.7,
+        "score": 53.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.3,
-          "recency": 7.9,
+          "recency": 7.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -580,16 +614,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.5,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.5,
-          "recency": 11.5,
+          "recency": 11.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -614,18 +648,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.2,
+        "score": 52.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.2,
-          "recency": 11.5,
+          "recency": 11.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "银行"
         ],
-        "rank": 18,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -650,45 +684,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.8,
+        "score": 52.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.3,
-          "recency": 9.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bb17282804eb3158adae",
-        "title": "外资机构展望2027年中国股市：盈利驱动上行 均衡配置成共识",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2548875",
-        "summary": "财联社12月1日电，近日，高盛、摩根大通、瑞银、摩根士丹利等外资机构陆续发布2027年中国股票市场策略展望。展望来年，外资机构普遍认为，中国资产风险回报不断改善，企业盈利增长以及更合理的估值有望支撑市场结构性机会。与此同时，经历大幅调整的AI科技板块被认为已具备较高安全边际，而…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-11-30T22:16:17.000Z",
-        "date": "2026-12-01",
-        "time": "06:16",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2548875"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://stock.eastmoney.com/a/202612013943334153.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 52.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.3,
-          "recency": 5.8,
+          "recency": 8.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -697,11 +697,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-01T15:42:44.800Z",
-    "collectedAt": "2026-12-01T15:42:44.800Z",
-    "latestPublishedAt": "2026-12-01T15:38:08.000Z",
-    "totalCandidates": 912,
-    "financeCandidates": 638,
+    "asOf": "2026-12-01T17:30:14.336Z",
+    "collectedAt": "2026-12-01T17:30:14.336Z",
+    "latestPublishedAt": "2026-12-01T15:57:19.000Z",
+    "totalCandidates": 932,
+    "financeCandidates": 653,
     "sources": [
       {
         "id": "cls",
@@ -709,9 +709,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
-        "count": 8,
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -720,8 +720,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -731,7 +731,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -742,8 +742,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -761,7 +761,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-01",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-01T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-01",
@@ -4414,5 +4415,12 @@
       "status": "locked",
       "lockedAt": "2026-11-30T22:26:41.932Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-01T16:00:00.000Z",
+    "completedAt": "2026-12-01T17:30:18.683Z",
+    "newsCollectedAt": "2026-12-01T17:30:14.336Z",
+    "marketCollectedAt": "2026-12-01T15:42:44.833Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-01",
   "cutoffAt": "2026-12-01T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-01T17:30:18.683Z",
   "createdAt": "2026-11-30T16:43:29.934Z",
-  "updatedAt": "2026-12-01T15:43:04.753Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-01T17:30:18.713Z",
+  "finalizedAt": "2026-12-01T17:30:18.713Z",
+  "status": "final",
   "news": {
     "date": "2026-12-01",
     "cutoffAt": "2026-12-01T16:00:00.000Z",
@@ -36,7 +36,7 @@
         "score": 65.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.5,
+          "engagement": 24.6,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -70,10 +70,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 64.1,
+        "score": 65.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.8,
+          "engagement": 23.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -336,6 +336,41 @@
         "importance": "关注"
       },
       {
+        "id": "topic-d488aecd642f8525a56c",
+        "title": "摩根资管：美联储加息前 目前美国债券市场“好得不能再好”",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2550084",
+        "summary": "财联社12月1日电，摩根资产管理的Bob Michele表示，美国债券市场“目前近乎完美”，10年期美国国债收益率在5%左右，加上一批高评级公司债发行，可能有助于投资者抵御美联储未来两到三次预期加息带来的影响。Michele周二表示，展望明年，经济衰退风险仍然较低，并指出美国及…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-01T15:35:01.000Z",
+        "date": "2026-12-01",
+        "time": "23:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2550084"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://forex.eastmoney.com/a/202612013944523137.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
         "id": "topic-395df55c856b6a4a0aa6",
         "title": "ETF午盘：地产ETF华宝领涨4.3% 科创半导体设备ETF华泰柏瑞领跌4.82%",
         "source": "财联社",
@@ -370,8 +405,8 @@
           "半导体",
           "房地产"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-e7b893e9932a58988e11",
@@ -407,7 +442,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 11,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -442,7 +477,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -467,17 +502,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 46,
+        "score": 47.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.5,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -514,7 +549,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 14,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -549,7 +584,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -584,7 +619,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -619,7 +654,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -656,7 +691,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 18,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -691,52 +726,15 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-12a68cf26ce137ef9e04",
-        "title": "国产算力平台加快迭代 高端PCB需求有望增长",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://finance.eastmoney.com/a/202612013943330737.html",
-        "summary": "从芯片到整机，国产算力平台持续迭代。这些变化将如何传导至PCB产业链？记者采访多家产业链公司和券商分析师了解到，部分头部PCB厂商已与国内算力客户开展合作，相关订单需求持续增长。从行业整体看，海外算力仍是高端PCB需求的主要来源，国产算力正贡献新的增量。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-11-30T22:26:00.000Z",
-        "date": "2026-12-01",
-        "time": "06:26",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612013943330737.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2548878"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 43.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-01T15:42:44.800Z",
-    "collectedAt": "2026-12-01T15:42:44.800Z",
-    "latestPublishedAt": "2026-12-01T15:38:08.000Z",
-    "totalCandidates": 912,
-    "financeCandidates": 638,
+    "asOf": "2026-12-01T17:30:14.336Z",
+    "collectedAt": "2026-12-01T17:30:14.336Z",
+    "latestPublishedAt": "2026-12-01T15:57:19.000Z",
+    "totalCandidates": 932,
+    "financeCandidates": 653,
     "sources": [
       {
         "id": "cls",
@@ -744,9 +742,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
-        "count": 8,
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -755,8 +753,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -766,7 +764,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -777,8 +775,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-01T15:42:44.800Z",
-        "lastSuccessAt": "2026-12-01T15:42:44.800Z",
+        "checkedAt": "2026-12-01T17:30:14.336Z",
+        "lastSuccessAt": "2026-12-01T17:30:14.336Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -794,8 +792,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-01T17:30:18.713Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-11-30T16:43:22.907Z"
