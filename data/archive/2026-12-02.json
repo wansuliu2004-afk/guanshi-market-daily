@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "cutoffAt": "2026-12-02T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-01T17:30:18.255Z",
-  "lastSavedAt": "2026-12-02T15:46:37.925Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-02T17:38:39.385Z",
+  "sealedAt": "2026-12-02T17:38:33.378Z",
   "news": {
     "items": [
       {
@@ -33,11 +33,11 @@
           }
         ],
         "sourceCount": 3,
-        "score": 76.7,
+        "score": 76.4,
         "signals": {
           "coverage": 35,
           "engagement": 24,
-          "recency": 17.7,
+          "recency": 17.4,
           "emphasis": 0
         },
         "category": "行业",
@@ -67,17 +67,153 @@
           }
         ],
         "sourceCount": 2,
-        "score": 74,
+        "score": 73.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.7,
-          "recency": 20.3,
+          "recency": 19.9,
           "emphasis": 6.5
         },
         "category": "海外",
         "sectors": [],
         "rank": 2,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-75fcf3badaca0bc8cdde",
+        "title": "欧洲央行首席经济学家连恩：若无意外变化 在下次会议上加息将是明智之举",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2551271",
+        "summary": "财联社12月2日电，欧洲央行首席经济学家连恩表示，若无意外变化，在下次会议上加息将是明智之举。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-02T15:56:44.000Z",
+        "date": "2026-12-02",
+        "time": "23:56",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2551271"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://forex.eastmoney.com/a/202612023945797911.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 72,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.6,
+          "recency": 24.9,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-503955e6ea9e7c3b8698",
+        "title": "日元跌破160大关 交易员料日本或待美联储决策后再干预",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2551257",
+        "summary": "财联社12月2日电，日元兑美元跌破160关口，考验日本当局对日元进一步贬值的容忍程度。交易员押注，日本可能等到下周美联储公布利率决策后才会出手干预。日元一度下跌0.4%，至1美元兑161.48日元，创7月底以来最低水平，随后收窄跌幅。此前有报道称，日本财务大臣片山皋月将与美国财…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-02T15:47:11.000Z",
+        "date": "2026-12-02",
+        "time": "23:47",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2551257"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://forex.eastmoney.com/a/202612023945789666.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.3,
+          "recency": 24.6,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-793c8cadf1ba24ab4b18",
+        "title": "Citadel战术交易基金11月上涨2.3%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2551259",
+        "summary": "财联社12月2日电，Citadel战术交易基金11月上涨2.3%，今年以来累计收益率达到29.9%。股票基金11月上涨3%；Wellington Fund上涨0.1%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-02T15:51:18.000Z",
+        "date": "2026-12-02",
+        "time": "23:51",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2551259"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://fund.eastmoney.com/a/202612023945791770.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.9,
+          "recency": 24.7,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-06958afcdc449c4fc4d5",
+        "title": "全球单月平均气温或首次较工业化前高出2摄氏度",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2551260",
+        "summary": "财联社12月2日电，根据欧盟气候监测机构哥白尼气候变化服务局发布数据初步测算，今年11月可能是有记录以来首个全球平均气温较工业化前同期平均水平高出2摄氏度的月份。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-02T15:53:36.000Z",
+        "date": "2026-12-02",
+        "time": "23:53",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2551260"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202612023945793849.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 70.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.6,
+          "recency": 24.8,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
       },
       {
         "id": "topic-9dadafa234bb3aad631a",
@@ -101,19 +237,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 66.5,
+        "score": 66.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.4,
-          "recency": 20.7,
+          "engagement": 28.5,
+          "recency": 20.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 7,
+        "importance": "关注"
       },
       {
         "id": "topic-5b755e8dd96b4c5e9024",
@@ -137,16 +273,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 66.2,
+        "score": 66,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.6,
-          "recency": 14.6,
+          "recency": 14.3,
           "emphasis": 6.5
         },
         "category": "政策",
         "sectors": [],
-        "rank": 4,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -171,16 +307,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.6,
+        "score": 63.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.3,
-          "recency": 16.8,
+          "recency": 16.5,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 5,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -205,18 +341,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.1,
+        "score": 60.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.1,
-          "recency": 14.5,
+          "recency": 14.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 6,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -241,19 +377,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.5,
+        "score": 59.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.1,
-          "recency": 8.4,
+          "recency": 8.2,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 7,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-d72e9d59125a680d5812",
@@ -277,17 +413,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58,
+        "score": 57.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23,
-          "recency": 17.4,
+          "engagement": 23.2,
+          "recency": 17.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-095158a4ff269487df8d",
@@ -311,86 +447,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.7,
+        "score": 55.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21,
-          "recency": 17.2,
+          "engagement": 21.1,
+          "recency": 16.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-8b078d8d04cd19e1753a",
-        "title": "CPO概念震荡走高 光迅科技4连板",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "http://stock.eastmoney.com/a/202612023945123668.html",
-        "summary": "CPO概念震荡走高，光迅科技4连板，华工科技、光库科技、鼎通科技、德科立、长芯博创、剑桥科技跟涨。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-02T01:46:37.000Z",
-        "date": "2026-12-02",
-        "time": "09:46",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "http://stock.eastmoney.com/a/202612023945123668.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550341"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.6,
-          "recency": 7.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-fadf70d76ebb0518bc2e",
-        "title": "港股光通信股走强 汇聚科技涨近8%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550342",
-        "summary": "财联社12月2日电，截至发稿，汇聚科技(1729.HK)涨7.78%，长飞光纤光缆(06869.HK)涨6.35%，罗博特科(03757.HK)涨5.69%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-02T01:46:32.000Z",
-        "date": "2026-12-02",
-        "time": "09:46",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550342"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612023945125327.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 7.8,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 11,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -415,18 +483,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.4,
+        "score": 54.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.9,
-          "recency": 8,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [
           "人工智能"
         ],
-        "rank": 12,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -451,50 +519,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.2,
+        "score": 54,
         "signals": {
           "coverage": 17.5,
-          "engagement": 12.3,
-          "recency": 24.4,
+          "engagement": 12.5,
+          "recency": 24,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
-        "id": "topic-80911c44cdcfc5218ee2",
-        "title": "韩国将100万亿韩元以上市场稳定计划延长至明年",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550389",
-        "summary": "财联社12月2日电，据报道，韩国金融服务委员会12月2日宣布，将把价值超过100万亿韩元的市场稳定计划延长至明年，以缓解因市场利率上升而给企业再融资带来的潜在负担。扩展计划包括一项37万亿韩元债券和货币市场稳定计划，以及一项67.1万亿韩元房地产项目融资支持计划。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-02T02:17:29.000Z",
+        "id": "topic-8b078d8d04cd19e1753a",
+        "title": "CPO概念震荡走高 光迅科技4连板",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://stock.eastmoney.com/a/202612023945123668.html",
+        "summary": "CPO概念震荡走高，光迅科技4连板，华工科技、光库科技、鼎通科技、德科立、长芯博创、剑桥科技跟涨。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-02T01:46:37.000Z",
         "date": "2026-12-02",
-        "time": "10:17",
+        "time": "09:46",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550389"
+            "name": "东方财富",
+            "url": "http://stock.eastmoney.com/a/202612023945123668.html"
           },
           {
-            "name": "东方财富",
-            "url": "http://stock.eastmoney.com/a/202612023945139677.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2550341"
           }
         ],
         "sourceCount": 2,
-        "score": 54.1,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.5,
-          "recency": 8.1,
+          "engagement": 28.2,
+          "recency": 7.6,
           "emphasis": 0
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -519,50 +587,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.2,
+        "score": 53.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 24,
-          "recency": 11.7,
+          "recency": 11.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 15,
+        "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-c47d83e1531536c77197",
-        "title": "东材科技董事长唐安斌：高端碳氢树脂实现稳定交付",
+        "id": "topic-fadf70d76ebb0518bc2e",
+        "title": "港股光通信股走强 汇聚科技涨近8%",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550472",
-        "summary": "财联社12月2日电，东材科技召开2026年第三季度业绩说明会，董事长唐安斌表示，公司眉山“年产2万吨高速通信基板用电子材料项目”于今年7月开始投料试车，目前正处于试生产及产能爬坡阶段。高端碳氢树脂实现稳定交付，整体产能利用率在稳步提升之中。东材科技将根据市场需求及客户订单情况、…",
+        "sourceUrl": "https://www.cls.cn/detail/2550342",
+        "summary": "财联社12月2日电，截至发稿，汇聚科技(1729.HK)涨7.78%，长飞光纤光缆(06869.HK)涨6.35%，罗博特科(03757.HK)涨5.69%。",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-02T03:51:32.000Z",
+        "publishedAt": "2026-12-02T01:46:32.000Z",
         "date": "2026-12-02",
-        "time": "11:51",
+        "time": "09:46",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550472"
+            "url": "https://www.cls.cn/detail/2550342"
           },
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612023945203484.html"
+            "url": "http://finance.eastmoney.com/a/202612023945125327.html"
           }
         ],
         "sourceCount": 2,
         "score": 53,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.2,
-          "recency": 9.3,
+          "engagement": 27.8,
+          "recency": 7.6,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "海外",
         "sectors": [],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -587,42 +655,6 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 25.7,
-          "recency": 9.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "医药生物"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-e1d2f7cad9d7bb69b4fe",
-        "title": "博深股份：海纬机车有小批量制动盘产品交付用于CR450试验车型",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550474",
-        "summary": "财联社12月2日电，博深股份在互动平台表示，公司轨道交通装备业务主要产品包括高铁制动盘和动车组制动闸片，高铁制动盘由海纬机车子公司生产，动车组闸片由公司本部的轨道交通装备事业部生产。海纬机车有小批量制动盘产品交付用于CR450试验车型。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-02T03:54:13.000Z",
-        "date": "2026-12-02",
-        "time": "11:54",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550474"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612023945205062.html"
-          }
-        ],
-        "sourceCount": 2,
         "score": 52.6,
         "signals": {
           "coverage": 17.5,
@@ -630,85 +662,53 @@
           "recency": 9.3,
           "emphasis": 0
         },
-        "category": "公司",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-c8c60b4e4b31958d8973",
-        "title": "行云科技：下半年以来公司订单稳步交付、陆续起租 已经完成大客户多轮加价",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550627",
-        "summary": "财联社12月2日电，行云科技近日接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力及存储相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，已经完成大客户多轮加价。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-02T06:48:37.000Z",
-        "date": "2026-12-02",
-        "time": "14:48",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550627"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612023945281816.html"
-          }
+        "category": "行业",
+        "sectors": [
+          "医药生物"
         ],
-        "sourceCount": 2,
-        "score": 52.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23,
-          "recency": 11.8,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-725428dcfd8465dfc779",
-        "title": "香港交易所于旗下Core Climate完成碳信用代币化试点计划‌",
+        "id": "topic-80911c44cdcfc5218ee2",
+        "title": "韩国将100万亿韩元以上市场稳定计划延长至明年",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2550476",
-        "summary": "财联社12月2日电，香港交易所今天（星期三）宣布，已于旗下国际环境权益产品市场Core Climate成功完成碳信用代币化试点计划，采用香港交易所正在开发的代币化平台。试点计划通过两名Core Climate用户的一宗场外交易（OTC），进行代币化碳信用结算。买方为中国节能环保…",
+        "sourceUrl": "https://www.cls.cn/detail/2550389",
+        "summary": "财联社12月2日电，据报道，韩国金融服务委员会12月2日宣布，将把价值超过100万亿韩元的市场稳定计划延长至明年，以缓解因市场利率上升而给企业再融资带来的潜在负担。扩展计划包括一项37万亿韩元债券和货币市场稳定计划，以及一项67.1万亿韩元房地产项目融资支持计划。",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-02T04:02:24.000Z",
+        "publishedAt": "2026-12-02T02:17:29.000Z",
         "date": "2026-12-02",
-        "time": "12:02",
+        "time": "10:17",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2550476"
+            "url": "https://www.cls.cn/detail/2550389"
           },
           {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612023945207834.html"
+            "url": "http://stock.eastmoney.com/a/202612023945139677.html"
           }
         ],
         "sourceCount": 2,
-        "score": 52.3,
+        "score": 52.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.4,
-          "recency": 9.4,
+          "engagement": 27.1,
+          "recency": 8,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "海外",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-02T15:46:25.311Z",
-    "collectedAt": "2026-12-02T15:46:25.311Z",
-    "latestPublishedAt": "2026-12-02T15:45:23.000Z",
-    "totalCandidates": 908,
-    "financeCandidates": 615,
+    "asOf": "2026-12-02T17:38:33.387Z",
+    "collectedAt": "2026-12-02T17:38:33.387Z",
+    "latestPublishedAt": "2026-12-02T15:59:58.000Z",
+    "totalCandidates": 928,
+    "financeCandidates": 634,
     "sources": [
       {
         "id": "cls",
@@ -716,9 +716,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-02T15:46:25.311Z",
-        "lastSuccessAt": "2026-12-02T15:46:25.311Z",
-        "count": 8,
+        "checkedAt": "2026-12-02T17:38:33.387Z",
+        "lastSuccessAt": "2026-12-02T17:38:33.387Z",
+        "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -727,8 +727,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-02T15:46:25.311Z",
-        "lastSuccessAt": "2026-12-02T15:46:25.311Z",
+        "checkedAt": "2026-12-02T17:38:33.387Z",
+        "lastSuccessAt": "2026-12-02T17:38:33.387Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -738,7 +738,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-02T15:46:25.311Z",
+        "checkedAt": "2026-12-02T17:38:33.387Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -749,8 +749,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-02T15:46:25.311Z",
-        "lastSuccessAt": "2026-12-02T15:46:25.311Z",
+        "checkedAt": "2026-12-02T17:38:33.387Z",
+        "lastSuccessAt": "2026-12-02T17:38:33.387Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -768,7 +768,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-02",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-02T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-02",
@@ -4424,5 +4425,12 @@
       "status": "locked",
       "lockedAt": "2026-12-01T22:53:02.404Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-02T16:00:00.000Z",
+    "completedAt": "2026-12-02T17:38:39.385Z",
+    "newsCollectedAt": "2026-12-02T17:38:33.387Z",
+    "marketCollectedAt": "2026-12-02T15:46:25.359Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
