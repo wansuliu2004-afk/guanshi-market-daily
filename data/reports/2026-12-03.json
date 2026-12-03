@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-03",
   "cutoffAt": "2026-12-03T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-03T17:43:52.899Z",
   "createdAt": "2026-12-02T17:38:39.412Z",
-  "updatedAt": "2026-12-03T15:43:29.127Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-03T17:43:52.928Z",
+  "finalizedAt": "2026-12-03T17:43:52.928Z",
+  "status": "final",
   "news": {
     "date": "2026-12-03",
     "cutoffAt": "2026-12-03T16:00:00.000Z",
@@ -68,10 +68,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.9,
+        "score": 56.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.2,
+          "engagement": 20.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -106,7 +106,7 @@
         "score": 55,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.3,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -115,43 +115,6 @@
         "sectors": [],
         "rank": 3,
         "importance": "重磅"
-      },
-      {
-        "id": "topic-b9bf07ad3163c7fbe5c4",
-        "title": "周四你需要知道的隔夜全球要闻：道指日线七连涨，英国股指创收盘新高，黄仁勋现身英伟达GTC大会",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2551334",
-        "summary": "1、黄仁勋2日现身英伟达GTC开发者大会。强调AI技术需要加快发展，并再次强调开放AI模型的重要性。2、AMD首席技术官表示，内存供应紧张可能持续至2030年；预计2030年服务器CPU市场规模达2200亿美元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-02T22:02:32.000Z",
-        "date": "2026-12-03",
-        "time": "06:02",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2551334"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612033945844926.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 53.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.8,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 4,
-        "importance": "关注"
       },
       {
         "id": "topic-d33803ec8d96c80dacb2",
@@ -185,6 +148,43 @@
         },
         "category": "海外",
         "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b9bf07ad3163c7fbe5c4",
+        "title": "周四你需要知道的隔夜全球要闻：道指日线七连涨，英国股指创收盘新高，黄仁勋现身英伟达GTC大会",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2551334",
+        "summary": "1、黄仁勋2日现身英伟达GTC开发者大会。强调AI技术需要加快发展，并再次强调开放AI模型的重要性。2、AMD首席技术官表示，内存供应紧张可能持续至2030年；预计2030年服务器CPU市场规模达2200亿美元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-02T22:02:32.000Z",
+        "date": "2026-12-03",
+        "time": "06:02",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2551334"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202612033945844926.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.6,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
         "rank": 5,
         "importance": "关注"
       },
@@ -210,7 +210,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.5,
+        "score": 51.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 10.3,
@@ -248,10 +248,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.2,
+        "score": 50.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.7,
+          "engagement": 21.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -283,10 +283,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.3,
+        "score": 49,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.3,
+          "engagement": 24,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -320,10 +320,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.6,
+        "score": 47.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.1,
+          "engagement": 17.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -355,10 +355,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.3,
+        "score": 47.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.8,
+          "engagement": 14.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -392,10 +392,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.7,
+        "score": 45.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.7,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -430,10 +430,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.2,
+        "score": 44.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.7,
+          "engagement": 24.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -481,6 +481,41 @@
         "importance": "一般"
       },
       {
+        "id": "topic-201a0dea321f7234588a",
+        "title": "美股量子计算、网安股全线走强 Arqit Quantum涨超45%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2552466",
+        "summary": "财联社12月3日电，美股量子计算、网安股全线走强，Arqit Quantum涨超45%，SEALSQ Corp涨超37%，Quantinuum涨超14%，IonQ涨超9%；Cloudflare涨近14%，Palo Alto Networks、CrowdStrik涨超12%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-03T14:38:39.000Z",
+        "date": "2026-12-03",
+        "time": "22:38",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2552466"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://finance.eastmoney.com/a/202612033946895956.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 44.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
         "id": "topic-20f0ee04f2b077d5352d",
         "title": "OpenAI与SpaceX合作 旗下模型将登陆Grok Build",
         "source": "财联社",
@@ -502,17 +537,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.5,
+        "score": 44.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24,
+          "engagement": 23.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -537,50 +572,15 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.2,
+        "score": 43.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.7,
+          "engagement": 23.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-201a0dea321f7234588a",
-        "title": "美股量子计算、网安股全线走强 Arqit Quantum涨超45%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2552466",
-        "summary": "财联社12月3日电，美股量子计算、网安股全线走强，Arqit Quantum涨超45%，SEALSQ Corp涨超37%，Quantinuum涨超14%，IonQ涨超9%；Cloudflare涨近14%，Palo Alto Networks、CrowdStrik涨超12%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-03T14:38:39.000Z",
-        "date": "2026-12-03",
-        "time": "22:38",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2552466"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612033946895956.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 44,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 16,
         "importance": "一般"
@@ -607,10 +607,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.9,
+        "score": 43.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.4,
+          "engagement": 23.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -642,10 +642,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.8,
+        "score": 43.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.8,
+          "engagement": 18.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -679,10 +679,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.5,
+        "score": 43.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23,
+          "engagement": 22.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -714,10 +714,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.2,
+        "score": 42.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.7,
+          "engagement": 22.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -728,11 +728,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-03T15:43:07.040Z",
-    "collectedAt": "2026-12-03T15:43:07.040Z",
-    "latestPublishedAt": "2026-12-03T15:30:31.000Z",
-    "totalCandidates": 843,
-    "financeCandidates": 549,
+    "asOf": "2026-12-03T17:43:47.193Z",
+    "collectedAt": "2026-12-03T17:43:47.193Z",
+    "latestPublishedAt": "2026-12-03T15:57:42.000Z",
+    "totalCandidates": 856,
+    "financeCandidates": 558,
     "sources": [
       {
         "id": "cls",
@@ -740,9 +740,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
-        "count": 6,
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -751,8 +751,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -762,7 +762,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -773,8 +773,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -790,8 +790,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-03T17:43:52.928Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-02T17:38:34.249Z"

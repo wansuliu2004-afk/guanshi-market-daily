@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "cutoffAt": "2026-12-03T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-02T17:38:38.706Z",
-  "lastSavedAt": "2026-12-03T15:43:27.345Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-03T17:43:52.899Z",
+  "sealedAt": "2026-12-03T17:43:47.182Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 73.8,
+        "score": 73.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.7,
-          "recency": 20.1,
+          "recency": 19.7,
           "emphasis": 6.5
         },
         "category": "公司",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 68.5,
+        "score": 68.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.2,
-          "recency": 22.8,
+          "engagement": 28.8,
+          "recency": 22.3,
           "emphasis": 0
         },
         "category": "海外",
@@ -97,11 +97,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.7,
+        "score": 65.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 21.9,
-          "recency": 19.8,
+          "recency": 19.4,
           "emphasis": 6.5
         },
         "category": "公司",
@@ -131,11 +131,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.3,
+        "score": 62.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 16.8,
+          "recency": 16.4,
           "emphasis": 0
         },
         "category": "宏观",
@@ -167,11 +167,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63,
+        "score": 62.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26,
-          "recency": 19.5,
+          "engagement": 25.9,
+          "recency": 19.1,
           "emphasis": 0
         },
         "category": "行业",
@@ -201,11 +201,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.9,
+        "score": 59.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 19.1,
+          "engagement": 23.1,
+          "recency": 18.7,
           "emphasis": 0
         },
         "category": "行业",
@@ -235,11 +235,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.6,
+        "score": 58.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.9,
-          "recency": 19.2,
+          "engagement": 22.6,
+          "recency": 18.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -269,11 +269,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.7,
+        "score": 58.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
-          "recency": 24,
+          "engagement": 17.1,
+          "recency": 23.5,
           "emphasis": 0
         },
         "category": "海外",
@@ -303,11 +303,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.9,
+        "score": 57.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.6,
-          "recency": 12.8,
+          "engagement": 27.3,
+          "recency": 12.5,
           "emphasis": 0
         },
         "category": "行业",
@@ -337,11 +337,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.6,
+        "score": 56.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.2,
-          "recency": 12.8,
+          "engagement": 26.9,
+          "recency": 12.5,
           "emphasis": 0
         },
         "category": "行业",
@@ -371,11 +371,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.3,
+        "score": 56.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.8,
-          "recency": 12.9,
+          "engagement": 26.5,
+          "recency": 12.6,
           "emphasis": 0
         },
         "category": "行业",
@@ -405,11 +405,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.6,
+        "score": 55.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.1,
-          "recency": 13,
+          "engagement": 25.7,
+          "recency": 12.7,
           "emphasis": 0
         },
         "category": "政策",
@@ -439,11 +439,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.5,
+        "score": 55.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.4,
-          "recency": 10.6,
+          "engagement": 28.1,
+          "recency": 10.4,
           "emphasis": 0
         },
         "category": "行业",
@@ -473,16 +473,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 55.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.1,
-          "recency": 16.2,
+          "engagement": 21.8,
+          "recency": 15.9,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
         "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-05116827c7e14816da5a",
+        "title": "费城半导体指数涨3%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2552497",
+        "summary": "财联社12月3日电，费城半导体指数涨3%，报9916.56点。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-03T15:52:51.000Z",
+        "date": "2026-12-03",
+        "time": "23:52",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2552497"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 54.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.6,
+          "recency": 24.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -507,16 +539,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.6,
+        "score": 54,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.1,
-          "recency": 13,
+          "engagement": 23.8,
+          "recency": 12.7,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -541,16 +573,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.2,
+        "score": 53.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29.6,
-          "recency": 7,
+          "engagement": 29.2,
+          "recency": 6.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -575,18 +607,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.8,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 7.1,
+          "engagement": 28.8,
+          "recency": 6.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -611,95 +643,54 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.5,
+        "score": 53.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.2,
-          "recency": 5.3,
+          "engagement": 24.1,
+          "recency": 5.1,
           "emphasis": 6.5
         },
         "category": "海外",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-20f0ee04f2b077d5352d",
-        "title": "OpenAI与SpaceX合作 旗下模型将登陆Grok Build",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2551404",
-        "summary": "财联社12月3日电，OpenAI表示，已与SpaceX合作，将包括Astra在内的旗下模型引入Grok Build。OpenAI在X上发帖称：“我们共同取得了重要的技术进展，这将使我们能够继续在开发者每天使用的工具中提供我们的模型”。Grok Build在另一则帖子中表示，GP…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-03T00:37:41.000Z",
-        "date": "2026-12-03",
-        "time": "08:37",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2551404"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612033946096443.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 53.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 28.8,
-          "recency": 7.1,
-          "emphasis": 0
-        },
-        "category": "行业",
         "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-8f1c1ce6f769e9e61df5",
-        "title": "半导体及算力硬件港股冲高回落 中际旭创跌3%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2551736",
-        "summary": "财联社12月3日电，港股半导体及算力硬件股冲高回落，截至发稿，中际旭创(03308.HK)跌3.74%；中芯国际(00981.HK)跌1%；华虹宏力(01347.HK)跌0.1%，盘中一度涨超5%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-03T05:44:42.000Z",
+        "id": "topic-4b9549cbaeb02a86de63",
+        "title": "荷兰首相批评美国拟进一步限制阿斯麦对华出口",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "http://finance.eastmoney.com/a/202612033946925672.html",
+        "summary": "荷兰首相罗布·耶滕2日在法国巴黎表示，美国国会正酝酿出台法案，进一步限制荷兰企业阿斯麦对中国出口芯片制造设备，这一做法“极不明智”。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-03T15:18:21.000Z",
         "date": "2026-12-03",
-        "time": "13:44",
+        "time": "23:18",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2551736"
-          },
-          {
             "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612033946444777.html"
+            "url": "http://finance.eastmoney.com/a/202612033946925672.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 53.3,
+        "sourceCount": 1,
+        "score": 53,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 24.9,
-          "recency": 10.9,
+          "coverage": 0,
+          "engagement": 29.4,
+          "recency": 23.6,
           "emphasis": 0
         },
         "category": "海外",
-        "sectors": [
-          "半导体",
-          "人工智能"
-        ],
+        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-03T15:43:07.040Z",
-    "collectedAt": "2026-12-03T15:43:07.040Z",
-    "latestPublishedAt": "2026-12-03T15:30:31.000Z",
-    "totalCandidates": 843,
-    "financeCandidates": 549,
+    "asOf": "2026-12-03T17:43:47.193Z",
+    "collectedAt": "2026-12-03T17:43:47.193Z",
+    "latestPublishedAt": "2026-12-03T15:57:42.000Z",
+    "totalCandidates": 856,
+    "financeCandidates": 558,
     "sources": [
       {
         "id": "cls",
@@ -707,9 +698,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
-        "count": 6,
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -718,8 +709,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -729,7 +720,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -740,8 +731,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-03T15:43:07.040Z",
-        "lastSuccessAt": "2026-12-03T15:43:07.040Z",
+        "checkedAt": "2026-12-03T17:43:47.193Z",
+        "lastSuccessAt": "2026-12-03T17:43:47.193Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -759,7 +750,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-03",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-03T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-03",
@@ -4370,5 +4362,12 @@
       "status": "locked",
       "lockedAt": "2026-12-02T23:19:31.566Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-03T16:00:00.000Z",
+    "completedAt": "2026-12-03T17:43:52.899Z",
+    "newsCollectedAt": "2026-12-03T17:43:47.193Z",
+    "marketCollectedAt": "2026-12-03T15:43:07.093Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
