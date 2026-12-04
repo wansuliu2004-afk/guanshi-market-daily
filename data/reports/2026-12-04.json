@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-04",
   "cutoffAt": "2026-12-04T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-04T16:38:37.534Z",
   "createdAt": "2026-12-03T17:43:52.928Z",
-  "updatedAt": "2026-12-04T15:42:13.957Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-04T16:38:37.566Z",
+  "finalizedAt": "2026-12-04T16:38:37.566Z",
+  "status": "final",
   "news": {
     "date": "2026-12-04",
     "cutoffAt": "2026-12-04T16:00:00.000Z",
@@ -70,7 +70,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 72.4,
+        "score": 72.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.6,
@@ -108,7 +108,7 @@
         "score": 69.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 12
@@ -140,10 +140,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63,
+        "score": 62.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.3,
+          "engagement": 13.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -177,7 +177,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.2,
+        "score": 62.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.9,
@@ -214,10 +214,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.4,
+        "score": 61,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.1,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -227,76 +227,6 @@
           "银行"
         ],
         "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-6c7998f6b2b7d9996231",
-        "title": "美股指数期货走低 纳斯达克100指数期货跌1.05%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2552754",
-        "summary": "财联社12月4日电，美股指数期货走低，道琼斯指数期货跌0.19%，标普500指数期货跌0.53%，纳斯达克100指数期货跌1.05%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-04T02:35:05.000Z",
-        "date": "2026-12-04",
-        "time": "10:35",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2552754"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://futures.eastmoney.com/a/202612043947495581.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 61.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.4,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-89d22d9d5504e617b3ed",
-        "title": "华锐精密：拟购买江西明和通达精工有限公司100%股权切入PCB钻针领域 股票下周一复牌",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553446",
-        "summary": "财联社12月4日电，华锐精密(688059.SH)公告称，公司拟通过发行股份及支付现金方式购买江西明和通达精工有限公司100%股权并募集配套资金，初步交易价格约为7.20亿元。标的公司现有业务以PCB钻针为主，交易完成后，上市公司将快速切入PCB钻针领域。公司股票于12月7日复…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-04T11:15:00.000Z",
-        "date": "2026-12-04",
-        "time": "19:15",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553446"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612043947820514.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 60,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.2,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 8,
         "importance": "关注"
       },
       {
@@ -321,17 +251,52 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60,
+        "score": 60.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
+          "engagement": 24,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
         },
         "category": "海外",
         "sectors": [],
-        "rank": 9,
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-6c7998f6b2b7d9996231",
+        "title": "美股指数期货走低 纳斯达克100指数期货跌1.05%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2552754",
+        "summary": "财联社12月4日电，美股指数期货走低，道琼斯指数期货跌0.19%，标普500指数期货跌0.53%，纳斯达克100指数期货跌1.05%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-04T02:35:05.000Z",
+        "date": "2026-12-04",
+        "time": "10:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2552754"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://futures.eastmoney.com/a/202612043947495581.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 60.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.8,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -356,7 +321,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.9,
+        "score": 59.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.1,
@@ -365,6 +330,41 @@
           "impact": 3
         },
         "category": "行业",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-89d22d9d5504e617b3ed",
+        "title": "华锐精密：拟购买江西明和通达精工有限公司100%股权切入PCB钻针领域 股票下周一复牌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553446",
+        "summary": "财联社12月4日电，华锐精密(688059.SH)公告称，公司拟通过发行股份及支付现金方式购买江西明和通达精工有限公司100%股权并募集配套资金，初步交易价格约为7.20亿元。标的公司现有业务以PCB钻针为主，交易完成后，上市公司将快速切入PCB钻针领域。公司股票于12月7日复…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-04T11:15:00.000Z",
+        "date": "2026-12-04",
+        "time": "19:15",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553446"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612043947820514.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 59.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.7,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "公司",
         "sectors": [],
         "rank": 10,
         "importance": "关注"
@@ -391,10 +391,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.1,
+        "score": 58.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.3,
+          "engagement": 21.6,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -404,41 +404,6 @@
           "人工智能"
         ],
         "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b7c1f6a4c2d5cc5861b7",
-        "title": "创业板指跌逾1% 下跌个股近4800只",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2552763",
-        "summary": "【创业板指跌逾1%】财联社12月4日电，指数走弱，创业板指下挫跌逾1.00%，沪指跌0.56%，深成指跌0.83%，制冷剂、民爆、工业气体等板块指数跌幅居前，水产、eSIM、农业种植等板块指数涨幅居前。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-04T02:45:12.000Z",
-        "date": "2026-12-04",
-        "time": "10:45",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2552763"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://stock.eastmoney.com/a/202612043947501078.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 58,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21.3,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 12,
         "importance": "一般"
       },
       {
@@ -463,15 +428,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.7,
+        "score": 58,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.9,
+          "engagement": 21.2,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
         },
         "category": "公司",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-b7c1f6a4c2d5cc5861b7",
+        "title": "创业板指跌逾1% 下跌个股近4800只",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2552763",
+        "summary": "【创业板指跌逾1%】财联社12月4日电，指数走弱，创业板指下挫跌逾1.00%，沪指跌0.56%，深成指跌0.83%，制冷剂、民爆、工业气体等板块指数跌幅居前，水产、eSIM、农业种植等板块指数涨幅居前。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-04T02:45:12.000Z",
+        "date": "2026-12-04",
+        "time": "10:45",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2552763"
+          },
+          {
+            "name": "东方财富",
+            "url": "http://stock.eastmoney.com/a/202612043947501078.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 57.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.7,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "行业",
         "sectors": [],
         "rank": 13,
         "importance": "一般"
@@ -498,7 +498,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56,
+        "score": 55.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 19.2,
@@ -568,10 +568,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.6,
+        "score": 50,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.1,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -606,7 +606,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.7,
+        "score": 49.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 12.9,
@@ -619,6 +619,43 @@
           "人工智能"
         ],
         "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-46ae8d841a82b31a45db",
+        "title": "现货黄金日内再次转涨 此前一度跌近3%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553658",
+        "summary": "财联社12月4日电，现货黄金价格涨0.14%，报3738.53美元/盎司；现货白银价格跌0.85%，报45.51美元/盎司。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-04T15:52:44.000Z",
+        "date": "2026-12-04",
+        "time": "23:52",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553658"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612043948128776.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -643,95 +680,59 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.7,
+        "score": 49.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
+          "engagement": 16.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-99426eb5d151393b48a2",
-        "title": "国内期货主力合约多数下跌 沪锡、SC原油跌超4%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2552835",
-        "summary": "财联社12月4日电，国内期货主力合约多数下跌，沪锡、SC原油跌超4%，燃料油、氢氧化锂跌近4%，纯苯、碳酸锂、苯乙烯（EB）跌超3%，对二甲苯跌近3%。涨幅方面，焦炭、沪金涨超1%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-04T03:31:41.000Z",
-        "date": "2026-12-04",
-        "time": "11:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2552835"
-          },
-          {
-            "name": "东方财富",
-            "url": "http://finance.eastmoney.com/a/202612043947526371.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 48.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-1fc60fb0128787b6c1ef",
-        "title": "深交所本周共对138起证券异常交易行为采取了自律监管措施",
+        "id": "topic-3dc68e002322a4232eb5",
+        "title": "美股半导体板块集体重挫 SOX指数跌7% 英伟达、AMD、博通、英特尔跌幅均超过8%",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553437",
-        "summary": "财联社12月4日电，深交所本周共对138起证券异常交易行为采取了自律监管措施，涉及盘中拉抬打压、虚假申报等异常交易情形；共对4起上市公司重大事项进行核查。",
+        "sourceUrl": "https://www.cls.cn/detail/2553649",
+        "summary": "财联社12月4日电，美股半导体板块大幅下挫，费城半导体指数（SOX）跌7.03%，报9299.24点。成分股中，ARM跌10.94%，AMD跌9.02%，博通跌8.62%，英伟达跌8.47%，英特尔跌8.17%，SK海力士跌8.13%，泛林集团跌7.58%，西部数据跌7.11%…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-04T11:04:16.000Z",
+        "publishedAt": "2026-12-04T15:17:49.000Z",
         "date": "2026-12-04",
-        "time": "19:04",
+        "time": "23:17",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553437"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612043947811994.html"
+            "url": "https://www.cls.cn/detail/2553649"
           }
         ],
-        "sourceCount": 2,
-        "score": 47.9,
+        "sourceCount": 1,
+        "score": 48.6,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 18.4,
+          "coverage": 0,
+          "engagement": 24.8,
           "recency": 0,
-          "emphasis": 0,
-          "impact": 12
+          "emphasis": 16.3,
+          "impact": 7.5
         },
-        "category": "政策",
-        "sectors": [],
+        "category": "海外",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-04T15:42:00.441Z",
-    "collectedAt": "2026-12-04T15:42:00.441Z",
-    "latestPublishedAt": "2026-12-04T15:38:37.000Z",
-    "totalCandidates": 1041,
-    "financeCandidates": 680,
+    "asOf": "2026-12-04T16:38:33.569Z",
+    "collectedAt": "2026-12-04T16:38:33.569Z",
+    "latestPublishedAt": "2026-12-04T15:56:57.000Z",
+    "totalCandidates": 1046,
+    "financeCandidates": 683,
     "sources": [
       {
         "id": "cls",
@@ -739,9 +740,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-04T15:42:00.441Z",
-        "lastSuccessAt": "2026-12-04T15:42:00.441Z",
-        "count": 6,
+        "checkedAt": "2026-12-04T16:38:33.569Z",
+        "lastSuccessAt": "2026-12-04T16:38:33.569Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -750,8 +751,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-04T15:42:00.441Z",
-        "lastSuccessAt": "2026-12-04T15:42:00.441Z",
+        "checkedAt": "2026-12-04T16:38:33.569Z",
+        "lastSuccessAt": "2026-12-04T16:38:33.569Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -761,7 +762,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-04T15:42:00.441Z",
+        "checkedAt": "2026-12-04T16:38:33.569Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -772,8 +773,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-04T15:42:00.441Z",
-        "lastSuccessAt": "2026-12-04T15:42:00.441Z",
+        "checkedAt": "2026-12-04T16:38:33.569Z",
+        "lastSuccessAt": "2026-12-04T16:38:33.569Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -789,8 +790,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-04T16:38:37.566Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-03T17:43:48.213Z"
