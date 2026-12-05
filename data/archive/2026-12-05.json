@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "cutoffAt": "2026-12-05T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-04T16:38:36.733Z",
-  "lastSavedAt": "2026-12-05T15:49:22.133Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-05T16:32:25.073Z",
+  "sealedAt": "2026-12-05T16:32:18.149Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 67.5,
+        "score": 67.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 28,
-          "recency": 15.6,
+          "recency": 15.4,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -63,16 +63,52 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.2,
+        "score": 59.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.7,
-          "recency": 20,
+          "recency": 19.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-66ba401ae8c292d01730",
+        "title": "广发证券：预计2027年饮料行业全面提价概率较低",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553917",
+        "summary": "财联社12月5日电，广发证券研报认为，当前饮料行业需求偏弱、渠道竞争激烈，主流大单品经过此前多轮价格带升级，进一步提高终端零售价的空间有限。预计2027年行业全面提价概率较低，企业或更多通过产品结构升级、局部出厂价调整、采购及供应链优化、减促等方式对冲。成本传导取决于需求与竞争…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-05T12:54:55.000Z",
+        "date": "2026-12-05",
+        "time": "20:54",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553917"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948446858.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 58.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22,
+          "recency": 19.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -97,19 +133,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.7,
+        "score": 58.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.8,
-          "recency": 20.4,
+          "engagement": 20.5,
+          "recency": 20.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "新能源"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-5b57c388e84dea738279",
@@ -133,18 +169,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.5,
+        "score": 57.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 25.6,
-          "recency": 14.4,
+          "recency": 14.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -169,18 +205,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.4,
+        "score": 57.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.8,
-          "recency": 13.1,
+          "recency": 12.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -205,11 +241,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.4,
+        "score": 56.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.8,
-          "recency": 14.2,
+          "recency": 14,
           "emphasis": 0
         },
         "category": "行业",
@@ -217,7 +253,7 @@
           "人工智能",
           "有色金属"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -242,18 +278,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.3,
+        "score": 56.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.5,
-          "recency": 10.3,
+          "recency": 10.1,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [
           "银行"
         ],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -278,51 +314,15 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.2,
+        "score": 56,
         "signals": {
           "coverage": 17.5,
           "engagement": 21.3,
-          "recency": 17.5,
+          "recency": 17.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-caa544cda93447b1946c",
-        "title": "SK海力士将在日本新设AI研发中心",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612053948414298.html",
-        "summary": "据报道，韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-05T06:18:17.000Z",
-        "date": "2026-12-05",
-        "time": "14:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612053948414298.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553830"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27,
-          "recency": 11.3,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
         "rank": 9,
         "importance": "关注"
       },
@@ -348,11 +348,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 55.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.5,
-          "recency": 10.8,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "行业",
@@ -361,73 +361,39 @@
         "importance": "关注"
       },
       {
-        "id": "topic-aeff6f534b41b36ca32a",
-        "title": "字节Seed：没有分散资源去投资任何一家通用大模型公司",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553889",
-        "summary": "财联社12月5日电，字节跳动大模型研发团队Seed管理层朱文佳对外系统分享大模型技术思考和路线。算力和数据不断Scaling，是打开智能上限的必要条件。整个过程需要大量资源投入，只有把有限的资源集中，才有可能看到最大规模的Scaling带来的智能涌现。所以字节没有分散资源去投资…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-05T10:29:52.000Z",
+        "id": "topic-caa544cda93447b1946c",
+        "title": "SK海力士将在日本新设AI研发中心",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612053948414298.html",
+        "summary": "据报道，韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-05T06:18:17.000Z",
         "date": "2026-12-05",
-        "time": "18:29",
+        "time": "14:18",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553889"
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948414298.html"
           },
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612053948432681.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553830"
           }
         ],
         "sourceCount": 2,
-        "score": 55,
+        "score": 55.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.5,
-          "recency": 16,
+          "engagement": 27,
+          "recency": 11.1,
           "emphasis": 0
         },
-        "category": "公司",
+        "category": "海外",
         "sectors": [
           "人工智能"
         ],
         "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-cfe9625441c9efd7284b",
-        "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612053948435064.html",
-        "summary": "中法高级别经济财金对话中方牵头人、国务院副总理何立峰5日应约同对话法方牵头人，法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-05T10:46:10.000Z",
-        "date": "2026-12-05",
-        "time": "18:46",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612053948435064.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553893"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21,
-          "recency": 16.4,
-          "emphasis": 0
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 12,
         "importance": "一般"
       },
       {
@@ -452,16 +418,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.3,
+        "score": 54.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 26,
-          "recency": 10.8,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 13,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -486,18 +452,88 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.6,
+        "score": 53.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.5,
-          "recency": 7.5,
+          "recency": 7.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-aeff6f534b41b36ca32a",
+        "title": "字节Seed：没有分散资源去投资任何一家通用大模型公司",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553889",
+        "summary": "财联社12月5日电，字节跳动大模型研发团队Seed管理层朱文佳对外系统分享大模型技术思考和路线。算力和数据不断Scaling，是打开智能上限的必要条件。整个过程需要大量资源投入，只有把有限的资源集中，才有可能看到最大规模的Scaling带来的智能涌现。所以字节没有分散资源去投资…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-05T10:29:52.000Z",
+        "date": "2026-12-05",
+        "time": "18:29",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553889"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948432681.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 15.8,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [
+          "人工智能"
+        ],
         "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-cfe9625441c9efd7284b",
+        "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612053948435064.html",
+        "summary": "中法高级别经济财金对话中方牵头人、国务院副总理何立峰5日应约同对话法方牵头人，法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-05T10:46:10.000Z",
+        "date": "2026-12-05",
+        "time": "18:46",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948435064.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553893"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.5,
+          "recency": 16.2,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -522,16 +558,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.1,
+        "score": 53,
         "signals": {
           "coverage": 17.5,
           "engagement": 28,
-          "recency": 7.6,
+          "recency": 7.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -556,16 +592,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53,
+        "score": 52.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.7,
-          "recency": 7.8,
+          "recency": 7.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -590,48 +626,14 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.9,
+        "score": 52.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.5,
-          "recency": 10.9,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "宏观",
-        "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-12fd2511888145f58588",
-        "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553892",
-        "summary": "财联社12月5日电，华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价、AI链各有结构性亮点。配置上，短期尾部风险缓解，建议以超跌反弹思路布局，同时适度保持均衡：（1）科技内部优先关…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-05T10:41:39.000Z",
-        "date": "2026-12-05",
-        "time": "18:41",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553892"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612053948415943.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 52.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.5,
-          "recency": 16.3,
-          "emphasis": 0
-        },
-        "category": "行业",
         "sectors": [],
         "rank": 18,
         "importance": "一般"
@@ -658,11 +660,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.1,
+        "score": 51.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.5,
-          "recency": 11.1,
+          "recency": 10.9,
           "emphasis": 0
         },
         "category": "宏观",
@@ -694,11 +696,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52,
+        "score": 51.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 25.5,
-          "recency": 9,
+          "recency": 8.9,
           "emphasis": 0
         },
         "category": "海外",
@@ -707,10 +709,10 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-05T15:49:13.209Z",
-    "collectedAt": "2026-12-05T15:49:13.209Z",
-    "latestPublishedAt": "2026-12-05T15:44:53.000Z",
-    "totalCandidates": 369,
+    "asOf": "2026-12-05T16:32:18.152Z",
+    "collectedAt": "2026-12-05T16:32:18.152Z",
+    "latestPublishedAt": "2026-12-05T15:58:44.000Z",
+    "totalCandidates": 373,
     "financeCandidates": 164,
     "sources": [
       {
@@ -719,8 +721,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 17,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -730,8 +732,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -741,7 +743,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -752,8 +754,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -771,7 +773,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-05",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-05T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-05",
@@ -1806,5 +1809,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-05T16:00:00.000Z",
+    "completedAt": "2026-12-05T16:32:25.073Z",
+    "newsCollectedAt": "2026-12-05T16:32:18.152Z",
+    "marketCollectedAt": "2026-12-05T15:49:13.245Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

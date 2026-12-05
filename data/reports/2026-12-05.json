@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-05",
   "cutoffAt": "2026-12-05T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-05T16:32:25.073Z",
   "createdAt": "2026-12-04T16:38:37.566Z",
-  "updatedAt": "2026-12-05T15:49:23.122Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-05T16:32:25.111Z",
+  "finalizedAt": "2026-12-05T16:32:25.111Z",
+  "status": "final",
   "news": {
     "date": "2026-12-05",
     "cutoffAt": "2026-12-05T16:00:00.000Z",
@@ -171,10 +171,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.3,
+        "score": 47.1,
         "signals": {
           "coverage": 0,
-          "engagement": 17.1,
+          "engagement": 15.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -209,10 +209,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47,
+        "score": 45.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.5,
+          "engagement": 16.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -440,6 +440,43 @@
         "importance": "一般"
       },
       {
+        "id": "topic-66ba401ae8c292d01730",
+        "title": "广发证券：预计2027年饮料行业全面提价概率较低",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553917",
+        "summary": "财联社12月5日电，广发证券研报认为，当前饮料行业需求偏弱、渠道竞争激烈，主流大单品经过此前多轮价格带升级，进一步提高终端零售价的空间有限。预计2027年行业全面提价概率较低，企业或更多通过产品结构升级、局部出厂价调整、采购及供应链优化、减促等方式对冲。成本传导取决于需求与竞争…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-05T12:54:55.000Z",
+        "date": "2026-12-05",
+        "time": "20:54",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553917"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948446858.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 43.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
         "id": "topic-caa544cda93447b1946c",
         "title": "SK海力士将在日本新设AI研发中心",
         "source": "东方财富",
@@ -473,7 +510,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -510,7 +547,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 14,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -545,7 +582,7 @@
         },
         "category": "公司",
         "sectors": [],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -580,7 +617,44 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 16,
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-78f086b481aa150747b4",
+        "title": "比亚迪巴西工厂员工规模突破1万人 累计下线新能源车16万辆",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2553921",
+        "summary": "财联社12月5日电，比亚迪巴西工厂迎来两项纪录：工厂员工规模突破1万人，累计下线新能源汽车16万辆。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-05T13:21:17.000Z",
+        "date": "2026-12-05",
+        "time": "21:21",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2553921"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612053948447049.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "新能源"
+        ],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -617,7 +691,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -652,86 +726,14 @@
         },
         "category": "海外",
         "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-78f086b481aa150747b4",
-        "title": "比亚迪巴西工厂员工规模突破1万人 累计下线新能源车16万辆",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553921",
-        "summary": "财联社12月5日电，比亚迪巴西工厂迎来两项纪录：工厂员工规模突破1万人，累计下线新能源汽车16万辆。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-05T13:21:17.000Z",
-        "date": "2026-12-05",
-        "time": "21:21",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553921"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612053948447049.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 41.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-28ab0f41beb716c589a8",
-        "title": "《复仇者联盟5》预售票房破亿",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553919",
-        "summary": "财联社12月5日电，据网络平台实时数据，截至12月5日，影片《复仇者联盟5》预售总票房突破1亿。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-05T13:09:32.000Z",
-        "date": "2026-12-05",
-        "time": "21:09",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553919"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612053948447535.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 39.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-05T15:49:13.209Z",
-    "collectedAt": "2026-12-05T15:49:13.209Z",
-    "latestPublishedAt": "2026-12-05T15:44:53.000Z",
-    "totalCandidates": 369,
+    "asOf": "2026-12-05T16:32:18.152Z",
+    "collectedAt": "2026-12-05T16:32:18.152Z",
+    "latestPublishedAt": "2026-12-05T15:58:44.000Z",
+    "totalCandidates": 373,
     "financeCandidates": 164,
     "sources": [
       {
@@ -740,8 +742,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 17,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -751,8 +753,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -762,7 +764,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -773,8 +775,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-05T15:49:13.209Z",
-        "lastSuccessAt": "2026-12-05T15:49:13.209Z",
+        "checkedAt": "2026-12-05T16:32:18.152Z",
+        "lastSuccessAt": "2026-12-05T16:32:18.152Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -790,8 +792,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-05T16:32:25.111Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-04T16:38:34.404Z"

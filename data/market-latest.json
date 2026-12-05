@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "demo": false,
   "status": "awaiting-data",
   "version": "live",
   "previousClose": 3664.02,
   "asOf": "2026-12-04T08:14:27.000Z",
-  "collectedAt": "2026-12-05T15:49:13.245Z",
+  "collectedAt": "2026-12-06T15:57:13.655Z",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -132,7 +132,7 @@
       "rawValue": 7297.07,
       "previousClose": 7405.98,
       "change": -1.47,
-      "time": "05:45:25",
+      "time": "12-05 05:45:25",
       "asOf": "2026-12-04T21:45:25.000Z",
       "sourceLocalTime": "2026-12-04 16:45:25",
       "exchangeTimezone": "America/New_York",
@@ -158,7 +158,7 @@
       "rawValue": 24186.78,
       "previousClose": 24773.02,
       "change": -2.37,
-      "time": "06:15:59",
+      "time": "12-05 06:15:59",
       "asOf": "2026-12-04T22:15:59.000Z",
       "sourceLocalTime": "2026-12-04 17:15:59",
       "exchangeTimezone": "America/New_York",
@@ -276,9 +276,9 @@
       "rawValue": 829.12,
       "previousClose": 879.5,
       "change": -5.73,
-      "time": "12-04 15:33:37",
-      "asOf": "2026-12-04T07:33:37.000Z",
-      "sourceLocalTime": "20261204153337",
+      "time": "12-04 15:33:31",
+      "asOf": "2026-12-04T07:33:31.000Z",
+      "sourceLocalTime": "20261204153331",
       "exchangeTimezone": "Asia/Shanghai",
       "source": "腾讯财经",
       "status": "quoted",
@@ -322,7 +322,7 @@
       "rawValue": 50760.79,
       "previousClose": 51156.87,
       "change": -0.77,
-      "time": "05:48:34",
+      "time": "12-05 05:48:34",
       "asOf": "2026-12-04T21:48:34.000Z",
       "sourceLocalTime": "2026-12-04 16:48:34",
       "exchangeTimezone": "America/New_York",
@@ -904,37 +904,37 @@
       "id": "quotes",
       "name": "腾讯财经",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "trends",
       "name": "腾讯财经分钟线",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "extra",
       "name": "东方财富跨市场",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "intraday",
       "name": "东方财富分时",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "candles",
       "name": "东方财富日 K",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "sectors",
       "name": "东方财富板块",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "up",
@@ -961,7 +961,7 @@
       "id": "bond",
       "name": "东方财富国债收益率",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T15:49:13.245Z"
+      "lastSuccessAt": "2026-12-06T15:57:13.655Z"
     },
     {
       "id": "breadth",
@@ -996,8 +996,8 @@
     "paragraphs": [
       {
         "title": "今日盘面",
-        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-05 行情。",
-        "full": "周末 · 暂无当日交易数据。仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-05 行情。"
+        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-06 行情。",
+        "full": "周末 · 暂无当日交易数据。仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-06 行情。"
       },
       {
         "title": "板块观察",
@@ -1016,7 +1016,7 @@
     "label": "周末 · 暂无当日交易数据",
     "hasTodayQuote": false,
     "quoteDate": "2026-12-04",
-    "message": "仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-05 行情。"
+    "message": "仅有 2026-12-04 报价，属于上一交易日参考，不代表 2026-12-06 行情。"
   },
   "sourceLinks": {
     "price": {
