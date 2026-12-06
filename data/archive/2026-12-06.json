@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
   "cutoffAt": "2026-12-06T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-05T16:32:25.003Z",
-  "lastSavedAt": "2026-12-06T15:57:23.860Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-06T16:38:46.705Z",
+  "sealedAt": "2026-12-06T16:38:37.120Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 76.8,
+        "score": 76.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.1,
-          "recency": 23.7,
+          "recency": 23.6,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -41,40 +41,6 @@
           "银行"
         ],
         "rank": 1,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-fb0e77e146003472afce",
-        "title": "马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554087",
-        "summary": "财联社12月6日电，马斯克在社交平台上发文称，旗下Colossus 2数据中心IT电力容量将在约30天内增至目前的两倍。Colossus 2目前是全球最大的AI数据中心，IT电力容量达1246兆瓦，超过亚马逊新卡莱尔园区的1037兆瓦和OpenAI位于阿比林的“星际之门”数据中…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-06T09:37:02.000Z",
-        "date": "2026-12-06",
-        "time": "17:37",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554087"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612063948542876.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 65.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 26.7,
-          "recency": 14.7,
-          "emphasis": 6.5
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 2,
         "importance": "重磅"
       },
       {
@@ -99,14 +65,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.5,
+        "score": 68.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.9,
-          "recency": 23.6,
+          "engagement": 20.6,
+          "recency": 23.5,
           "emphasis": 6.5
         },
         "category": "海外",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-fb0e77e146003472afce",
+        "title": "马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554087",
+        "summary": "财联社12月6日电，马斯克在社交平台上发文称，旗下Colossus 2数据中心IT电力容量将在约30天内增至目前的两倍。Colossus 2目前是全球最大的AI数据中心，IT电力容量达1246兆瓦，超过亚马逊新卡莱尔园区的1037兆瓦和OpenAI位于阿比林的“星际之门”数据中…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-06T09:37:02.000Z",
+        "date": "2026-12-06",
+        "time": "17:37",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554087"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612063948542876.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 65.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 26.7,
+          "recency": 14.7,
+          "emphasis": 6.5
+        },
+        "category": "行业",
         "sectors": [],
         "rank": 3,
         "importance": "重磅"
@@ -133,11 +133,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.3,
+        "score": 62.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.4,
-          "recency": 20.5,
+          "engagement": 24.7,
+          "recency": 20.4,
           "emphasis": 0
         },
         "category": "宏观",
@@ -169,11 +169,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.2,
+        "score": 61.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.6,
-          "recency": 21.1,
+          "engagement": 22.9,
+          "recency": 21,
           "emphasis": 0
         },
         "category": "行业",
@@ -207,7 +207,7 @@
         "signals": {
           "coverage": 17.5,
           "engagement": 26.1,
-          "recency": 15.8,
+          "recency": 15.7,
           "emphasis": 0
         },
         "category": "政策",
@@ -237,11 +237,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.1,
+        "score": 58.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25,
-          "recency": 16.7,
+          "engagement": 24.7,
+          "recency": 16.6,
           "emphasis": 0
         },
         "category": "公司",
@@ -249,6 +249,42 @@
           "人工智能"
         ],
         "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b48c85609f58b18f74e2",
+        "title": "韩国将向大学生提供生成式AI付费服务的免费使用权",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554161",
+        "summary": "财联社12月6日电，韩国教育部6日表示，将从明年3月推出新项目，为韩国大学生提供生成式人工智能（AI）付费服务的免费使用权，以期缩小学生们在使用AI服务方面的差距。依照该项目，韩国政府明年将向全国高校拨款约200亿韩元（约合1亿元人民币），用于支持通过高校联盟开展的联合AI订阅…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-06T13:48:32.000Z",
+        "date": "2026-12-06",
+        "time": "21:48",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554161"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612063948579957.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 58.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.1,
+          "recency": 20.8,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -273,16 +309,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58,
+        "score": 57.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
-          "recency": 17.4,
+          "engagement": 22.9,
+          "recency": 17.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -311,12 +347,12 @@
         "signals": {
           "coverage": 17.5,
           "engagement": 25.8,
-          "recency": 13.9,
+          "recency": 13.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -345,13 +381,13 @@
         "signals": {
           "coverage": 17.5,
           "engagement": 27.8,
-          "recency": 11,
+          "recency": 10.9,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-f394a9e41cb8c3a0b158",
@@ -375,18 +411,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 55.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.8,
-          "recency": 17.5,
+          "recency": 17.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "银行"
         ],
-        "rank": 11,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -411,51 +447,15 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 55.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.2,
-          "recency": 10.1,
+          "recency": 10,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-490e967eb5db251a8625",
-        "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554014",
-        "summary": "财联社12月6日电，日本央行已告知政府，其计划在下一次货币政策会议（12月17日和18日）上将政策利率从目前的1.25%提高至1.5%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-06T06:21:52.000Z",
-        "date": "2026-12-06",
-        "time": "14:21",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554014"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612063948521157.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 20.1,
-          "recency": 11.2,
-          "emphasis": 6.5
-        },
-        "category": "政策",
-        "sectors": [
-          "银行"
-        ],
         "rank": 13,
         "importance": "一般"
       },
@@ -517,7 +517,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54,
+        "score": 53.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 27,
@@ -566,6 +566,42 @@
         "importance": "一般"
       },
       {
+        "id": "topic-490e967eb5db251a8625",
+        "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554014",
+        "summary": "财联社12月6日电，日本央行已告知政府，其计划在下一次货币政策会议（12月17日和18日）上将政策利率从目前的1.25%提高至1.5%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-06T06:21:52.000Z",
+        "date": "2026-12-06",
+        "time": "14:21",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554014"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612063948521157.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.9,
+          "recency": 11.2,
+          "emphasis": 6.5
+        },
+        "category": "政策",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
         "id": "topic-248943abb37dabe72edb",
         "title": "港交所：11月底证券市场市价总值为41.5万亿港元",
         "source": "财联社",
@@ -587,7 +623,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53,
+        "score": 52.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.3,
@@ -596,7 +632,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -630,7 +666,7 @@
         },
         "category": "海外",
         "sectors": [],
-        "rank": 18,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -655,59 +691,25 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.3,
+        "score": 52.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.3,
-          "recency": 7.5,
+          "recency": 7.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5ed3be5d104a9dfb43e0",
-        "title": "香港财政司司长陈茂波将率团访问西安、重庆和成都",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2553992",
-        "summary": "财联社12月6日电，香港特区政府财政司司长陈茂波12月6日发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访当地的科研机构和企业。西安的科研和航空航天实力雄厚，重庆在先进制造和国际物流通道方面具备优势，成都则在电子信息、新能源和…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-06T04:10:00.000Z",
-        "date": "2026-12-06",
-        "time": "12:10",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2553992"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612063948504526.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 51.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 25.1,
-          "recency": 9.4,
-          "emphasis": 0
-        },
-        "category": "宏观",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-06T15:57:13.592Z",
-    "collectedAt": "2026-12-06T15:57:13.592Z",
-    "latestPublishedAt": "2026-12-06T15:54:53.000Z",
-    "totalCandidates": 335,
+    "asOf": "2026-12-06T16:38:37.123Z",
+    "collectedAt": "2026-12-06T16:38:37.123Z",
+    "latestPublishedAt": "2026-12-06T15:56:24.000Z",
+    "totalCandidates": 337,
     "financeCandidates": 171,
     "sources": [
       {
@@ -716,8 +718,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -727,8 +729,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -738,7 +740,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -749,8 +751,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -768,7 +770,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-06",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-06T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-06",
@@ -1803,5 +1806,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-06T16:00:00.000Z",
+    "completedAt": "2026-12-06T16:38:46.705Z",
+    "newsCollectedAt": "2026-12-06T16:38:37.123Z",
+    "marketCollectedAt": "2026-12-06T15:57:13.655Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-06",
   "cutoffAt": "2026-12-06T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-06T16:38:46.705Z",
   "createdAt": "2026-12-05T16:32:25.111Z",
-  "updatedAt": "2026-12-06T15:57:24.379Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-06T16:38:46.728Z",
+  "finalizedAt": "2026-12-06T16:38:46.728Z",
+  "status": "final",
   "news": {
     "date": "2026-12-06",
     "cutoffAt": "2026-12-06T16:00:00.000Z",
@@ -70,10 +70,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.5,
+        "score": 63.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.8,
+          "engagement": 14.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -191,6 +191,41 @@
         "importance": "关注"
       },
       {
+        "id": "topic-6bef40fd5ef8044188ed",
+        "title": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554175",
+        "summary": "财联社12月6日电，美股市场交易时间将迎来重大调整。自12月7日起，纳斯达克等多家美国交易所将启动每周5天、每天23小时的交易安排。按照北京时间，新增隔夜交易时段将于每日10:00开启，至17:00结束，随后衔接原有盘前交易时段。 调整后，美股交易时间将覆盖北京时间周一10:0…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-06T15:15:55.000Z",
+        "date": "2026-12-06",
+        "time": "23:15",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554175"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612063948601855.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.2,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
         "id": "topic-e1dc59543d300f4cc0af",
         "title": "韩国贸易协会：预测2027年韩国出口规模将达1.4万亿美元",
         "source": "财联社",
@@ -222,7 +257,7 @@
         },
         "category": "海外",
         "sectors": [],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -257,7 +292,7 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -291,41 +326,6 @@
           "impact": 12
         },
         "category": "政策",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-6bef40fd5ef8044188ed",
-        "title": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554175",
-        "summary": "财联社12月6日电，美股市场交易时间将迎来重大调整。自12月7日起，纳斯达克等多家美国交易所将启动每周5天、每天23小时的交易安排。按照北京时间，新增隔夜交易时段将于每日10:00开启，至17:00结束，随后衔接原有盘前交易时段。 调整后，美股交易时间将覆盖北京时间周一10:0…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-06T15:15:55.000Z",
-        "date": "2026-12-06",
-        "time": "23:15",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554175"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612063948601855.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 49.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 12.4,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 9,
         "importance": "关注"
@@ -461,10 +461,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.1,
+        "score": 46.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.6,
+          "engagement": 14.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -472,41 +472,6 @@
         "category": "政策",
         "sectors": [],
         "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-11829e63c33c7ca8be47",
-        "title": "德国经济研究所：2027年德预算赤字将首次超过2000亿欧元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612063948523473.html",
-        "summary": "德国经济研究所近日预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-06T07:18:32.000Z",
-        "date": "2026-12-06",
-        "time": "15:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612063948523473.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554045"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 45.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 14,
         "importance": "一般"
       },
       {
@@ -531,10 +496,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.8,
+        "score": 45.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.8,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -543,7 +508,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -568,17 +533,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.1,
+        "score": 44.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 12.6,
+          "engagement": 12.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 16,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -613,7 +578,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -648,44 +613,42 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 18,
+        "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-4c208d01a6688a59414f",
-        "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554012",
-        "summary": "财联社12月6日电，今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能+”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展。…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-06T06:15:26.000Z",
+        "id": "topic-11829e63c33c7ca8be47",
+        "title": "德国经济研究所：2027年德预算赤字将首次超过2000亿欧元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612063948523473.html",
+        "summary": "德国经济研究所近日预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-06T07:18:32.000Z",
         "date": "2026-12-06",
-        "time": "14:15",
+        "time": "15:18",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554012"
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612063948523473.html"
           },
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612063948520248.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554045"
           }
         ],
         "sourceCount": 2,
-        "score": 43.3,
+        "score": 44.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.3,
+          "engagement": 14.6,
           "recency": 0,
           "emphasis": 0,
-          "impact": 7.5
+          "impact": 12
         },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 19,
+        "category": "宏观",
+        "sectors": [],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -722,14 +685,51 @@
         "sectors": [
           "食品饮料"
         ],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-4c208d01a6688a59414f",
+        "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554012",
+        "summary": "财联社12月6日电，今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能+”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展。…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-06T06:15:26.000Z",
+        "date": "2026-12-06",
+        "time": "14:15",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554012"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612063948520248.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-06T15:57:13.592Z",
-    "collectedAt": "2026-12-06T15:57:13.592Z",
-    "latestPublishedAt": "2026-12-06T15:54:53.000Z",
-    "totalCandidates": 335,
+    "asOf": "2026-12-06T16:38:37.123Z",
+    "collectedAt": "2026-12-06T16:38:37.123Z",
+    "latestPublishedAt": "2026-12-06T15:56:24.000Z",
+    "totalCandidates": 337,
     "financeCandidates": 171,
     "sources": [
       {
@@ -738,8 +738,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -749,8 +749,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -760,7 +760,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -771,8 +771,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-06T15:57:13.592Z",
-        "lastSuccessAt": "2026-12-06T15:57:13.592Z",
+        "checkedAt": "2026-12-06T16:38:37.123Z",
+        "lastSuccessAt": "2026-12-06T16:38:37.123Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -788,8 +788,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-06T16:38:46.728Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-05T16:32:19.159Z"
