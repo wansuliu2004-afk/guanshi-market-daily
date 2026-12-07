@@ -1,10 +1,10 @@
 {
   "date": "2026-12-07",
   "cutoffAt": "2026-12-07T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-06T16:38:46.663Z",
-  "lastSavedAt": "2026-12-07T15:50:56.306Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-07T16:45:45.274Z",
+  "sealedAt": "2026-12-07T16:45:36.034Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 74,
+        "score": 73.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.3,
-          "recency": 22.7,
+          "engagement": 27.4,
+          "recency": 22.4,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -65,11 +65,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 74,
+        "score": 73.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.6,
-          "recency": 22.4,
+          "recency": 22.1,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -78,6 +78,74 @@
         ],
         "rank": 2,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-36acbe483ec3c4b96361",
+        "title": "汇丰策略师看好美股年末行情 称近期跌势并非全面疲软",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555435",
+        "summary": "财联社12月7日电，汇丰的Max Kettner表示，美股有望在年底迎来反弹，因为近期的抛售“主要由个股自身因素驱动”，并不意味着股市整体疲软。Kettner表示，10月6日至11月20日期间，标普500指数市值从高点到低点下跌12%，其中近三分之二的跌幅仅来自三只股票——英伟…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T15:27:05.000Z",
+        "date": "2026-12-07",
+        "time": "23:27",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555435"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612073949288657.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.7,
+          "recency": 23.9,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-23f6021fcf7703a936db",
+        "title": "IIF：今年以来全球股票市场资金净流出1658亿美元 债券市场净流入2669亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555428",
+        "summary": "财联社12月7日电，国际金融协会（IIF）数据显示，今年以来全球股票市场资金净流出1658亿美元，为2005年以来历年1月至11月同期最高纪录的两倍以上。与此同时，全球债券市场吸引资金净流入2669亿美元。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T15:10:25.000Z",
+        "date": "2026-12-07",
+        "time": "23:10",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555428"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bond.eastmoney.com/a/202612073949281154.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 70.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.5,
+          "recency": 23.3,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-e0304d8cf4232ce1c6da",
@@ -101,17 +169,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 68.7,
+        "score": 68.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.1,
-          "recency": 23,
+          "recency": 22.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-9e86cbacc1941eac2892",
@@ -135,16 +203,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 68.6,
+        "score": 68.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.6,
-          "recency": 15,
+          "recency": 14.8,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
-        "rank": 4,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -169,16 +237,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 66.8,
+        "score": 68.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.4,
-          "recency": 22.9,
+          "engagement": 28,
+          "recency": 22.6,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 5,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -203,16 +271,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65,
+        "score": 64.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.6,
-          "recency": 19.9,
+          "engagement": 27.4,
+          "recency": 19.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -237,18 +305,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.4,
+        "score": 64.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.1,
-          "recency": 22.8,
+          "engagement": 24.5,
+          "recency": 22.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 7,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -273,50 +341,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.2,
+        "score": 60.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.9,
-          "recency": 22.8,
+          "recency": 22.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-3c6e0da9316d2c24f65e",
-        "title": "IBM将举办系列活动加速企业后量子密码迁移",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555293",
-        "summary": "财联社12月7日电，IBM宣布启动系列活动，帮助企业和政府加快向后量子密码学（PQC）迁移。此举是在美国国家安全局（NSA）和英国国家网络安全中心（NCSC）相继要求加快迁移后作出的。IBM表示，人工智能的最新进展正在帮助发现更快速的新型密码攻击，叠加已经出现的“先窃取、后解密…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T12:07:42.000Z",
-        "date": "2026-12-07",
-        "time": "20:07",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555293"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073949114226.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.8,
-          "recency": 18.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -341,19 +375,53 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.6,
+        "score": 59.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.8,
-          "recency": 6.8,
+          "recency": 6.7,
           "emphasis": 6.5
         },
         "category": "海外",
         "sectors": [
           "人工智能"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3c6e0da9316d2c24f65e",
+        "title": "IBM将举办系列活动加速企业后量子密码迁移",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555293",
+        "summary": "财联社12月7日电，IBM宣布启动系列活动，帮助企业和政府加快向后量子密码学（PQC）迁移。此举是在美国国家安全局（NSA）和英国国家网络安全中心（NCSC）相继要求加快迁移后作出的。IBM表示，人工智能的最新进展正在帮助发现更快速的新型密码攻击，叠加已经出现的“先窃取、后解密…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T12:07:42.000Z",
+        "date": "2026-12-07",
+        "time": "20:07",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555293"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612073949114226.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 59.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.8,
+          "recency": 18.1,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-4843376fabc5f766825f",
@@ -377,18 +445,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.8,
+        "score": 58.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.9,
-          "recency": 20.4,
+          "recency": 20.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "银行"
         ],
-        "rank": 11,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -413,18 +481,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.4,
+        "score": 58.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.7,
-          "recency": 15.2,
+          "engagement": 25.6,
+          "recency": 15,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [
           "半导体"
         ],
-        "rank": 12,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -449,18 +517,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.1,
+        "score": 56.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19,
-          "recency": 20.7,
+          "engagement": 18.9,
+          "recency": 20.4,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [
           "银行"
         ],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -485,18 +553,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.6,
+        "score": 55.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.1,
-          "recency": 15,
+          "recency": 14.8,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [
           "银行"
         ],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -521,50 +589,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.5,
+        "score": 54.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.5,
-          "recency": 10.5,
+          "engagement": 27,
+          "recency": 10.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a6dd6cb44d7c37e63f64",
-        "title": "液冷服务器概念震荡拉升 康盛股份涨停",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554365",
-        "summary": "财联社12月7日电，液冷服务器概念震荡拉升，康盛股份涨停，英维克、川环科技、川润股份、申菱环境、泰福泵业跟涨。消息面上，2026AIDC液冷发展大会将于12月9日在北京举行，议题集中在数据中心液冷路线、冷板与浸没式方案及配套供应链。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T01:36:15.000Z",
-        "date": "2026-12-07",
-        "time": "09:36",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554365"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948706927.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.7,
-          "recency": 7.6,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -589,16 +623,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.8,
+        "score": 54.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.4,
-          "recency": 20.9,
+          "engagement": 16.5,
+          "recency": 20.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a6dd6cb44d7c37e63f64",
+        "title": "液冷服务器概念震荡拉升 康盛股份涨停",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554365",
+        "summary": "财联社12月7日电，液冷服务器概念震荡拉升，康盛股份涨停，英维克、川环科技、川润股份、申菱环境、泰福泵业跟涨。消息面上，2026AIDC液冷发展大会将于12月9日在北京举行，议题集中在数据中心液冷路线、冷板与浸没式方案及配套供应链。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T01:36:15.000Z",
+        "date": "2026-12-07",
+        "time": "09:36",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554365"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612073948706927.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.2,
+          "recency": 7.5,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -623,96 +691,26 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.4,
+        "score": 53.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 7.7,
+          "engagement": 28.7,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "食品饮料"
         ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-d05e4aa3fb5b87891842",
-        "title": "超节点概念震荡走高 星网锐捷、共进股份双双涨停",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554379",
-        "summary": "财联社12月7日电，超节点概念盘中震荡走高，星网锐捷、共进股份涨停，锐捷网络、紫光股份、中科曙光、浪潮信息跟涨。消息面上，据《科创板日报》，字节跳动大模型研发团队Seed管理层朱文佳对外系统分享大模型技术思考和路线。国产卡未来会为大规模训练提供关键支撑。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T01:52:54.000Z",
-        "date": "2026-12-07",
-        "time": "09:52",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554379"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948721740.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29,
-          "recency": 7.8,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5e3f240ca881d3aed70c",
-        "title": "半导体设备板块震荡走弱 茂莱光学等多股跌超10%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554374",
-        "summary": "财联社12月7日电，早盘半导体设备板块震荡走弱，茂莱光学、波长光电、菲沃泰跌超10%，盛剑科技触及跌停，福光股份、汇成真空、蓝英装备、超纯应材等跌幅靠前。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T01:49:28.000Z",
-        "date": "2026-12-07",
-        "time": "09:49",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554374"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948717184.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 28.7,
-          "recency": 7.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-07T15:50:32.142Z",
-    "collectedAt": "2026-12-07T15:50:32.142Z",
-    "latestPublishedAt": "2026-12-07T15:39:48.000Z",
-    "totalCandidates": 1002,
-    "financeCandidates": 668,
+    "asOf": "2026-12-07T16:45:36.042Z",
+    "collectedAt": "2026-12-07T16:45:36.042Z",
+    "latestPublishedAt": "2026-12-07T15:59:51.000Z",
+    "totalCandidates": 1009,
+    "financeCandidates": 672,
     "sources": [
       {
         "id": "cls",
@@ -720,9 +718,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
-        "count": 13,
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -731,8 +729,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -742,7 +740,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -753,8 +751,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -772,7 +770,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-07",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-07T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-07",
@@ -4389,5 +4388,12 @@
       "status": "locked",
       "lockedAt": "2026-12-06T16:38:46.084Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-07T16:00:00.000Z",
+    "completedAt": "2026-12-07T16:45:45.274Z",
+    "newsCollectedAt": "2026-12-07T16:45:36.042Z",
+    "marketCollectedAt": "2026-12-07T15:50:32.186Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

@@ -1,0 +1,4830 @@
+{
+  "version": 4,
+  "date": "2026-12-08",
+  "cutoffAt": "2026-12-08T16:00:00.000Z",
+  "dayEndCompletedAt": null,
+  "createdAt": "2026-12-07T16:45:45.301Z",
+  "updatedAt": "2026-12-08T15:46:55.450Z",
+  "finalizedAt": null,
+  "status": "developing",
+  "news": {
+    "date": "2026-12-08",
+    "cutoffAt": "2026-12-08T16:00:00.000Z",
+    "items": [
+      {
+        "id": "topic-756cdf673277127ab67f",
+        "title": "东山精密：拟51亿元投建总部及光电集群项目 包括10亿元光模块项目、10亿元光芯片项目等",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556528",
+        "summary": "东山精密(002384.SZ)公告称，公司与苏州市吴中区人民政府签署合作框架协议，拟在吴中区规划布局集团总部及光电集群项目，预计总投资目标约51亿元。项目包括集团总部项目约8亿元、光模块项目约10亿元、光芯片项目约10亿元、维信电子扩产项目约2亿美元，以及参与设立总规模约10亿…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T11:45:55.000Z",
+        "date": "2026-12-08",
+        "time": "19:45",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556528"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950233830.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 66.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.9,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-d9cab3f00cc71e854446",
+        "title": "美股纳指高开0.3% 芯片股小幅反弹",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556682",
+        "summary": "美股三大指数集体高开，道琼斯指数涨0.30%，标普500指数涨0.25%，纳斯达克综合指数涨0.31%。芯片股反弹，海力士涨超2%，拉姆研究、美光科技、AMD、ARM、英特尔、应用材料涨超1%。美股“科技七巨头”多数上涨，苹果股价上涨0.11%，谷歌-C股价上涨0.57%，微软…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T14:32:47.000Z",
+        "date": "2026-12-08",
+        "time": "22:32",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556682"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950407644.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 63.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.1,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-4becceb69e9cda6e18ac",
+        "title": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%、英伟达近4个交易日累跌16%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555501",
+        "summary": "美股三大指数集体收跌，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。费城半导体指数跌3.96%。英伟达跌超5%，连跌4个交易日，累跌16.3%。Anthropic跌约8%，终结7连涨。特斯拉跌超10%，SpaceX跌近3%，消息面上，特斯拉与SpaceX终止业…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-07T21:00:26.000Z",
+        "date": "2026-12-08",
+        "time": "05:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555501"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949338216.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 61.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-99e9920553d9c517d164",
+        "title": "周二你需要知道的隔夜全球要闻：机构看好美股年末行情，存储芯片再掀涨价潮，特斯拉大跌超10%、英伟达近4个交易日累跌16%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555509",
+        "summary": "1、汇丰策略师看好美股年末行情，称近期跌势并非全面疲软。2、摩根士丹利策略师看好美股年底反弹，预计美联储会议将提振市场。3、美国银行预计美联储将连续加息三次，并认为美元强势将持续至2027年下半年。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-07T22:03:51.000Z",
+        "date": "2026-12-08",
+        "time": "06:03",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555509"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949349825.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 61.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-93382733b6b47bbb3af9",
+        "title": "美股高开高走 纳指涨幅扩大至1%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556689",
+        "summary": "美股涨幅扩大，道琼斯指数涨0.33%，标普500指数涨0.65%，纳斯达克综合指数涨1.09%。苹果股价上涨1.01%，谷歌-A股价上涨0.63%，微软股价上涨3.54%，英伟达股价上涨0.79%，亚马逊股价上涨2.37%，台积电股价上涨1.48%，Meta股价上涨2.8%，博…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T14:51:07.000Z",
+        "date": "2026-12-08",
+        "time": "22:51",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556689"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950423210.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 60.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-84202303714d72e254ae",
+        "title": "创业板指跌逾1% 量子科技方向领跌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555648",
+        "summary": "【创业板指跌逾1%】财联社12月8日电，指数走弱，创业板指下挫跌逾1.01%，沪指跌0.31%，深成指跌0.60%，电子身份证、IPv6、量子科技等板块指数跌幅居前，休闲食品、乳业奶粉、啤酒等板块指数涨幅居前。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T01:34:51.000Z",
+        "date": "2026-12-08",
+        "time": "09:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555648"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612083949816918.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 60.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.7,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-1a5febc44afb555a05ef",
+        "title": "美联储本周加息25个基点的概率为94.6%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612083949352765.html",
+        "summary": "据CME“美联储观察”：美联储12月加息25个基点的概率为94.6%，加息50个基点的概率为5.4%。美联储到明年1月累计加息25个基点的概31.6%，累计加息50个基点的概率为64.8%，累计加息75个基点的概率为3.6%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-07T22:18:26.000Z",
+        "date": "2026-12-08",
+        "time": "06:18",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949352765.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555512"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 55.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3a8187eb6aee9e5b7293",
+        "title": "同业存款利率下调 期货公司保证金利息收入将进一步承压",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555551",
+        "summary": "财联社12月8日电，自12月1日同业活期利率下调15个基点，期货公司保证金利息收入将进一步承压。保证金利息通常是期货行业机构的第二大收入来源。多位业内人士表示，本次利率调整将直接影响期货公司利息收入，期货公司需要重新评估资金管理策略，对冲利率下行带来的冲击。对中小期货公司而言，…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T23:40:03.000Z",
+        "date": "2026-12-08",
+        "time": "07:40",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555551"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612083949379114.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-14fa8c24cb57b549fbf8",
+        "title": "Ebury预计美联储12月加息将是本轮最后一次 美元料承压",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555474",
+        "summary": "财联社12月8日电，Ebury首席经济学家Enrique Díaz-Alvarez表示，美联储本周三加息的可能性已被市场完全消化，这将是本轮周期最后一次加息，将利空美元。“我们仍然认为12月将是本轮周期最后一次加息，而上周五的数据不及预期，使得1月再次加息的可能性看起来更低，”…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T17:27:20.000Z",
+        "date": "2026-12-08",
+        "time": "01:27",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555474"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612083949319336.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-5ae2aebd3d0e811bc5b8",
+        "title": "德意志银行：美联储很可能在2027年初进一步收紧政策",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555993",
+        "summary": "财联社12月8日电，德意志银行策略师表示，美联储主席沃什正面临一项“棘手的沟通挑战”；预计沃什将强调近期市场波动，并指出美联储政策委员会内部存在不同看法；基本预期是，美联储很可能在2027年初进一步收紧政策，即在1月和3月分别加息25个基点。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T06:28:33.000Z",
+        "date": "2026-12-08",
+        "time": "14:28",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555993"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612083949981550.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-fd5e4b1a64e2303d8854",
+        "title": "中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555580",
+        "summary": "财联社12月8日电，中信证券研报指出，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。研报认为，后续安全攻击事件增多、市场恐慌，叠加美国中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T00:21:01.000Z",
+        "date": "2026-12-08",
+        "time": "08:21",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555580"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949595595.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 52.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "政策",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-066efb6dafb2e8981fad",
+        "title": "美国银行建议逢低买入美元 预计美联储将连续加息三次",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612083949342657.html",
+        "summary": "美国银行策略师建议逢低买入美元，因为投资者仍不愿押注这一全球储备货币进一步上涨。该行预计美联储将连续加息三次，并认为美元强势将持续至2027年下半年。该行表示，当美联储结束加息周期、人工智能投资放缓以及能源价格下跌时，美元涨势可能逆转。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-07T21:34:42.000Z",
+        "date": "2026-12-08",
+        "time": "05:34",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949342657.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555505"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-4a9eaa43f7a6924a099d",
+        "title": "华阳国际：暂无算力方向的布局和业务",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555816",
+        "summary": "财联社12月8日电，华阳国际在互动平台表示，公司暂无算力方向的布局和业务。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T03:47:05.000Z",
+        "date": "2026-12-08",
+        "time": "11:47",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555816"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949897113.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-309441770db460f1ad45",
+        "title": "中国黄金储备超过意大利和法国 跃居全球第三",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556010",
+        "summary": "财联社12月8日电，随着中国央行持续增持黄金，中国已成为全球第三大黄金储备国。官方公布的数据显示，仅11月，中国央行的黄金储备就增加了19.9吨，达到2455.3吨，账面价值约为2884亿美元。机构测算，中国的黄金储备量由此超过意大利和法国，仅次于美国（8133.5吨）和德国（…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T06:38:45.000Z",
+        "date": "2026-12-08",
+        "time": "14:38",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556010"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949983352.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-494c626fc8a0cc4d6819",
+        "title": "澜起科技：预计在2026年第四季度交付的互连类芯片在手订单金额为人民币25~27.9亿元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556206",
+        "summary": "财联社12月8日电，澜起科技(688008.SH)发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x/CXL 3.x Retimer芯片及CXL 3.2 MXC芯片均已在第六代AMD EPYC CPU（Venice）…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T07:55:45.000Z",
+        "date": "2026-12-08",
+        "time": "15:55",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556206"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950033169.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-2829e4916564db7a1aeb",
+        "title": "8天4板华立股份：公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556300",
+        "summary": "财联社12月8日电，华立股份(603038.SH)公告称，公司股票于2026年12月4日、12月7日连续2个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。12月8日，公司股票以涨停价收盘，连续3个交易日内日收盘价格涨幅偏离值累计约33.86%。公司澄清，不具…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T09:02:51.000Z",
+        "date": "2026-12-08",
+        "time": "17:02",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556300"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950099561.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "公司",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-8579becc0d36d27e8b97",
+        "title": "微软AI CEO：不追求“绝对前沿”模型 未来算力将提升1000倍",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556293",
+        "summary": "财联社12月8日电，微软人工智能（Microsoft AI）首席执行官最新表态，微软在人工智能模型方面稍微落后于OpenAI和Anthropic之类的顶尖模型，是经过深思熟虑后的决定。客户已能够通过微软获取最前沿的模型，没有必要非得去追求“绝对的前沿”。微软将持续训练规模越来越…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T08:57:05.000Z",
+        "date": "2026-12-08",
+        "time": "16:57",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556293"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950089426.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-0fc1eac41112c5dc9943",
+        "title": "华为算力概念震荡走弱 神州数码等多股跌停",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555653",
+        "summary": "财联社12月8日电，早盘华为算力概念震荡走弱，神州数码、深圳华强、东华软件、荣联科技跌停，创意信息跌超15%，四川长虹、拓维信息、卡莱特、真视通等跌幅靠前。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T01:43:18.000Z",
+        "date": "2026-12-08",
+        "time": "09:43",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555653"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949824434.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7664d911990545b10e45",
+        "title": "普京：俄罗斯第三季度经济同比增长1%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612083950338433.html",
+        "summary": "据克里姆林宫12月8日发布的消息，俄罗斯总统普京当天主持召开会议，讨论2026年第三季度俄经济主要指标和地区财政问题。普京说，俄罗斯经济形势总体稳定，第三季度国内生产总值（GDP）同比增长1%，符合政府现行预测。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T13:44:43.000Z",
+        "date": "2026-12-08",
+        "time": "21:44",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950338433.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556650"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-933a932ef0053727f733",
+        "title": "法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555460",
+        "summary": "财联社12月8日电，法国欧盟事务部长布恩称，欧洲央行必须密切关注金融稳定风险；到目前为止，市场一直保持有序；存在价格突然重估的风险；当预期出现偏离时，央行必须迅速采取行动。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T16:19:59.000Z",
+        "date": "2026-12-08",
+        "time": "00:19",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555460"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612083949309574.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 13.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 20,
+        "importance": "一般"
+      }
+    ],
+    "asOf": "2026-12-08T15:46:27.820Z",
+    "collectedAt": "2026-12-08T15:46:27.820Z",
+    "latestPublishedAt": "2026-12-08T15:45:10.000Z",
+    "totalCandidates": 1062,
+    "financeCandidates": 722,
+    "sources": [
+      {
+        "id": "cls",
+        "name": "财联社",
+        "home": "https://www.cls.cn/telegraph",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "count": 8,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "eastmoney",
+        "name": "东方财富",
+        "home": "https://kuaixun.eastmoney.com/",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "count": 100,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "wallstreet",
+        "name": "华尔街见闻",
+        "home": "https://wallstreetcn.com/live/global",
+        "kind": "快讯",
+        "status": "error",
+        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "lastSuccessAt": "2026-11-24T04:41:08.064Z",
+        "count": 0,
+        "message": "fetch failed"
+      },
+      {
+        "id": "cctv",
+        "name": "央视新闻联播",
+        "home": "https://tv.cctv.com/lm/xwlb/",
+        "kind": "权威发布",
+        "status": "ok",
+        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "count": 3,
+        "message": "提取标题、可用来源摘要及原文链接"
+      }
+    ],
+    "ranking": {
+      "name": "全日重要度",
+      "description": "从所选北京时间日期内全部已采集的财经标题筛选前 20：跨站覆盖 35%、源内互动分位 25%、来源重点标记 25%、宏观政策及行业影响关键词 15%。不做时效衰减，早间重要消息与晚间消息使用相同口径；跨站近似去重后保留出处。算法筛选并非人工定论，也不代表全网完整覆盖。缺少的互动信号计 0。",
+      "weights": {
+        "coverage": 35,
+        "engagement": 25,
+        "emphasis": 25,
+        "impact": 15,
+        "recency": 0
+      }
+    },
+    "status": "developing",
+    "finalizedAt": null,
+    "mode": "daily",
+    "legacy": false,
+    "coverageStart": "2026-12-07T16:45:37.101Z"
+  },
+  "close": {
+    "capturedAt": "2026-12-08T08:14:43.861Z",
+    "dataCollectedAt": "2026-12-08T08:14:33.392Z",
+    "asOf": "2026-12-08T08:14:27.000Z",
+    "verification": "四个 A 股指数、完整分时及日 K 已核对",
+    "snapshot": {
+      "date": "2026-12-08",
+      "demo": false,
+      "status": "daily-close",
+      "version": "live",
+      "previousClose": 3600.62,
+      "asOf": "2026-12-08T08:14:27.000Z",
+      "collectedAt": "2026-12-08T08:14:33.392Z",
+      "timezone": "Asia/Shanghai",
+      "markets": [
+        {
+          "id": "sh",
+          "name": "上证指数",
+          "code": "000001.SH",
+          "category": "A股",
+          "value": "3,639.59",
+          "rawValue": 3639.59,
+          "previousClose": 3600.62,
+          "change": 1.08,
+          "time": "16:14:27",
+          "asOf": "2026-12-08T08:14:27.000Z",
+          "sourceLocalTime": "20261208161427",
+          "exchangeTimezone": "Asia/Shanghai",
+          "source": "腾讯财经",
+          "status": "quoted",
+          "trend": [
+            3600.1,
+            3583.69,
+            3593.57,
+            3590.96,
+            3600.6,
+            3609.8,
+            3606.2,
+            3600.71,
+            3607.79,
+            3605.81,
+            3603.85,
+            3612.01,
+            3620.46,
+            3618.53,
+            3622.36,
+            3632.99,
+            3635.42,
+            3637.54,
+            3631.93,
+            3628.39,
+            3630.95,
+            3634.58,
+            3634.93,
+            3634.1,
+            3634.31,
+            3637.31,
+            3637.41,
+            3643.1,
+            3642.87,
+            3640.45,
+            3639.59
+          ],
+          "turnoverYuan": 743141960000,
+          "quoteDate": "2026-12-08",
+          "reference": false,
+          "quoteLabel": "当日收盘报价",
+          "group": "A股",
+          "sourceUrl": "https://gu.qq.com/sh000001"
+        },
+        {
+          "id": "sz",
+          "name": "深证成指",
+          "code": "399001.SZ",
+          "category": "A股",
+          "value": "10,768.18",
+          "rawValue": 10768.18,
+          "previousClose": 10599.24,
+          "change": 1.59,
+          "time": "16:14:30",
+          "asOf": "2026-12-08T08:14:30.000Z",
+          "sourceLocalTime": "20261208161430",
+          "exchangeTimezone": "Asia/Shanghai",
+          "source": "腾讯财经",
+          "status": "quoted",
+          "trend": [
+            10590.28,
+            10504.24,
+            10571.61,
+            10575.91,
+            10614.42,
+            10674.62,
+            10644.29,
+            10613.43,
+            10668.88,
+            10670.26,
+            10647.55,
+            10701.75,
+            10743.92,
+            10728.96,
+            10739.5,
+            10783.41,
+            10778.06,
+            10776.43,
+            10739.59,
+            10732.61,
+            10722.93,
+            10738.02,
+            10746.61,
+            10737.8,
+            10722.64,
+            10735.78,
+            10748.45,
+            10764.91,
+            10773.63,
+            10759.4,
+            10769.7
+          ],
+          "turnoverYuan": 814598760000,
+          "quoteDate": "2026-12-08",
+          "reference": false,
+          "quoteLabel": "当日收盘报价",
+          "group": "A股",
+          "sourceUrl": "https://gu.qq.com/sz399001"
+        },
+        {
+          "id": "cy",
+          "name": "创业板指",
+          "code": "399006.SZ",
+          "category": "A股",
+          "value": "2,335.84",
+          "rawValue": 2335.84,
+          "previousClose": 2301.07,
+          "change": 1.51,
+          "time": "16:13:45",
+          "asOf": "2026-12-08T08:13:45.000Z",
+          "sourceLocalTime": "20261208161345",
+          "exchangeTimezone": "Asia/Shanghai",
+          "source": "腾讯财经",
+          "status": "quoted",
+          "trend": [
+            2298.33,
+            2268.8,
+            2288.17,
+            2285.9,
+            2297.39,
+            2314.49,
+            2303.66,
+            2294.08,
+            2310.31,
+            2309.91,
+            2301.36,
+            2319.57,
+            2332.44,
+            2329.66,
+            2331.94,
+            2346.22,
+            2346.66,
+            2345.26,
+            2334.11,
+            2329.09,
+            2325.15,
+            2329.5,
+            2332.18,
+            2327.47,
+            2323.2,
+            2326.84,
+            2330.14,
+            2334.98,
+            2337.79,
+            2333.01,
+            2335.8
+          ],
+          "turnoverYuan": null,
+          "quoteDate": "2026-12-08",
+          "reference": false,
+          "quoteLabel": "当日收盘报价",
+          "group": "A股",
+          "sourceUrl": "https://gu.qq.com/sz399006"
+        },
+        {
+          "id": "kc",
+          "name": "科创 50",
+          "code": "000688.SH",
+          "category": "A股",
+          "value": "1,366.16",
+          "rawValue": 1366.16,
+          "previousClose": 1328.37,
+          "change": 2.84,
+          "time": "16:14:09",
+          "asOf": "2026-12-08T08:14:09.000Z",
+          "sourceLocalTime": "20261208161409",
+          "exchangeTimezone": "Asia/Shanghai",
+          "source": "腾讯财经",
+          "status": "quoted",
+          "trend": [
+            1330.27,
+            1300.76,
+            1313.61,
+            1309.7,
+            1337.88,
+            1342.3,
+            1340.63,
+            1330.22,
+            1339.39,
+            1336.21,
+            1331.83,
+            1341.92,
+            1352.54,
+            1348.15,
+            1349.82,
+            1369.17,
+            1372.94,
+            1377.22,
+            1368.97,
+            1363.68,
+            1360.17,
+            1363.34,
+            1364.68,
+            1359.88,
+            1356.17,
+            1357.7,
+            1362.92,
+            1364.96,
+            1367.82,
+            1365.17,
+            1366.59
+          ],
+          "turnoverYuan": null,
+          "quoteDate": "2026-12-08",
+          "reference": false,
+          "quoteLabel": "当日收盘报价",
+          "group": "A股",
+          "sourceUrl": "https://gu.qq.com/sh000688"
+        }
+      ],
+      "intraday": [
+        {
+          "date": "2026-12-08",
+          "time": "09:30",
+          "value": 3600.1,
+          "volume": 45.9
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:31",
+          "value": 3594.06,
+          "volume": 202.11
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:32",
+          "value": 3592.66,
+          "volume": 115.55
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:33",
+          "value": 3590.78,
+          "volume": 90.25
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:34",
+          "value": 3588.14,
+          "volume": 84.54
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:35",
+          "value": 3586.04,
+          "volume": 88.13
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:36",
+          "value": 3585.66,
+          "volume": 81.96
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:37",
+          "value": 3585.44,
+          "volume": 74.21
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:38",
+          "value": 3583.69,
+          "volume": 72.96
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:39",
+          "value": 3585.08,
+          "volume": 71.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:40",
+          "value": 3588.48,
+          "volume": 65.39
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:41",
+          "value": 3588.37,
+          "volume": 70.39
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:42",
+          "value": 3590.28,
+          "volume": 56.23
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:43",
+          "value": 3589.58,
+          "volume": 50.63
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:44",
+          "value": 3593.19,
+          "volume": 50.83
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:45",
+          "value": 3592.33,
+          "volume": 56.64
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:46",
+          "value": 3593.57,
+          "volume": 47.34
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:47",
+          "value": 3592.12,
+          "volume": 54.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:48",
+          "value": 3593.96,
+          "volume": 43.87
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:49",
+          "value": 3591.34,
+          "volume": 48.07
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:50",
+          "value": 3593.02,
+          "volume": 45.97
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:51",
+          "value": 3593.16,
+          "volume": 49.36
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:52",
+          "value": 3592.17,
+          "volume": 43.07
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:53",
+          "value": 3593.01,
+          "volume": 47.14
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:54",
+          "value": 3590.96,
+          "volume": 40.54
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:55",
+          "value": 3592.12,
+          "volume": 38.99
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:56",
+          "value": 3590.81,
+          "volume": 32.43
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:57",
+          "value": 3592.55,
+          "volume": 33.99
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:58",
+          "value": 3594.22,
+          "volume": 38.66
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:59",
+          "value": 3598.73,
+          "volume": 52.5
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:00",
+          "value": 3597.86,
+          "volume": 53.26
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:01",
+          "value": 3600.38,
+          "volume": 48.75
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:02",
+          "value": 3600.6,
+          "volume": 44.08
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:03",
+          "value": 3601.49,
+          "volume": 50.05
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:04",
+          "value": 3601.67,
+          "volume": 43.94
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:05",
+          "value": 3599.61,
+          "volume": 43.44
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:06",
+          "value": 3601.76,
+          "volume": 40.68
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:07",
+          "value": 3603.83,
+          "volume": 52.29
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:08",
+          "value": 3606.86,
+          "volume": 64.07
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:09",
+          "value": 3610.38,
+          "volume": 51.77
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:10",
+          "value": 3609.8,
+          "volume": 46.38
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:11",
+          "value": 3611.34,
+          "volume": 58.68
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:12",
+          "value": 3610.2,
+          "volume": 40.65
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:13",
+          "value": 3607.97,
+          "volume": 50.18
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:14",
+          "value": 3607.13,
+          "volume": 35.16
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:15",
+          "value": 3605.96,
+          "volume": 31.6
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:16",
+          "value": 3607.89,
+          "volume": 34.41
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:17",
+          "value": 3605.77,
+          "volume": 27.72
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:18",
+          "value": 3606.2,
+          "volume": 33.49
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:19",
+          "value": 3607.21,
+          "volume": 31.58
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:20",
+          "value": 3607.49,
+          "volume": 31.35
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:21",
+          "value": 3604.73,
+          "volume": 32.85
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:22",
+          "value": 3603.84,
+          "volume": 27.77
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:23",
+          "value": 3601.65,
+          "volume": 27.25
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:24",
+          "value": 3601.03,
+          "volume": 26.18
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:25",
+          "value": 3600.45,
+          "volume": 26.09
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:26",
+          "value": 3600.71,
+          "volume": 24.9
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:27",
+          "value": 3601.83,
+          "volume": 24.37
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:28",
+          "value": 3601.76,
+          "volume": 22.38
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:29",
+          "value": 3602.31,
+          "volume": 17.97
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:30",
+          "value": 3602.28,
+          "volume": 18.76
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:31",
+          "value": 3605.36,
+          "volume": 25.9
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:32",
+          "value": 3605.81,
+          "volume": 30.33
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:33",
+          "value": 3605.88,
+          "volume": 26.06
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:34",
+          "value": 3607.79,
+          "volume": 30.04
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:35",
+          "value": 3606.45,
+          "volume": 25.43
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:36",
+          "value": 3604.82,
+          "volume": 26.82
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:37",
+          "value": 3606.01,
+          "volume": 23.76
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:38",
+          "value": 3606.93,
+          "volume": 21.11
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:39",
+          "value": 3607.52,
+          "volume": 23.56
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:40",
+          "value": 3606.8,
+          "volume": 22
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:41",
+          "value": 3604.45,
+          "volume": 20.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:42",
+          "value": 3605.81,
+          "volume": 21.59
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:43",
+          "value": 3604.38,
+          "volume": 18.48
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:44",
+          "value": 3603.52,
+          "volume": 15.19
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:45",
+          "value": 3604.82,
+          "volume": 17.34
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:46",
+          "value": 3604.06,
+          "volume": 16.12
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:47",
+          "value": 3602.83,
+          "volume": 17.41
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:48",
+          "value": 3602.32,
+          "volume": 18.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:49",
+          "value": 3602.82,
+          "volume": 17.2
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:50",
+          "value": 3603.85,
+          "volume": 15.86
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:51",
+          "value": 3604.87,
+          "volume": 26.55
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:52",
+          "value": 3606.25,
+          "volume": 19.92
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:53",
+          "value": 3606.34,
+          "volume": 19.66
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:54",
+          "value": 3606.59,
+          "volume": 21.7
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:55",
+          "value": 3610.16,
+          "volume": 30.5
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:56",
+          "value": 3610.89,
+          "volume": 46.38
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:57",
+          "value": 3611.53,
+          "volume": 24.08
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:58",
+          "value": 3612.01,
+          "volume": 25.96
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:59",
+          "value": 3612.5,
+          "volume": 23.32
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:00",
+          "value": 3612.85,
+          "volume": 25.72
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:01",
+          "value": 3614.1,
+          "volume": 28.15
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:02",
+          "value": 3617.55,
+          "volume": 42.64
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:03",
+          "value": 3619.79,
+          "volume": 36.95
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:04",
+          "value": 3620.63,
+          "volume": 41.79
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:05",
+          "value": 3619.63,
+          "volume": 34.78
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:06",
+          "value": 3620.46,
+          "volume": 28.65
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:07",
+          "value": 3617.95,
+          "volume": 29.1
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:08",
+          "value": 3617.81,
+          "volume": 25.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:09",
+          "value": 3616.77,
+          "volume": 25.87
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:10",
+          "value": 3615.31,
+          "volume": 20.51
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:11",
+          "value": 3615.17,
+          "volume": 18.75
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:12",
+          "value": 3618.89,
+          "volume": 18.05
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:13",
+          "value": 3616.27,
+          "volume": 19.69
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:14",
+          "value": 3618.53,
+          "volume": 19.79
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:15",
+          "value": 3620.42,
+          "volume": 24.06
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:16",
+          "value": 3618.81,
+          "volume": 21.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:17",
+          "value": 3618.07,
+          "volume": 19.07
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:18",
+          "value": 3619.51,
+          "volume": 18.52
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:19",
+          "value": 3622.75,
+          "volume": 28.92
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:20",
+          "value": 3620.46,
+          "volume": 28.57
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:21",
+          "value": 3622.88,
+          "volume": 21.71
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:22",
+          "value": 3622.36,
+          "volume": 24.27
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:23",
+          "value": 3620.32,
+          "volume": 21.6
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:24",
+          "value": 3621.69,
+          "volume": 19.56
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:25",
+          "value": 3621.71,
+          "volume": 18.47
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:26",
+          "value": 3622.1,
+          "volume": 19
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:27",
+          "value": 3620.83,
+          "volume": 15.68
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:28",
+          "value": 3623.29,
+          "volume": 27.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:29",
+          "value": 3627.18,
+          "volume": 44.73
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:30",
+          "value": 3632.99,
+          "volume": 56.79
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:01",
+          "value": 3633.11,
+          "volume": 180.22
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:02",
+          "value": 3632.75,
+          "volume": 51.22
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:03",
+          "value": 3638.01,
+          "volume": 49.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:04",
+          "value": 3640.95,
+          "volume": 54.84
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:05",
+          "value": 3637.32,
+          "volume": 44.1
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:06",
+          "value": 3637.65,
+          "volume": 34.32
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:07",
+          "value": 3635.85,
+          "volume": 32.62
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:08",
+          "value": 3635.42,
+          "volume": 29.13
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:09",
+          "value": 3637.99,
+          "volume": 28.64
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:10",
+          "value": 3635.17,
+          "volume": 30.85
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:11",
+          "value": 3636.29,
+          "volume": 25.45
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:12",
+          "value": 3635.4,
+          "volume": 22.71
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:13",
+          "value": 3635.45,
+          "volume": 20.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:14",
+          "value": 3636.45,
+          "volume": 22.13
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:15",
+          "value": 3638.61,
+          "volume": 25.19
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:16",
+          "value": 3637.54,
+          "volume": 24
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:17",
+          "value": 3635.42,
+          "volume": 26.7
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:18",
+          "value": 3634.27,
+          "volume": 24.32
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:19",
+          "value": 3634.27,
+          "volume": 27.58
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:20",
+          "value": 3632.97,
+          "volume": 20.75
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:21",
+          "value": 3632.12,
+          "volume": 20.55
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:22",
+          "value": 3633.98,
+          "volume": 20.09
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:23",
+          "value": 3632.22,
+          "volume": 20.61
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:24",
+          "value": 3631.93,
+          "volume": 20.32
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:25",
+          "value": 3631.67,
+          "volume": 19.57
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:26",
+          "value": 3631.82,
+          "volume": 18.87
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:27",
+          "value": 3631,
+          "volume": 17.47
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:28",
+          "value": 3630.51,
+          "volume": 16.57
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:29",
+          "value": 3630.38,
+          "volume": 18
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:30",
+          "value": 3630.47,
+          "volume": 20.41
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:31",
+          "value": 3630.63,
+          "volume": 18.9
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:32",
+          "value": 3628.39,
+          "volume": 27.08
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:33",
+          "value": 3627.76,
+          "volume": 33.04
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:34",
+          "value": 3629.43,
+          "volume": 23.3
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:35",
+          "value": 3630.16,
+          "volume": 19.99
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:36",
+          "value": 3630.2,
+          "volume": 17.88
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:37",
+          "value": 3629.31,
+          "volume": 14.31
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:38",
+          "value": 3630.35,
+          "volume": 15.72
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:39",
+          "value": 3629.1,
+          "volume": 15.48
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:40",
+          "value": 3630.95,
+          "volume": 17.53
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:41",
+          "value": 3632.09,
+          "volume": 18.76
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:42",
+          "value": 3633.95,
+          "volume": 28.05
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:43",
+          "value": 3632.29,
+          "volume": 16.46
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:44",
+          "value": 3631.54,
+          "volume": 14.37
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:45",
+          "value": 3630.96,
+          "volume": 13.59
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:46",
+          "value": 3632.48,
+          "volume": 13.66
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:47",
+          "value": 3633.24,
+          "volume": 14.68
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:48",
+          "value": 3634.58,
+          "volume": 14.04
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:49",
+          "value": 3633.84,
+          "volume": 12.83
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:50",
+          "value": 3634.49,
+          "volume": 13.75
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:51",
+          "value": 3635.49,
+          "volume": 17.76
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:52",
+          "value": 3634.82,
+          "volume": 16.29
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:53",
+          "value": 3635.42,
+          "volume": 14.03
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:54",
+          "value": 3634.77,
+          "volume": 15.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:55",
+          "value": 3634.34,
+          "volume": 12.14
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:56",
+          "value": 3634.93,
+          "volume": 12.84
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:57",
+          "value": 3634.88,
+          "volume": 13.42
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:58",
+          "value": 3633.57,
+          "volume": 12.47
+        },
+        {
+          "date": "2026-12-08",
+          "time": "13:59",
+          "value": 3632.79,
+          "volume": 11.92
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:00",
+          "value": 3631.9,
+          "volume": 13.85
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:01",
+          "value": 3631.82,
+          "volume": 19.08
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:02",
+          "value": 3633.44,
+          "volume": 20.23
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:03",
+          "value": 3634.54,
+          "volume": 16.63
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:04",
+          "value": 3634.1,
+          "volume": 13.33
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:05",
+          "value": 3635.65,
+          "volume": 17.36
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:06",
+          "value": 3634.03,
+          "volume": 15.71
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:07",
+          "value": 3636.73,
+          "volume": 16.28
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:08",
+          "value": 3636.15,
+          "volume": 17
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:09",
+          "value": 3635.16,
+          "volume": 15.65
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:10",
+          "value": 3633.1,
+          "volume": 18.3
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:11",
+          "value": 3632.41,
+          "volume": 15.12
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:12",
+          "value": 3634.31,
+          "volume": 16.96
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:13",
+          "value": 3633.78,
+          "volume": 12.43
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:14",
+          "value": 3634.71,
+          "volume": 13.61
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:15",
+          "value": 3637.31,
+          "volume": 16.75
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:16",
+          "value": 3636.34,
+          "volume": 15.79
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:17",
+          "value": 3635.04,
+          "volume": 12.01
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:18",
+          "value": 3635.33,
+          "volume": 13.49
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:19",
+          "value": 3635.45,
+          "volume": 12.67
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:20",
+          "value": 3637.31,
+          "volume": 17.82
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:21",
+          "value": 3638.09,
+          "volume": 19.06
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:22",
+          "value": 3636.38,
+          "volume": 16.94
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:23",
+          "value": 3637.76,
+          "volume": 16.39
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:24",
+          "value": 3637.66,
+          "volume": 14.59
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:25",
+          "value": 3637.67,
+          "volume": 15.67
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:26",
+          "value": 3636.97,
+          "volume": 18.02
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:27",
+          "value": 3637.5,
+          "volume": 16.96
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:28",
+          "value": 3637.41,
+          "volume": 18.3
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:29",
+          "value": 3638.58,
+          "volume": 23.93
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:30",
+          "value": 3639.97,
+          "volume": 24.62
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:31",
+          "value": 3640.78,
+          "volume": 35.45
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:32",
+          "value": 3640.12,
+          "volume": 23.17
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:33",
+          "value": 3641.05,
+          "volume": 23.12
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:34",
+          "value": 3641.65,
+          "volume": 23.12
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:35",
+          "value": 3640.89,
+          "volume": 20.09
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:36",
+          "value": 3643.1,
+          "volume": 27.87
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:37",
+          "value": 3643.97,
+          "volume": 31.7
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:38",
+          "value": 3643.16,
+          "volume": 23.87
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:39",
+          "value": 3643.79,
+          "volume": 27.2
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:40",
+          "value": 3641.47,
+          "volume": 26.38
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:41",
+          "value": 3642.6,
+          "volume": 26.46
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:42",
+          "value": 3642.58,
+          "volume": 26.81
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:43",
+          "value": 3642.92,
+          "volume": 25.14
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:44",
+          "value": 3642.87,
+          "volume": 24.4
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:45",
+          "value": 3642.97,
+          "volume": 24.22
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:46",
+          "value": 3642.94,
+          "volume": 27.93
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:47",
+          "value": 3643.8,
+          "volume": 27.97
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:48",
+          "value": 3643.23,
+          "volume": 29.5
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:49",
+          "value": 3641.44,
+          "volume": 34.08
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:50",
+          "value": 3640.24,
+          "volume": 34.83
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:51",
+          "value": 3640.11,
+          "volume": 35.77
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:52",
+          "value": 3640.45,
+          "volume": 33.39
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:53",
+          "value": 3640.3,
+          "volume": 36.42
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:54",
+          "value": 3640.74,
+          "volume": 35.54
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:55",
+          "value": 3641.29,
+          "volume": 40.61
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:56",
+          "value": 3641.9,
+          "volume": 47.19
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:57",
+          "value": 3642.1,
+          "volume": 52.55
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:58",
+          "value": 3641.73,
+          "volume": 2.86
+        },
+        {
+          "date": "2026-12-08",
+          "time": "14:59",
+          "value": 3641.73,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-08",
+          "time": "15:00",
+          "value": 3639.59,
+          "volume": 84.08
+        }
+      ],
+      "candles": [
+        {
+          "date": "10-14",
+          "tradeDate": "2026-10-14",
+          "values": [
+            3790.63,
+            3767.23,
+            3761.96,
+            3811.81
+          ],
+          "volume": 6624.92
+        },
+        {
+          "date": "10-15",
+          "tradeDate": "2026-10-15",
+          "values": [
+            3710.7,
+            3707.48,
+            3674.82,
+            3724.56
+          ],
+          "volume": 7743.92
+        },
+        {
+          "date": "10-16",
+          "tradeDate": "2026-10-16",
+          "values": [
+            3723.8,
+            3716.28,
+            3681.28,
+            3750.77
+          ],
+          "volume": 7324.75
+        },
+        {
+          "date": "10-19",
+          "tradeDate": "2026-10-19",
+          "values": [
+            3694.12,
+            3730.92,
+            3692.29,
+            3743.8
+          ],
+          "volume": 6870.1
+        },
+        {
+          "date": "10-20",
+          "tradeDate": "2026-10-20",
+          "values": [
+            3718.44,
+            3735.37,
+            3702.44,
+            3740.07
+          ],
+          "volume": 6999.7
+        },
+        {
+          "date": "10-21",
+          "tradeDate": "2026-10-21",
+          "values": [
+            3740.57,
+            3713.03,
+            3703.12,
+            3743.08
+          ],
+          "volume": 6427.52
+        },
+        {
+          "date": "10-22",
+          "tradeDate": "2026-10-22",
+          "values": [
+            3714.48,
+            3658.03,
+            3649.86,
+            3714.48
+          ],
+          "volume": 7060.96
+        },
+        {
+          "date": "10-23",
+          "tradeDate": "2026-10-23",
+          "values": [
+            3623.57,
+            3690.48,
+            3574.27,
+            3691.4
+          ],
+          "volume": 8986.67
+        },
+        {
+          "date": "10-26",
+          "tradeDate": "2026-10-26",
+          "values": [
+            3671,
+            3697.52,
+            3664.82,
+            3699.01
+          ],
+          "volume": 7465.28
+        },
+        {
+          "date": "10-27",
+          "tradeDate": "2026-10-27",
+          "values": [
+            3698.44,
+            3648.3,
+            3648.3,
+            3708.2
+          ],
+          "volume": 6724.14
+        },
+        {
+          "date": "10-28",
+          "tradeDate": "2026-10-28",
+          "values": [
+            3676.92,
+            3681.47,
+            3652.37,
+            3684.49
+          ],
+          "volume": 7510.19
+        },
+        {
+          "date": "10-29",
+          "tradeDate": "2026-10-29",
+          "values": [
+            3676.77,
+            3651.43,
+            3645.26,
+            3678.46
+          ],
+          "volume": 7156.21
+        },
+        {
+          "date": "10-30",
+          "tradeDate": "2026-10-30",
+          "values": [
+            3605.65,
+            3599.02,
+            3595.26,
+            3660.21
+          ],
+          "volume": 7642.27
+        },
+        {
+          "date": "11-02",
+          "tradeDate": "2026-11-02",
+          "values": [
+            3614.31,
+            3638.03,
+            3594.77,
+            3648.13
+          ],
+          "volume": 8474.59
+        },
+        {
+          "date": "11-03",
+          "tradeDate": "2026-11-03",
+          "values": [
+            3624.58,
+            3608.1,
+            3580.38,
+            3624.58
+          ],
+          "volume": 8108.29
+        },
+        {
+          "date": "11-04",
+          "tradeDate": "2026-11-04",
+          "values": [
+            3605.39,
+            3686.17,
+            3590.8,
+            3686.17
+          ],
+          "volume": 9532.65
+        },
+        {
+          "date": "11-05",
+          "tradeDate": "2026-11-05",
+          "values": [
+            3646.57,
+            3689.91,
+            3646.57,
+            3701.59
+          ],
+          "volume": 9797.12
+        },
+        {
+          "date": "11-06",
+          "tradeDate": "2026-11-06",
+          "values": [
+            3612.15,
+            3649.18,
+            3610.2,
+            3660.49
+          ],
+          "volume": 7726.35
+        },
+        {
+          "date": "11-09",
+          "tradeDate": "2026-11-09",
+          "values": [
+            3659.02,
+            3660.79,
+            3653.05,
+            3679.09
+          ],
+          "volume": 6825.33
+        },
+        {
+          "date": "11-10",
+          "tradeDate": "2026-11-10",
+          "values": [
+            3682.04,
+            3663.72,
+            3660.72,
+            3683.73
+          ],
+          "volume": 6739.52
+        },
+        {
+          "date": "11-11",
+          "tradeDate": "2026-11-11",
+          "values": [
+            3655.66,
+            3680.64,
+            3650.31,
+            3689.65
+          ],
+          "volume": 7361.55
+        },
+        {
+          "date": "11-12",
+          "tradeDate": "2026-11-12",
+          "values": [
+            3673.06,
+            3655.83,
+            3647.44,
+            3699.58
+          ],
+          "volume": 8795.37
+        },
+        {
+          "date": "11-13",
+          "tradeDate": "2026-11-13",
+          "values": [
+            3658.72,
+            3634.35,
+            3623.84,
+            3669.44
+          ],
+          "volume": 7706.14
+        },
+        {
+          "date": "11-16",
+          "tradeDate": "2026-11-16",
+          "values": [
+            3611.54,
+            3602.57,
+            3586.57,
+            3623.12
+          ],
+          "volume": 7062.14
+        },
+        {
+          "date": "11-17",
+          "tradeDate": "2026-11-17",
+          "values": [
+            3585.67,
+            3584.58,
+            3565.59,
+            3604.98
+          ],
+          "volume": 6905.15
+        },
+        {
+          "date": "11-18",
+          "tradeDate": "2026-11-18",
+          "values": [
+            3596.55,
+            3587.83,
+            3560.45,
+            3596.55
+          ],
+          "volume": 6502.32
+        },
+        {
+          "date": "11-19",
+          "tradeDate": "2026-11-19",
+          "values": [
+            3583.12,
+            3577.62,
+            3547.94,
+            3584.28
+          ],
+          "volume": 6369.09
+        },
+        {
+          "date": "11-20",
+          "tradeDate": "2026-11-20",
+          "values": [
+            3527.3,
+            3533.79,
+            3500.83,
+            3538.27
+          ],
+          "volume": 7025.74
+        },
+        {
+          "date": "11-23",
+          "tradeDate": "2026-11-23",
+          "values": [
+            3503.52,
+            3538.95,
+            3476.65,
+            3544.6
+          ],
+          "volume": 7385
+        },
+        {
+          "date": "11-24",
+          "tradeDate": "2026-11-24",
+          "values": [
+            3567.84,
+            3548.37,
+            3539.01,
+            3585.22
+          ],
+          "volume": 7718.61
+        },
+        {
+          "date": "11-25",
+          "tradeDate": "2026-11-25",
+          "values": [
+            3522.59,
+            3476.47,
+            3468.65,
+            3526.34
+          ],
+          "volume": 6527.09
+        },
+        {
+          "date": "11-26",
+          "tradeDate": "2026-11-26",
+          "values": [
+            3490.14,
+            3476.88,
+            3455.04,
+            3497.81
+          ],
+          "volume": 6133.33
+        },
+        {
+          "date": "11-27",
+          "tradeDate": "2026-11-27",
+          "values": [
+            3482.38,
+            3606.49,
+            3467.41,
+            3610.72
+          ],
+          "volume": 9297.77
+        },
+        {
+          "date": "11-30",
+          "tradeDate": "2026-11-30",
+          "values": [
+            3600.54,
+            3674.49,
+            3592.51,
+            3674.49
+          ],
+          "volume": 10948.2
+        },
+        {
+          "date": "12-01",
+          "tradeDate": "2026-12-01",
+          "values": [
+            3644.2,
+            3653.22,
+            3640.41,
+            3667.18
+          ],
+          "volume": 8872.96
+        },
+        {
+          "date": "12-02",
+          "tradeDate": "2026-12-02",
+          "values": [
+            3655.25,
+            3667.76,
+            3649.23,
+            3682.58
+          ],
+          "volume": 8354.37
+        },
+        {
+          "date": "12-03",
+          "tradeDate": "2026-12-03",
+          "values": [
+            3657.99,
+            3664.02,
+            3649.47,
+            3673.76
+          ],
+          "volume": 7287.2
+        },
+        {
+          "date": "12-04",
+          "tradeDate": "2026-12-04",
+          "values": [
+            3685.62,
+            3618.69,
+            3607.62,
+            3685.62
+          ],
+          "volume": 9341.6
+        },
+        {
+          "date": "12-07",
+          "tradeDate": "2026-12-07",
+          "values": [
+            3606.14,
+            3600.62,
+            3578,
+            3622.4
+          ],
+          "volume": 7332.21
+        },
+        {
+          "date": "12-08",
+          "tradeDate": "2026-12-08",
+          "values": [
+            3600.1,
+            3639.59,
+            3583.17,
+            3644.41
+          ],
+          "volume": 7431.42
+        }
+      ],
+      "sectors": [
+        {
+          "id": "BK1201",
+          "name": "电子",
+          "value": 3886.98,
+          "change": 4.32,
+          "flow": 126.85,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1201.html"
+        },
+        {
+          "id": "BK1036",
+          "name": "半导体",
+          "value": 2202.91,
+          "change": 4.84,
+          "flow": 103.32,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1036.html"
+        },
+        {
+          "id": "BK1207",
+          "name": "计算机",
+          "value": 1611.67,
+          "change": 2.92,
+          "flow": 9.23,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1207.html"
+        },
+        {
+          "id": "BK1205",
+          "name": "机械设备",
+          "value": 1263.52,
+          "change": 4.41,
+          "flow": 62.87,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1205.html"
+        },
+        {
+          "id": "BK1215",
+          "name": "通信",
+          "value": 1074.2,
+          "change": 3.47,
+          "flow": 37.67,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1215.html"
+        },
+        {
+          "id": "BK0448",
+          "name": "通信设备",
+          "value": 962.49,
+          "change": 3.39,
+          "flow": 32.91,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0448.html"
+        },
+        {
+          "id": "BK1331",
+          "name": "数字芯片设计",
+          "value": 912.98,
+          "change": 5.01,
+          "flow": 40.5,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1331.html"
+        },
+        {
+          "id": "BK1200",
+          "name": "电力设备",
+          "value": 810.49,
+          "change": 3.43,
+          "flow": 14.52,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1200.html"
+        },
+        {
+          "id": "BK0478",
+          "name": "有色金属",
+          "value": 760.18,
+          "change": 4.77,
+          "flow": 50.54,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0478.html"
+        },
+        {
+          "id": "BK1216",
+          "name": "医药生物",
+          "value": 751.74,
+          "change": 3.02,
+          "flow": 13.85,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1216.html"
+        },
+        {
+          "id": "BK1206",
+          "name": "基础化工",
+          "value": 677.73,
+          "change": 3.72,
+          "flow": 14.26,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1206.html"
+        },
+        {
+          "id": "BK0459",
+          "name": "元件",
+          "value": 666.2,
+          "change": 3.28,
+          "flow": 3.13,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0459.html"
+        },
+        {
+          "id": "BK1591",
+          "name": "通信网络设备及器件",
+          "value": 638.35,
+          "change": 3.86,
+          "flow": 23.77,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1591.html"
+        },
+        {
+          "id": "BK1340",
+          "name": "印制电路板",
+          "value": 573.5,
+          "change": 2.97,
+          "flow": 1.09,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1340.html"
+        },
+        {
+          "id": "BK1211",
+          "name": "汽车",
+          "value": 542.2,
+          "change": 3.72,
+          "flow": 19.19,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1211.html"
+        },
+        {
+          "id": "BK0545",
+          "name": "通用设备",
+          "value": 535.04,
+          "change": 4.57,
+          "flow": 26.15,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0545.html"
+        },
+        {
+          "id": "BK0737",
+          "name": "软件开发",
+          "value": 528.35,
+          "change": 2.96,
+          "flow": 11.82,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0737.html"
+        },
+        {
+          "id": "BK0438",
+          "name": "食品饮料",
+          "value": 444.29,
+          "change": 2.79,
+          "flow": -6.55,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0438.html"
+        },
+        {
+          "id": "BK0481",
+          "name": "汽车零部件",
+          "value": 433.97,
+          "change": 3.96,
+          "flow": 15.63,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0481.html"
+        },
+        {
+          "id": "BK1204",
+          "name": "国防军工",
+          "value": 432.67,
+          "change": 5.55,
+          "flow": 21.27,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1204.html"
+        },
+        {
+          "id": "BK1447",
+          "name": "垂直应用软件",
+          "value": 410.16,
+          "change": 3.19,
+          "flow": 14.62,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1447.html"
+        },
+        {
+          "id": "BK1326",
+          "name": "半导体设备",
+          "value": 402.51,
+          "change": 3.84,
+          "flow": 17.86,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1326.html"
+        },
+        {
+          "id": "BK1037",
+          "name": "消费电子",
+          "value": 401.03,
+          "change": 4.48,
+          "flow": 9.96,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1037.html"
+        },
+        {
+          "id": "BK0486",
+          "name": "传媒",
+          "value": 376.85,
+          "change": 3.56,
+          "flow": 18.15,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0486.html"
+        },
+        {
+          "id": "BK1283",
+          "name": "银行",
+          "value": 365.25,
+          "change": -0.25,
+          "flow": -18.49,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1283.html"
+        },
+        {
+          "id": "BK1338",
+          "name": "消费电子零部件及组装",
+          "value": 362.87,
+          "change": 4.47,
+          "flow": 8.92,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1338.html"
+        },
+        {
+          "id": "BK0735",
+          "name": "计算机设备",
+          "value": 362.06,
+          "change": 2.91,
+          "flow": 0.77,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0735.html"
+        },
+        {
+          "id": "BK0456",
+          "name": "家用电器",
+          "value": 350.14,
+          "change": 3.39,
+          "flow": -7.05,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0456.html"
+        },
+        {
+          "id": "BK1237",
+          "name": "自动化设备",
+          "value": 319.01,
+          "change": 4.95,
+          "flow": 13.7,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1237.html"
+        },
+        {
+          "id": "BK1446",
+          "name": "其他计算机设备",
+          "value": 312.75,
+          "change": 2.9,
+          "flow": 1.42,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1446.html"
+        },
+        {
+          "id": "BK1033",
+          "name": "电池",
+          "value": 306.5,
+          "change": 3.34,
+          "flow": 1.36,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1033.html"
+        },
+        {
+          "id": "BK0910",
+          "name": "专用设备",
+          "value": 302.53,
+          "change": 4.25,
+          "flow": 20.03,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0910.html"
+        },
+        {
+          "id": "BK1038",
+          "name": "光学光电子",
+          "value": 279.35,
+          "change": 4.01,
+          "flow": 8.7,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1038.html"
+        },
+        {
+          "id": "BK0538",
+          "name": "化学制品",
+          "value": 276.24,
+          "change": 3.79,
+          "flow": 4.14,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0538.html"
+        },
+        {
+          "id": "BK0427",
+          "name": "公用事业",
+          "value": 266.61,
+          "change": 2.1,
+          "flow": -3.79,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0427.html"
+        },
+        {
+          "id": "BK1287",
+          "name": "工业金属",
+          "value": 261.01,
+          "change": 3.77,
+          "flow": 18.1,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1287.html"
+        },
+        {
+          "id": "BK1325",
+          "name": "半导体材料",
+          "value": 258.26,
+          "change": 5,
+          "flow": 7.07,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1325.html"
+        },
+        {
+          "id": "BK0433",
+          "name": "农林牧渔",
+          "value": 236.55,
+          "change": 3.16,
+          "flow": 9.62,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0433.html"
+        },
+        {
+          "id": "BK0428",
+          "name": "电力",
+          "value": 234.55,
+          "change": 2.04,
+          "flow": -4.21,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0428.html"
+        },
+        {
+          "id": "BK1203",
+          "name": "非银金融",
+          "value": 226.39,
+          "change": 1.59,
+          "flow": 7.05,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1203.html"
+        },
+        {
+          "id": "BK0465",
+          "name": "化学制药",
+          "value": 222.73,
+          "change": 3.16,
+          "flow": 8.14,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0465.html"
+        },
+        {
+          "id": "BK1526",
+          "name": "底盘与发动机系统",
+          "value": 218.26,
+          "change": 4.15,
+          "flow": 10.27,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1526.html"
+        },
+        {
+          "id": "BK1329",
+          "name": "集成电路制造",
+          "value": 204.31,
+          "change": 4.2,
+          "flow": 9.5,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1329.html"
+        },
+        {
+          "id": "BK1405",
+          "name": "其他专用设备",
+          "value": 199.62,
+          "change": 4.29,
+          "flow": 17.21,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1405.html"
+        },
+        {
+          "id": "BK0727",
+          "name": "医疗服务",
+          "value": 197.64,
+          "change": 3.55,
+          "flow": 3.74,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0727.html"
+        },
+        {
+          "id": "BK0457",
+          "name": "电网设备",
+          "value": 195.59,
+          "change": 3.13,
+          "flow": 0.57,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0457.html"
+        },
+        {
+          "id": "BK1210",
+          "name": "交通运输",
+          "value": 194.05,
+          "change": 1.76,
+          "flow": -2.64,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1210.html"
+        },
+        {
+          "id": "BK1396",
+          "name": "金属制品",
+          "value": 187.42,
+          "change": 4.93,
+          "flow": 14.96,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1396.html"
+        },
+        {
+          "id": "BK1594",
+          "name": "化学制剂",
+          "value": 186.26,
+          "change": 3.05,
+          "flow": 7.39,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1594.html"
+        },
+        {
+          "id": "BK1027",
+          "name": "小金属",
+          "value": 184.88,
+          "change": 4.76,
+          "flow": 11.17,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1027.html"
+        },
+        {
+          "id": "BK1209",
+          "name": "建筑装饰",
+          "value": 178.76,
+          "change": 2.83,
+          "flow": 1.72,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1209.html"
+        },
+        {
+          "id": "BK1303",
+          "name": "锂电池",
+          "value": 176.88,
+          "change": 2.94,
+          "flow": -2.14,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1303.html"
+        },
+        {
+          "id": "BK0732",
+          "name": "贵金属",
+          "value": 176.65,
+          "change": 6.61,
+          "flow": 15.37,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0732.html"
+        },
+        {
+          "id": "BK1593",
+          "name": "通信终端及配件",
+          "value": 169.81,
+          "change": 1.7,
+          "flow": 0.83,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1593.html"
+        },
+        {
+          "id": "BK1213",
+          "name": "商贸零售",
+          "value": 166.24,
+          "change": 3.64,
+          "flow": 2.74,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1213.html"
+        },
+        {
+          "id": "BK1615",
+          "name": "铜",
+          "value": 150.77,
+          "change": 4.54,
+          "flow": 14.56,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1615.html"
+        },
+        {
+          "id": "BK0454",
+          "name": "塑料",
+          "value": 149.84,
+          "change": 4.48,
+          "flow": 3.61,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0454.html"
+        },
+        {
+          "id": "BK1212",
+          "name": "轻工制造",
+          "value": 149.36,
+          "change": 3.32,
+          "flow": 0.64,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1212.html"
+        },
+        {
+          "id": "BK1328",
+          "name": "集成电路封测",
+          "value": 149.24,
+          "change": 3.57,
+          "flow": 7.74,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1328.html"
+        },
+        {
+          "id": "BK1202",
+          "name": "房地产",
+          "value": 148.09,
+          "change": 3.25,
+          "flow": 4.02,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1202.html"
+        },
+        {
+          "id": "BK1327",
+          "name": "分立器件",
+          "value": 147.11,
+          "change": 6.23,
+          "flow": 13.96,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1327.html"
+        },
+        {
+          "id": "BK1031",
+          "name": "光伏设备",
+          "value": 146.89,
+          "change": 2.9,
+          "flow": 2.4,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1031.html"
+        },
+        {
+          "id": "BK1208",
+          "name": "建筑材料",
+          "value": 144.24,
+          "change": 3.24,
+          "flow": 0.72,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1208.html"
+        },
+        {
+          "id": "BK1592",
+          "name": "通信线缆及配套",
+          "value": 138.85,
+          "change": 4.63,
+          "flow": 7.83,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1592.html"
+        },
+        {
+          "id": "BK0458",
+          "name": "仪器仪表",
+          "value": 135.56,
+          "change": 4.2,
+          "flow": 4.5,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0458.html"
+        },
+        {
+          "id": "BK1600",
+          "name": "医疗研发外包",
+          "value": 134.42,
+          "change": 4.71,
+          "flow": 5.88,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1600.html"
+        },
+        {
+          "id": "BK1617",
+          "name": "黄金",
+          "value": 132.84,
+          "change": 6.92,
+          "flow": 11.99,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1617.html"
+        },
+        {
+          "id": "BK1330",
+          "name": "模拟芯片设计",
+          "value": 128.5,
+          "change": 5.03,
+          "flow": 6.7,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1330.html"
+        },
+        {
+          "id": "BK1334",
+          "name": "光学元件",
+          "value": 124.86,
+          "change": 3.6,
+          "flow": 4.45,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1334.html"
+        },
+        {
+          "id": "BK1041",
+          "name": "医疗器械",
+          "value": 124.43,
+          "change": 2.95,
+          "flow": 0.57,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1041.html"
+        },
+        {
+          "id": "BK0451",
+          "name": "房地产开发",
+          "value": 123.7,
+          "change": 3.17,
+          "flow": 2.96,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0451.html"
+        },
+        {
+          "id": "BK1448",
+          "name": "横向通用软件",
+          "value": 118.2,
+          "change": 2.29,
+          "flow": -2.8,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1448.html"
+        },
+        {
+          "id": "BK0436",
+          "name": "纺织服饰",
+          "value": 113.4,
+          "change": 3.47,
+          "flow": 1.37,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0436.html"
+        },
+        {
+          "id": "BK1408",
+          "name": "机器人",
+          "value": 112.56,
+          "change": 6.26,
+          "flow": 7.45,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1408.html"
+        },
+        {
+          "id": "BK1214",
+          "name": "社会服务",
+          "value": 112.1,
+          "change": 3.2,
+          "flow": 1.75,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1214.html"
+        },
+        {
+          "id": "BK0482",
+          "name": "一般零售",
+          "value": 111.79,
+          "change": 3.82,
+          "flow": 1.42,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0482.html"
+        },
+        {
+          "id": "BK0736",
+          "name": "通信服务",
+          "value": 111.71,
+          "change": 3.67,
+          "flow": 4.76,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0736.html"
+        },
+        {
+          "id": "BK1335",
+          "name": "面板",
+          "value": 109.01,
+          "change": 3.78,
+          "flow": 2.02,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1335.html"
+        },
+        {
+          "id": "BK0728",
+          "name": "环保",
+          "value": 103.33,
+          "change": 3.26,
+          "flow": -0.82,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0728.html"
+        },
+        {
+          "id": "BK0437",
+          "name": "煤炭",
+          "value": 101.5,
+          "change": 2.55,
+          "flow": 0.56,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0437.html"
+        },
+        {
+          "id": "BK0731",
+          "name": "农化制品",
+          "value": 98.43,
+          "change": 3.5,
+          "flow": 4.85,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0731.html"
+        },
+        {
+          "id": "BK1221",
+          "name": "数字媒体",
+          "value": 98.28,
+          "change": 4.81,
+          "flow": 6.02,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1221.html"
+        },
+        {
+          "id": "BK1241",
+          "name": "黑色家电",
+          "value": 97.28,
+          "change": 4.04,
+          "flow": -3.41,
+          "source": "东方财富",
+          "asOf": "2026-12-08T07:39:57.000Z",
+          "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1241.html"
+        }
+      ],
+      "events": [],
+      "news": [],
+      "sources": [
+        {
+          "id": "quotes",
+          "name": "腾讯财经",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "trends",
+          "name": "腾讯财经分钟线",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "extra",
+          "name": "东方财富跨市场",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "intraday",
+          "name": "东方财富分时",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "candles",
+          "name": "东方财富日 K",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "sectors",
+          "name": "东方财富板块",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "up",
+          "name": "东方财富涨停池",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "down",
+          "name": "东方财富跌停池",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "broken",
+          "name": "东方财富炸板池",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "bond",
+          "name": "东方财富国债收益率",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-08T08:14:33.392Z"
+        },
+        {
+          "id": "breadth",
+          "name": "东方财富全 A 股情绪",
+          "status": "error",
+          "lastSuccessAt": "2026-12-08T02:03:54.289Z",
+          "message": "HTTP 502"
+        },
+        {
+          "id": "overnight",
+          "name": "腾讯财经 · 隔夜日 K 收盘",
+          "status": "ok",
+          "lastSuccessAt": "2026-12-07T22:02:06.457Z"
+        }
+      ],
+      "limitThemes": [
+        {
+          "name": "通用设备",
+          "count": 8
+        },
+        {
+          "name": "汽车零部",
+          "count": 8
+        },
+        {
+          "name": "房地产开",
+          "count": 6
+        },
+        {
+          "name": "半导体",
+          "count": 5
+        },
+        {
+          "name": "专用设备",
+          "count": 5
+        },
+        {
+          "name": "一般零售",
+          "count": 3
+        },
+        {
+          "name": "通信服务",
+          "count": 3
+        },
+        {
+          "name": "航空装备",
+          "count": 3
+        },
+        {
+          "name": "军工电子",
+          "count": 3
+        },
+        {
+          "name": "金属新材",
+          "count": 2
+        },
+        {
+          "name": "电网设备",
+          "count": 2
+        },
+        {
+          "name": "消费电子",
+          "count": 2
+        },
+        {
+          "name": "饮料乳品",
+          "count": 2
+        },
+        {
+          "name": "农化制品",
+          "count": 2
+        },
+        {
+          "name": "通信设备",
+          "count": 2
+        },
+        {
+          "name": "渔业",
+          "count": 2
+        },
+        {
+          "name": "包装印刷",
+          "count": 2
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "count": 2
+        },
+        {
+          "name": "光学光电",
+          "count": 2
+        },
+        {
+          "name": "贵金属",
+          "count": 2
+        },
+        {
+          "name": "小金属",
+          "count": 2
+        },
+        {
+          "name": "化学制药",
+          "count": 2
+        },
+        {
+          "name": "酒店餐饮",
+          "count": 1
+        },
+        {
+          "name": "动物保健",
+          "count": 1
+        },
+        {
+          "name": "休闲食品",
+          "count": 1
+        },
+        {
+          "name": "装修建材",
+          "count": 1
+        },
+        {
+          "name": "白色家电",
+          "count": 1
+        },
+        {
+          "name": "专业工程",
+          "count": 1
+        },
+        {
+          "name": "非白酒",
+          "count": 1
+        },
+        {
+          "name": "工程机械",
+          "count": 1
+        },
+        {
+          "name": "农产品加",
+          "count": 1
+        },
+        {
+          "name": "电力",
+          "count": 1
+        },
+        {
+          "name": "其他电子",
+          "count": 1
+        },
+        {
+          "name": "饰品",
+          "count": 1
+        },
+        {
+          "name": "数字媒体",
+          "count": 1
+        },
+        {
+          "name": "化学制品",
+          "count": 1
+        },
+        {
+          "name": "软件开发",
+          "count": 1
+        },
+        {
+          "name": "化学原料",
+          "count": 1
+        },
+        {
+          "name": "服装家纺",
+          "count": 1
+        },
+        {
+          "name": "商用车",
+          "count": 1
+        },
+        {
+          "name": "教育",
+          "count": 1
+        },
+        {
+          "name": "医疗器械",
+          "count": 1
+        },
+        {
+          "name": "燃气Ⅱ",
+          "count": 1
+        },
+        {
+          "name": "水泥",
+          "count": 1
+        },
+        {
+          "name": "家电零部",
+          "count": 1
+        },
+        {
+          "name": "风电设备",
+          "count": 1
+        },
+        {
+          "name": "装修装饰",
+          "count": 1
+        },
+        {
+          "name": "电机Ⅱ",
+          "count": 1
+        },
+        {
+          "name": "饲料",
+          "count": 1
+        },
+        {
+          "name": "文娱用品",
+          "count": 1
+        },
+        {
+          "name": "光伏设备",
+          "count": 1
+        },
+        {
+          "name": "自动化设",
+          "count": 1
+        }
+      ],
+      "sentiment": {
+        "up": 4513,
+        "down": 931,
+        "flat": 135,
+        "moneyEffect": 1.1,
+        "temperature": 80.9,
+        "percentile": null,
+        "breadth": {
+          "date": "2026-12-08",
+          "up": 4513,
+          "down": 931,
+          "flat": 135,
+          "moneyEffect": 1.1,
+          "temperature": 80.9,
+          "sampleCount": 5579,
+          "totalListed": 5935,
+          "excludedCount": 356,
+          "complete": true,
+          "asOf": "2026-12-08T02:04:09.000Z",
+          "oldestQuoteAt": "2026-12-08T02:02:42.000Z",
+          "collectedAt": "2026-12-08T02:04:13.250Z",
+          "collectionStartedAt": "2026-12-08T02:03:59.994Z",
+          "isCloseSample": false,
+          "source": {
+            "name": "东方财富 · 全 A 股行情",
+            "url": "https://quote.eastmoney.com/center/gridlist.html#hs_a_board"
+          },
+          "scope": "沪深京 A 股当日有成交且报价有效的股票；剔除停牌、无有效报价与非当日行情",
+          "method": "日涨跌幅中位数；市场温度 = 上涨家数 / 有效成交家数 × 100",
+          "percentile": null,
+          "historyCount": 16,
+          "historyWindow": 250
+        },
+        "limitUp": 108,
+        "limitDown": 4,
+        "height": 3,
+        "brokenRate": 18.8
+      },
+      "recap": {
+        "regime": "收盘事实",
+        "summary": "A 股收盘记录已保存",
+        "turnover": "1.56",
+        "turnoverDelta": "",
+        "mainline": null,
+        "support": null,
+        "resistance": null,
+        "paragraphs": [
+          {
+            "title": "盘面事实",
+            "brief": "上证指数 3,639.59，涨跌幅 +1.08%。沪深指数口径成交额合计约 1.56 万亿元。报价时间 2026-12-08 16:14:27 北京时间。",
+            "full": "上证指数 3,639.59，涨跌幅 +1.08%。沪深指数口径成交额合计约 1.56 万亿元。报价时间 2026-12-08 16:14:27 北京时间。"
+          },
+          {
+            "title": "板块观察",
+            "brief": "已采集的行业板块样本中，黄金 +6.92%、贵金属 +6.61%、机器人 +6.26%。数据来自东方财富，不作为因果结论。",
+            "full": "已采集的行业板块样本中，黄金 +6.92%、贵金属 +6.61%、机器人 +6.26%。数据来自东方财富，不作为因果结论。"
+          },
+          {
+            "title": "明日观察",
+            "brief": "保留当日收盘事实；主线归因、预测与关键位仍待人工确认。",
+            "full": "保留当日收盘事实；主线归因、预测与关键位仍待人工确认。"
+          }
+        ]
+      },
+      "marketContext": {
+        "phase": "close-observed",
+        "label": "当日收盘报价",
+        "hasTodayQuote": true,
+        "quoteDate": "2026-12-08"
+      },
+      "sourceLinks": {
+        "price": {
+          "name": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        "sectors": {
+          "name": "东方财富 · 行业板块",
+          "url": "https://quote.eastmoney.com/center/boardlist.html#industry_board"
+        },
+        "flows": {
+          "name": "东方财富 · 行业资金",
+          "url": "https://data.eastmoney.com/bkzj/hy.html"
+        },
+        "limits": {
+          "name": "东方财富 · 涨停板池",
+          "url": "https://quote.eastmoney.com/ztb/detail#type=ztgc"
+        }
+      },
+      "overnight": {
+        "policy": "previous-us-session-close",
+        "aShareDate": "2026-12-08",
+        "usTradeDate": "2026-12-07",
+        "status": "locked",
+        "lockedAt": "2026-12-07T22:02:06.457Z"
+      }
+    },
+    "reconstructed": false
+  },
+  "closeStatus": "closed",
+  "marketOverview": {
+    "date": "2026-12-08",
+    "collectedAt": "2026-12-08T15:46:27.874Z",
+    "markets": [
+      {
+        "id": "sh",
+        "name": "上证指数",
+        "code": "000001.SH",
+        "category": "A股",
+        "value": "3,639.59",
+        "rawValue": 3639.59,
+        "previousClose": 3600.62,
+        "change": 1.08,
+        "time": "16:14:27",
+        "asOf": "2026-12-08T08:14:27.000Z",
+        "sourceLocalTime": "20261208161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          3600.1,
+          3583.69,
+          3593.57,
+          3590.96,
+          3600.6,
+          3609.8,
+          3606.2,
+          3600.71,
+          3607.79,
+          3605.81,
+          3603.85,
+          3612.01,
+          3620.46,
+          3618.53,
+          3622.36,
+          3632.99,
+          3635.42,
+          3637.54,
+          3631.93,
+          3628.39,
+          3630.95,
+          3634.58,
+          3634.93,
+          3634.1,
+          3634.31,
+          3637.31,
+          3637.41,
+          3643.1,
+          3642.87,
+          3640.45,
+          3639.59
+        ],
+        "turnoverYuan": 743141960000,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000001"
+      },
+      {
+        "id": "sz",
+        "name": "深证成指",
+        "code": "399001.SZ",
+        "category": "A股",
+        "value": "10,768.18",
+        "rawValue": 10768.18,
+        "previousClose": 10599.24,
+        "change": 1.59,
+        "time": "16:14:30",
+        "asOf": "2026-12-08T08:14:30.000Z",
+        "sourceLocalTime": "20261208161430",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          10590.28,
+          10504.24,
+          10571.61,
+          10575.91,
+          10614.42,
+          10674.62,
+          10644.29,
+          10613.43,
+          10668.88,
+          10670.26,
+          10647.55,
+          10701.75,
+          10743.92,
+          10728.96,
+          10739.5,
+          10783.41,
+          10778.06,
+          10776.43,
+          10739.59,
+          10732.61,
+          10722.93,
+          10738.02,
+          10746.61,
+          10737.8,
+          10722.64,
+          10735.78,
+          10748.45,
+          10764.91,
+          10773.63,
+          10759.4,
+          10769.7
+        ],
+        "turnoverYuan": 814598760000,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399001"
+      },
+      {
+        "id": "cy",
+        "name": "创业板指",
+        "code": "399006.SZ",
+        "category": "A股",
+        "value": "2,335.84",
+        "rawValue": 2335.84,
+        "previousClose": 2301.07,
+        "change": 1.51,
+        "time": "16:14:45",
+        "asOf": "2026-12-08T08:14:45.000Z",
+        "sourceLocalTime": "20261208161445",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          2298.33,
+          2268.8,
+          2288.17,
+          2285.9,
+          2297.39,
+          2314.49,
+          2303.66,
+          2294.08,
+          2310.31,
+          2309.91,
+          2301.36,
+          2319.57,
+          2332.44,
+          2329.66,
+          2331.94,
+          2346.22,
+          2346.66,
+          2345.26,
+          2334.11,
+          2329.09,
+          2325.15,
+          2329.5,
+          2332.18,
+          2327.47,
+          2323.2,
+          2326.84,
+          2330.14,
+          2334.98,
+          2337.79,
+          2333.01,
+          2335.8
+        ],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399006"
+      },
+      {
+        "id": "kc",
+        "name": "科创 50",
+        "code": "000688.SH",
+        "category": "A股",
+        "value": "1,366.16",
+        "rawValue": 1366.16,
+        "previousClose": 1328.37,
+        "change": 2.84,
+        "time": "16:14:09",
+        "asOf": "2026-12-08T08:14:09.000Z",
+        "sourceLocalTime": "20261208161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          1330.27,
+          1300.76,
+          1313.61,
+          1309.7,
+          1337.88,
+          1342.3,
+          1340.63,
+          1330.22,
+          1339.39,
+          1336.21,
+          1331.83,
+          1341.92,
+          1352.54,
+          1348.15,
+          1349.82,
+          1369.17,
+          1372.94,
+          1377.22,
+          1368.97,
+          1363.68,
+          1360.17,
+          1363.34,
+          1364.68,
+          1359.88,
+          1356.17,
+          1357.7,
+          1362.92,
+          1364.96,
+          1367.82,
+          1365.17,
+          1366.59
+        ],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000688"
+      },
+      {
+        "id": "hk",
+        "name": "恒生指数",
+        "code": "HSI · 延迟",
+        "category": "全球",
+        "value": "22,552.78",
+        "rawValue": 22552.78,
+        "previousClose": 22351.86,
+        "change": 0.9,
+        "time": "18:31:11",
+        "asOf": "2026-12-08T10:31:11.000Z",
+        "sourceLocalTime": "2026/12/08 18:31:11",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSI"
+      },
+      {
+        "id": "sp",
+        "name": "标普 500",
+        "code": "SPX",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 7222.54,
+        "value": "7,222.54",
+        "change": -1.02,
+        "previousClose": 7297.07,
+        "quoteDate": "2026-12-07",
+        "tradeDate": "2026-12-07",
+        "exchangeQuoteDate": "2026-12-07",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-07 收盘 · 日K",
+        "collectedAt": "2026-12-07T22:02:06.457Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.INX",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-07",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "nas",
+        "name": "纳斯达克",
+        "code": "IXIC",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 23826.04,
+        "value": "23,826.04",
+        "change": -1.49,
+        "previousClose": 24186.78,
+        "quoteDate": "2026-12-07",
+        "tradeDate": "2026-12-07",
+        "exchangeQuoteDate": "2026-12-07",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-07 收盘 · 日K",
+        "collectedAt": "2026-12-07T22:02:06.457Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.IXIC",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-07",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "hs300",
+        "name": "沪深 300",
+        "code": "000300.SH",
+        "category": "A股",
+        "value": "4,013.84",
+        "rawValue": 4013.84,
+        "previousClose": 3994.11,
+        "change": 0.49,
+        "time": "16:14:09",
+        "asOf": "2026-12-08T08:14:09.000Z",
+        "sourceLocalTime": "20261208161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000300"
+      },
+      {
+        "id": "sz50",
+        "name": "上证 50",
+        "code": "000016.SH",
+        "category": "A股",
+        "value": "2,820.38",
+        "rawValue": 2820.38,
+        "previousClose": 2822.08,
+        "change": -0.06,
+        "time": "16:14:27",
+        "asOf": "2026-12-08T08:14:27.000Z",
+        "sourceLocalTime": "20261208161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000016"
+      },
+      {
+        "id": "zz500",
+        "name": "中证 500",
+        "code": "000905.SH",
+        "category": "A股",
+        "value": "6,523.39",
+        "rawValue": 6523.39,
+        "previousClose": 6354.94,
+        "change": 2.65,
+        "time": "16:14:09",
+        "asOf": "2026-12-08T08:14:09.000Z",
+        "sourceLocalTime": "20261208161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000905"
+      },
+      {
+        "id": "zz1000",
+        "name": "中证 1000",
+        "code": "000852.SH",
+        "category": "A股",
+        "value": "6,175.06",
+        "rawValue": 6175.06,
+        "previousClose": 5980.25,
+        "change": 3.26,
+        "time": "16:14:27",
+        "asOf": "2026-12-08T08:14:27.000Z",
+        "sourceLocalTime": "20261208161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000852"
+      },
+      {
+        "id": "bj50",
+        "name": "北证 50",
+        "code": "899050.BJ",
+        "category": "A股",
+        "value": "825.70",
+        "rawValue": 825.7,
+        "previousClose": 795.82,
+        "change": 3.75,
+        "time": "15:33:31",
+        "asOf": "2026-12-08T07:33:31.000Z",
+        "sourceLocalTime": "20261208153331",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/bj899050"
+      },
+      {
+        "id": "hktech",
+        "name": "恒生科技",
+        "code": "HSTECH · 延迟",
+        "category": "全球",
+        "value": "3,548.75",
+        "rawValue": 3548.75,
+        "previousClose": 3502.17,
+        "change": 1.33,
+        "time": "16:08:34",
+        "asOf": "2026-12-08T08:08:34.000Z",
+        "sourceLocalTime": "2026/12/08 16:08:34",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSTECH"
+      },
+      {
+        "id": "dji",
+        "name": "道琼斯",
+        "code": "DJI",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 50420.61,
+        "value": "50,420.61",
+        "change": -0.67,
+        "previousClose": 50760.79,
+        "quoteDate": "2026-12-07",
+        "tradeDate": "2026-12-07",
+        "exchangeQuoteDate": "2026-12-07",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-07 收盘 · 日K",
+        "collectedAt": "2026-12-07T22:02:06.457Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.DJI",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-07",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "oil",
+        "name": "布伦特原油",
+        "code": "USD / 桶 · 期货",
+        "category": "商品汇率",
+        "value": "89.78",
+        "rawValue": 89.78,
+        "change": -0.13,
+        "time": "23:46:01",
+        "asOf": "2026-12-08T15:46:01.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_OIL"
+      },
+      {
+        "id": "gold",
+        "name": "纽约黄金",
+        "code": "USD / 盎司 · 期货",
+        "category": "商品汇率",
+        "value": "3,806.81",
+        "rawValue": 3806.81,
+        "change": 0.58,
+        "time": "23:46:09",
+        "asOf": "2026-12-08T15:46:09.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_GC"
+      },
+      {
+        "id": "copper",
+        "name": "LME 铜",
+        "code": "USD / 吨",
+        "category": "商品汇率",
+        "value": "12,157.65",
+        "rawValue": 12157.65,
+        "change": 0.57,
+        "time": "23:46:05",
+        "asOf": "2026-12-08T15:46:05.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_CAD"
+      },
+      {
+        "id": "nk",
+        "name": "日经 225",
+        "code": "N225",
+        "category": "全球",
+        "value": "60,012.33",
+        "change": 0.65,
+        "time": "14:30:00",
+        "asOf": "2026-12-08T06:30:00.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "亚太",
+        "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+      },
+      {
+        "id": "fx",
+        "name": "美元 / 离岸人民币",
+        "code": "USD / CNH",
+        "category": "商品汇率",
+        "value": "6.6767",
+        "change": 0.14,
+        "time": "23:46:34",
+        "asOf": "2026-12-08T15:46:34.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-08",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-08",
+        "group": "汇率",
+        "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+      },
+      {
+        "id": "bond",
+        "name": "中国 10Y 国债",
+        "code": "到期收益率 · 日度",
+        "category": "商品汇率",
+        "value": "1.5461%",
+        "rawValue": 1.5461,
+        "change": -0.0023,
+        "time": "12-08 · 日度",
+        "asOf": null,
+        "quoteDate": "2026-12-08",
+        "frequency": "daily",
+        "source": "东方财富",
+        "status": "daily",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "日度 · 2026-12-08",
+        "group": "利率",
+        "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+      }
+    ],
+    "sources": [
+      {
+        "id": "quotes",
+        "name": "腾讯财经",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "trends",
+        "name": "腾讯财经分钟线",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "extra",
+        "name": "东方财富跨市场",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "intraday",
+        "name": "东方财富分时",
+        "status": "error",
+        "lastSuccessAt": "2026-12-08T14:49:37.500Z",
+        "message": "fetch failed"
+      },
+      {
+        "id": "candles",
+        "name": "东方财富日 K",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "sectors",
+        "name": "东方财富板块",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "up",
+        "name": "东方财富涨停池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "down",
+        "name": "东方财富跌停池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "broken",
+        "name": "东方财富炸板池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "bond",
+        "name": "东方财富国债收益率",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-08T15:46:27.874Z"
+      },
+      {
+        "id": "breadth",
+        "name": "东方财富全 A 股情绪",
+        "status": "error",
+        "lastSuccessAt": "2026-12-08T11:27:59.514Z",
+        "message": "The operation was aborted due to timeout"
+      },
+      {
+        "id": "overnight",
+        "name": "腾讯财经 · 隔夜日 K 收盘",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-07T22:02:06.457Z"
+      }
+    ],
+    "overnight": {
+      "policy": "previous-us-session-close",
+      "aShareDate": "2026-12-08",
+      "usTradeDate": "2026-12-07",
+      "status": "locked",
+      "lockedAt": "2026-12-07T22:02:06.457Z"
+    },
+    "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
+  },
+  "closeMessage": "A 股收盘盘面已独立保存；后续实时行情不覆盖该快照",
+  "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
+}

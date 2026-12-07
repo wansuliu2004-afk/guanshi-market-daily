@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-07",
   "cutoffAt": "2026-12-07T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-07T16:45:45.274Z",
   "createdAt": "2026-12-06T16:38:46.728Z",
-  "updatedAt": "2026-12-07T15:50:57.624Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-07T16:45:45.301Z",
+  "finalizedAt": "2026-12-07T16:45:45.301Z",
+  "status": "final",
   "news": {
     "date": "2026-12-07",
     "cutoffAt": "2026-12-07T16:00:00.000Z",
@@ -33,7 +33,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.2,
+        "score": 65.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 24,
@@ -70,7 +70,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 64,
+        "score": 64.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.8,
@@ -179,10 +179,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.4,
+        "score": 52.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.9,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -214,10 +214,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.9,
+        "score": 50,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.4,
+          "engagement": 17.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -227,43 +227,6 @@
           "银行"
         ],
         "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-5e3f240ca881d3aed70c",
-        "title": "半导体设备板块震荡走弱 茂莱光学等多股跌超10%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554374",
-        "summary": "财联社12月7日电，早盘半导体设备板块震荡走弱，茂莱光学、波长光电、菲沃泰跌超10%，盛剑科技触及跌停，福光股份、汇成真空、蓝英装备、超纯应材等跌幅靠前。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T01:49:28.000Z",
-        "date": "2026-12-07",
-        "time": "09:49",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554374"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948717184.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 48.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 7,
         "importance": "关注"
       },
       {
@@ -300,6 +263,43 @@
         "sectors": [
           "银行"
         ],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-5e3f240ca881d3aed70c",
+        "title": "半导体设备板块震荡走弱 茂莱光学等多股跌超10%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2554374",
+        "summary": "财联社12月7日电，早盘半导体设备板块震荡走弱，茂莱光学、波长光电、菲沃泰跌超10%，盛剑科技触及跌停，福光股份、汇成真空、蓝英装备、超纯应材等跌幅靠前。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T01:49:28.000Z",
+        "date": "2026-12-07",
+        "time": "09:49",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2554374"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612073948717184.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
         "rank": 8,
         "importance": "关注"
       },
@@ -321,10 +321,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.5,
+        "score": 48.1,
         "signals": {
           "coverage": 0,
-          "engagement": 17.2,
+          "engagement": 16.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -356,10 +356,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.3,
+        "score": 47.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
+          "engagement": 22.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -430,10 +430,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.8,
+        "score": 45.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.8,
+          "engagement": 20.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -444,6 +444,76 @@
           "人工智能"
         ],
         "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-36acbe483ec3c4b96361",
+        "title": "汇丰策略师看好美股年末行情 称近期跌势并非全面疲软",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555435",
+        "summary": "财联社12月7日电，汇丰的Max Kettner表示，美股有望在年底迎来反弹，因为近期的抛售“主要由个股自身因素驱动”，并不意味着股市整体疲软。Kettner表示，10月6日至11月20日期间，标普500指数市值从高点到低点下跌12%，其中近三分之二的跌幅仅来自三只股票——英伟…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T15:27:05.000Z",
+        "date": "2026-12-07",
+        "time": "23:27",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555435"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612073949288657.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 45.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-23f6021fcf7703a936db",
+        "title": "IIF：今年以来全球股票市场资金净流出1658亿美元 债券市场净流入2669亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555428",
+        "summary": "财联社12月7日电，国际金融协会（IIF）数据显示，今年以来全球股票市场资金净流出1658亿美元，为2005年以来历年1月至11月同期最高纪录的两倍以上。与此同时，全球债券市场吸引资金净流入2669亿美元。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T15:10:25.000Z",
+        "date": "2026-12-07",
+        "time": "23:10",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555428"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bond.eastmoney.com/a/202612073949281154.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 45.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -468,17 +538,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.3,
+        "score": 44.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.8,
+          "engagement": 24.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -503,17 +573,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.2,
+        "score": 44.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.2,
+          "engagement": 19.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -538,10 +608,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.9,
+        "score": 44.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.4,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -550,7 +620,7 @@
         "sectors": [
           "食品饮料"
         ],
-        "rank": 15,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -575,17 +645,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.8,
+        "score": 44.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.3,
+          "engagement": 14.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -610,17 +680,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.7,
+        "score": 44.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.2,
+          "engagement": 23.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -645,78 +715,6 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-77fa3e922cd0221c7422",
-        "title": "重庆：降低民营企业算力使用成本",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554596",
-        "summary": "财联社12月7日电，重庆市人民政府办公厅印发《重庆市进一步激发民间投资活力促进民间投资发展若干措施》。其中提到，降低民营企业算力使用成本。迭代国家（西部）算力调度平台，支持民营企业用好“疆算入渝”绿色、普惠算力资源，打通算力资源与企业需求匹配渠道，对民营企业研发活动中的算力使用…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T05:41:23.000Z",
-        "date": "2026-12-07",
-        "time": "13:41",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554596"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948822536.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 44.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 19.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-31770368cb116f4329c0",
-        "title": "人形机器人概念震荡回升 北特科技11天5板",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2554390",
-        "summary": "财联社12月7日电，人形机器人概念盘中震荡回升，北特科技11天5板，此前华翔股份涨停，恒而达涨超10%，模塑科技、浙江荣泰、光洋股份、福莱新材跟涨。消息面上，马斯克预计人形机器人将于2027年四季度前后实现规模化生产，目标年产能达到100万台。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T02:00:55.000Z",
-        "date": "2026-12-07",
-        "time": "10:00",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2554390"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612073948728143.html"
-          }
-        ],
-        "sourceCount": 2,
         "score": 44,
         "signals": {
           "coverage": 17.5,
@@ -725,17 +723,17 @@
           "emphasis": 0,
           "impact": 3
         },
-        "category": "行业",
+        "category": "公司",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-07T15:50:32.142Z",
-    "collectedAt": "2026-12-07T15:50:32.142Z",
-    "latestPublishedAt": "2026-12-07T15:39:48.000Z",
-    "totalCandidates": 1002,
-    "financeCandidates": 668,
+    "asOf": "2026-12-07T16:45:36.042Z",
+    "collectedAt": "2026-12-07T16:45:36.042Z",
+    "latestPublishedAt": "2026-12-07T15:59:51.000Z",
+    "totalCandidates": 1009,
+    "financeCandidates": 672,
     "sources": [
       {
         "id": "cls",
@@ -743,9 +741,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
-        "count": 13,
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -754,8 +752,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -765,7 +763,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -776,8 +774,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-07T15:50:32.142Z",
-        "lastSuccessAt": "2026-12-07T15:50:32.142Z",
+        "checkedAt": "2026-12-07T16:45:36.042Z",
+        "lastSuccessAt": "2026-12-07T16:45:36.042Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -793,8 +791,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-07T16:45:45.301Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-06T16:38:38.245Z"
