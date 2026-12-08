@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "cutoffAt": "2026-12-08T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-07T16:45:44.703Z",
-  "lastSavedAt": "2026-12-08T15:46:53.088Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-08T16:48:14.254Z",
+  "sealedAt": "2026-12-08T16:48:06.717Z",
   "news": {
     "items": [
       {
@@ -32,8 +32,8 @@
         "score": 76,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.9,
-          "recency": 23.2,
+          "engagement": 29.3,
+          "recency": 22.7,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -66,8 +66,8 @@
         "score": 73.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.6,
-          "recency": 22.6,
+          "engagement": 26.9,
+          "recency": 22.1,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -76,6 +76,74 @@
         ],
         "rank": 2,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-2e402c8139bc805ad01d",
+        "title": "美股三大指数均转跌",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612083950438914.html",
+        "summary": "美股三大指数回落，截至目前，道琼斯指数跌0.26%，标普500指数跌0.16%，纳斯达克综合指数跌0.01%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T15:43:40.000Z",
+        "date": "2026-12-08",
+        "time": "23:43",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950438914.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556706"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.6,
+          "recency": 24.4,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-f90afaeae9298ceb7e20",
+        "title": "美国季度劳动生产率增速创2020年以来新高 单位劳动力成本下降",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556704",
+        "summary": "财联社12月8日电，美国第三季度劳动生产率以六年来最快速度增长，表明人工智能(AI)投资正日益成为推动经济增长的动力。劳工统计局周二公布的修正数据显示，劳动生产率以4.9%的年化速度增长，较此前公布的3.6%增速大幅上修。单位劳动力成本下降2%，为2025年第二季度以来首次下降…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T15:36:32.000Z",
+        "date": "2026-12-08",
+        "time": "23:36",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556704"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950437737.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.8,
+          "recency": 24.2,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-756cdf673277127ab67f",
@@ -99,19 +167,123 @@
           }
         ],
         "sourceCount": 2,
-        "score": 71.8,
+        "score": 71.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.9,
-          "recency": 17.9,
+          "recency": 17.6,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-d43d377d5952855a5cb3",
+        "title": "华尔街担心市场重蹈2018年覆辙 但这次有个关键不同",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556713",
+        "summary": "财联社12月8日电，数周以来，华尔街一直在热议当前金融市场与2018年惊人的相似之处。当时，一位新上任的美联储领导人正在收紧货币政策，股市则动荡不安。中期选举削弱了美国总统唐纳德·特朗普的权力，贸易战也在暗中酝酿。鉴于八年前的这个月股市曾陷入暴跌，这些与当前形势的相似之处令人担…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T15:57:11.000Z",
+        "date": "2026-12-08",
+        "time": "23:57",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556713"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950441817.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.9,
+          "recency": 24.9,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-9aa50d32c091e397f7d6",
+        "title": "美国贸易逆差扩大 资本品进口持续激增",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556707",
+        "summary": "财联社12月8日电，随着资本品进口持续激增，美国10月贸易逆差扩大。美国商务部周二公布的数据显示，10月商品和服务贸易逆差较前月扩大15%，至1203亿美元。经济学家预估中值为逆差1195亿美元。进口增长5.8%，出口增长2.8%。美国企业一直在大举采购海外制造的零部件，以建设…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T15:45:10.000Z",
+        "date": "2026-12-08",
+        "time": "23:45",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556707"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950439612.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 71.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.1,
+          "recency": 24.5,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-e4a6f5b443b376b4debf",
+        "title": "美国银行策略师预计日元2027年有望走强",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556701",
+        "summary": "财联社12月8日电，美国银行预计，随着外国投资者加大对日本的投资、日元资产需求保持强劲以及日本利率上升，日元有望在2027年迎来走强行情。美国银行策略师Shusuke Yamada周二在报告中表示，尽管2026年日本股市表现强劲、国际收支状况有所改善，但外汇市场尚未形成日元走强…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T15:25:06.000Z",
+        "date": "2026-12-08",
+        "time": "23:25",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556701"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612083950434192.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 70.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.3,
+          "recency": 23.8,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 8,
+        "importance": "关注"
       },
       {
         "id": "topic-ef98edda9c0492ae4cba",
@@ -135,16 +307,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 68,
+        "score": 67.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.7,
-          "recency": 21.9,
+          "recency": 21.5,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 4,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -169,16 +341,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.7,
+        "score": 65.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 26,
-          "recency": 22.1,
+          "recency": 21.7,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 5,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -203,19 +375,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 64.6,
+        "score": 64.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.5,
-          "recency": 18.7,
+          "recency": 18.3,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [
           "人工智能"
         ],
-        "rank": 6,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-3b13f0596294fc6efe26",
@@ -239,85 +411,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.9,
+        "score": 63.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.1,
-          "recency": 18.3,
+          "recency": 17.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-34250d6df6fa9555aac0",
-        "title": "全球数据中心托管市场规模预计2032年达1643亿美元 年复合增长率为11.47%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556673",
-        "summary": "财联社12月8日电，360 iResearch发布报告称，全球数据中心托管（Colocation）市场规模预计将从2026年的853.7亿美元增至2032年的1643.3亿美元，2026年至2032年复合年增长率为11.47%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T14:12:02.000Z",
-        "date": "2026-12-08",
-        "time": "22:12",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556673"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950384357.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 63.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24,
-          "recency": 21.9,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-f5cd2d2e4d12c4015f11",
-        "title": "Stifel将美光科技目标价从1500美元下调至1000美元 维持买入评级",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556565",
-        "summary": "财联社12月8日电，Stifel将美光科技目标价从1500美元下调至1000美元。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T12:14:35.000Z",
-        "date": "2026-12-08",
-        "time": "20:14",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556565"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950262994.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 63.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27,
-          "recency": 18.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-13471c8491bcdaf69ec2",
@@ -341,120 +445,86 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.1,
+        "score": 63.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.5,
-          "recency": 22.1,
+          "engagement": 23.9,
+          "recency": 21.7,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [
           "医药生物"
         ],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-84202303714d72e254ae",
-        "title": "创业板指跌逾1% 量子科技方向领跌",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555648",
-        "summary": "【创业板指跌逾1%】财联社12月8日电，指数走弱，创业板指下挫跌逾1.01%，沪指跌0.31%，深成指跌0.60%，电子身份证、IPv6、量子科技等板块指数跌幅居前，休闲食品、乳业奶粉、啤酒等板块指数涨幅居前。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T01:34:51.000Z",
-        "date": "2026-12-08",
-        "time": "09:34",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555648"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612083949816918.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 60.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 28.5,
-          "recency": 7.7,
-          "emphasis": 6.5
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bccf4ec553d5ec59d718",
-        "title": "首药控股：拟定增募资不超10亿元用于新药研发等项目",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556538",
-        "summary": "财联社12月8日电，首药控股(688197.SH)公告称，公司拟向特定对象发行A股股票募集资金总额不超过10亿元，扣除发行费用后用于新药研发项目及补充流动资金。其中，新药研发项目拟投入募集资金7.1亿元，补充流动资金2.9亿元。新药研发项目涵盖SY-5007、SY-5933、S…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T11:56:36.000Z",
-        "date": "2026-12-08",
-        "time": "19:56",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556538"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950246579.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.6,
-          "recency": 18.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0fc28baa1d69810442f7",
-        "title": "中国建筑：下属子企业联合体中标约470亿元高速公路项目",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556540",
-        "summary": "财联社12月8日电，中国建筑(601668.SH)公告称，公司下属子企业中国建筑第八工程局作为参与方，与河北高速公路集团等单位组成联合体，中标G0424北京至武汉高速公路保定清苑至邯郸魏县(冀豫界)段项目特许经营者。项目全长314.051公里，采用BOT模式，合作期29年，估算…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T11:57:26.000Z",
-        "date": "2026-12-08",
-        "time": "19:57",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556540"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950246465.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.4,
-          "recency": 18.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-34250d6df6fa9555aac0",
+        "title": "全球数据中心托管市场规模预计2032年达1643亿美元 年复合增长率为11.47%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556673",
+        "summary": "财联社12月8日电，360 iResearch发布报告称，全球数据中心托管（Colocation）市场规模预计将从2026年的853.7亿美元增至2032年的1643.3亿美元，2026年至2032年复合年增长率为11.47%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T14:12:02.000Z",
+        "date": "2026-12-08",
+        "time": "22:12",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556673"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950384357.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 62.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.9,
+          "recency": 21.5,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-f5cd2d2e4d12c4015f11",
+        "title": "Stifel将美光科技目标价从1500美元下调至1000美元 维持买入评级",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556565",
+        "summary": "财联社12月8日电，Stifel将美光科技目标价从1500美元下调至1000美元。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T12:14:35.000Z",
+        "date": "2026-12-08",
+        "time": "20:14",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556565"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950262994.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 62.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 26.9,
+          "recency": 18.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -479,50 +549,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.8,
+        "score": 62.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.2,
-          "recency": 21.1,
+          "engagement": 23.9,
+          "recency": 20.7,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
-        "id": "topic-efc15dfa6711b4fdb1b1",
-        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612083950243370.html",
-        "summary": "中共中央政治局委员、国务院副总理何立峰12月8日下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-08T11:55:02.000Z",
+        "id": "topic-84202303714d72e254ae",
+        "title": "创业板指跌逾1% 量子科技方向领跌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555648",
+        "summary": "【创业板指跌逾1%】财联社12月8日电，指数走弱，创业板指下挫跌逾1.01%，沪指跌0.31%，深成指跌0.60%，电子身份证、IPv6、量子科技等板块指数跌幅居前，休闲食品、乳业奶粉、啤酒等板块指数涨幅居前。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T01:34:51.000Z",
         "date": "2026-12-08",
-        "time": "19:55",
+        "time": "09:34",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950243370.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555648"
           },
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556531"
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612083949816918.html"
           }
         ],
         "sourceCount": 2,
-        "score": 58.8,
+        "score": 58.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
-          "recency": 18.1,
-          "emphasis": 0
+          "engagement": 27.4,
+          "recency": 7.5,
+          "emphasis": 6.5
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
-        "rank": 15,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -547,18 +617,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.8,
+        "score": 58.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.2,
-          "recency": 13.1,
+          "recency": 12.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "食品饮料"
         ],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -583,119 +653,47 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.3,
+        "score": 58.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.6,
-          "recency": 14.3,
+          "recency": 14,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [
           "半导体"
         ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-494c626fc8a0cc4d6819",
-        "title": "澜起科技：预计在2026年第四季度交付的互连类芯片在手订单金额为人民币25~27.9亿元",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556206",
-        "summary": "财联社12月8日电，澜起科技(688008.SH)发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x/CXL 3.x Retimer芯片及CXL 3.2 MXC芯片均已在第六代AMD EPYC CPU（Venice）…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T07:55:45.000Z",
-        "date": "2026-12-08",
-        "time": "15:55",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556206"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950033169.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 57.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27.3,
-          "recency": 13,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8579becc0d36d27e8b97",
-        "title": "微软AI CEO：不追求“绝对前沿”模型 未来算力将提升1000倍",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556293",
-        "summary": "财联社12月8日电，微软人工智能（Microsoft AI）首席执行官最新表态，微软在人工智能模型方面稍微落后于OpenAI和Anthropic之类的顶尖模型，是经过深思熟虑后的决定。客户已能够通过微软获取最前沿的模型，没有必要非得去追求“绝对的前沿”。微软将持续训练规模越来越…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T08:57:05.000Z",
-        "date": "2026-12-08",
-        "time": "16:57",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556293"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950089426.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 57.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 26,
-          "recency": 14.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-2af506c99f147637750c",
-        "title": "超颖电子：2026年11月合并营收同比增长92.10%",
+        "id": "topic-bccf4ec553d5ec59d718",
+        "title": "首药控股：拟定增募资不超10亿元用于新药研发等项目",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556373",
-        "summary": "财联社12月8日电，超颖电子(603175.SH)公告称，公司披露2026年11月营业收入自愿性披露公告，2026年11月合并营业收入为8.49亿元，较去年同期增加92.10%。",
+        "sourceUrl": "https://www.cls.cn/detail/2556538",
+        "summary": "财联社12月8日电，首药控股(688197.SH)公告称，公司拟向特定对象发行A股股票募集资金总额不超过10亿元，扣除发行费用后用于新药研发项目及补充流动资金。其中，新药研发项目拟投入募集资金7.1亿元，补充流动资金2.9亿元。新药研发项目涵盖SY-5007、SY-5933、S…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-08T09:54:16.000Z",
+        "publishedAt": "2026-12-08T11:56:36.000Z",
         "date": "2026-12-08",
-        "time": "17:54",
+        "time": "19:56",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556373"
+            "url": "https://www.cls.cn/detail/2556538"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950144741.html"
+            "url": "https://finance.eastmoney.com/a/202612083950246579.html"
           }
         ],
         "sourceCount": 2,
-        "score": 56.8,
+        "score": 57.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24,
-          "recency": 15.3,
+          "engagement": 22.6,
+          "recency": 17.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -704,11 +702,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-08T15:46:27.820Z",
-    "collectedAt": "2026-12-08T15:46:27.820Z",
-    "latestPublishedAt": "2026-12-08T15:45:10.000Z",
-    "totalCandidates": 1062,
-    "financeCandidates": 722,
+    "asOf": "2026-12-08T16:48:06.727Z",
+    "collectedAt": "2026-12-08T16:48:06.727Z",
+    "latestPublishedAt": "2026-12-08T15:57:11.000Z",
+    "totalCandidates": 1074,
+    "financeCandidates": 727,
     "sources": [
       {
         "id": "cls",
@@ -716,9 +714,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
-        "count": 8,
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
+        "count": 12,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -727,8 +725,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -738,7 +736,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -749,8 +747,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -768,7 +766,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-08",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-08T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-08",
@@ -4455,5 +4454,12 @@
       "status": "locked",
       "lockedAt": "2026-12-07T22:02:06.457Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-08T16:00:00.000Z",
+    "completedAt": "2026-12-08T16:48:14.254Z",
+    "newsCollectedAt": "2026-12-08T16:48:06.727Z",
+    "marketCollectedAt": "2026-12-08T15:46:27.874Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

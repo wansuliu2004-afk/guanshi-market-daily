@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-08",
   "cutoffAt": "2026-12-08T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-08T16:48:14.254Z",
   "createdAt": "2026-12-07T16:45:45.301Z",
-  "updatedAt": "2026-12-08T15:46:55.450Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-08T16:48:14.305Z",
+  "finalizedAt": "2026-12-08T16:48:14.305Z",
+  "status": "final",
   "news": {
     "date": "2026-12-08",
     "cutoffAt": "2026-12-08T16:00:00.000Z",
@@ -70,10 +70,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.4,
+        "score": 63.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.1,
+          "engagement": 22.4,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -83,6 +83,41 @@
           "半导体"
         ],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-93382733b6b47bbb3af9",
+        "title": "美股高开高走 纳指涨幅扩大至1%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556689",
+        "summary": "美股涨幅扩大，道琼斯指数涨0.33%，标普500指数涨0.65%，纳斯达克综合指数涨1.09%。苹果股价上涨1.01%，谷歌-A股价上涨0.63%，微软股价上涨3.54%，英伟达股价上涨0.79%，亚马逊股价上涨2.37%，台积电股价上涨1.48%，Meta股价上涨2.8%，博…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T14:51:07.000Z",
+        "date": "2026-12-08",
+        "time": "22:51",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556689"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950423210.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 61.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.4,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -107,10 +142,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.2,
+        "score": 61.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -120,8 +155,8 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-99e9920553d9c517d164",
@@ -145,10 +180,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.2,
+        "score": 61.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -158,41 +193,6 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-93382733b6b47bbb3af9",
-        "title": "美股高开高走 纳指涨幅扩大至1%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556689",
-        "summary": "美股涨幅扩大，道琼斯指数涨0.33%，标普500指数涨0.65%，纳斯达克综合指数涨1.09%。苹果股价上涨1.01%，谷歌-A股价上涨0.63%，微软股价上涨3.54%，英伟达股价上涨0.79%，亚马逊股价上涨2.37%，台积电股价上涨1.48%，Meta股价上涨2.8%，博…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-08T14:51:07.000Z",
-        "date": "2026-12-08",
-        "time": "22:51",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556689"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950423210.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 60.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.1,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "海外",
-        "sectors": [],
         "rank": 5,
         "importance": "关注"
       },
@@ -218,10 +218,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.5,
+        "score": 59.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.7,
+          "engagement": 22.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -267,24 +267,24 @@
         "importance": "关注"
       },
       {
-        "id": "topic-3a8187eb6aee9e5b7293",
-        "title": "同业存款利率下调 期货公司保证金利息收入将进一步承压",
+        "id": "topic-9aa50d32c091e397f7d6",
+        "title": "美国贸易逆差扩大 资本品进口持续激增",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555551",
-        "summary": "财联社12月8日电，自12月1日同业活期利率下调15个基点，期货公司保证金利息收入将进一步承压。保证金利息通常是期货行业机构的第二大收入来源。多位业内人士表示，本次利率调整将直接影响期货公司利息收入，期货公司需要重新评估资金管理策略，对冲利率下行带来的冲击。对中小期货公司而言，…",
+        "sourceUrl": "https://www.cls.cn/detail/2556707",
+        "summary": "财联社12月8日电，随着资本品进口持续激增，美国10月贸易逆差扩大。美国商务部周二公布的数据显示，10月商品和服务贸易逆差较前月扩大15%，至1203亿美元。经济学家预估中值为逆差1195亿美元。进口增长5.8%，出口增长2.8%。美国企业一直在大举采购海外制造的零部件，以建设…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-07T23:40:03.000Z",
+        "publishedAt": "2026-12-08T15:45:10.000Z",
         "date": "2026-12-08",
-        "time": "07:40",
+        "time": "23:45",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555551"
+            "url": "https://www.cls.cn/detail/2556707"
           },
           {
             "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612083949379114.html"
+            "url": "https://finance.eastmoney.com/a/202612083950439612.html"
           }
         ],
         "sourceCount": 2,
@@ -296,10 +296,8 @@
           "emphasis": 0,
           "impact": 12
         },
-        "category": "宏观",
-        "sectors": [
-          "银行"
-        ],
+        "category": "海外",
+        "sectors": [],
         "rank": 8,
         "importance": "关注"
       },
@@ -339,6 +337,43 @@
         "importance": "关注"
       },
       {
+        "id": "topic-3a8187eb6aee9e5b7293",
+        "title": "同业存款利率下调 期货公司保证金利息收入将进一步承压",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555551",
+        "summary": "财联社12月8日电，自12月1日同业活期利率下调15个基点，期货公司保证金利息收入将进一步承压。保证金利息通常是期货行业机构的第二大收入来源。多位业内人士表示，本次利率调整将直接影响期货公司利息收入，期货公司需要重新评估资金管理策略，对冲利率下行带来的冲击。对中小期货公司而言，…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-07T23:40:03.000Z",
+        "date": "2026-12-08",
+        "time": "07:40",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555551"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612083949379114.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 52.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
         "id": "topic-5ae2aebd3d0e811bc5b8",
         "title": "德意志银行：美联储很可能在2027年初进一步收紧政策",
         "source": "财联社",
@@ -360,10 +395,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.1,
+        "score": 52.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.6,
+          "engagement": 19.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -372,8 +407,8 @@
         "sectors": [
           "银行"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-fd5e4b1a64e2303d8854",
@@ -397,10 +432,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.3,
+        "score": 51.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.8,
+          "engagement": 21.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -409,7 +444,79 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 11,
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e4a6f5b443b376b4debf",
+        "title": "美国银行策略师预计日元2027年有望走强",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556701",
+        "summary": "财联社12月8日电，美国银行预计，随着外国投资者加大对日本的投资、日元资产需求保持强劲以及日本利率上升，日元有望在2027年迎来走强行情。美国银行策略师Shusuke Yamada周二在报告中表示，尽管2026年日本股市表现强劲、国际收支状况有所改善，但外汇市场尚未形成日元走强…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T15:25:06.000Z",
+        "date": "2026-12-08",
+        "time": "23:25",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556701"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612083950434192.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7664d911990545b10e45",
+        "title": "普京：俄罗斯第三季度经济同比增长1%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612083950338433.html",
+        "summary": "据克里姆林宫12月8日发布的消息，俄罗斯总统普京当天主持召开会议，讨论2026年第三季度俄经济主要指标和地区财政问题。普京说，俄罗斯经济形势总体稳定，第三季度国内生产总值（GDP）同比增长1%，符合政府现行预测。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T13:44:43.000Z",
+        "date": "2026-12-08",
+        "time": "21:44",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083950338433.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556650"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -434,10 +541,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.4,
+        "score": 49.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.9,
+          "engagement": 16.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -446,44 +553,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-4a9eaa43f7a6924a099d",
-        "title": "华阳国际：暂无算力方向的布局和业务",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555816",
-        "summary": "财联社12月8日电，华阳国际在互动平台表示，公司暂无算力方向的布局和业务。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T03:47:05.000Z",
-        "date": "2026-12-08",
-        "time": "11:47",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555816"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083949897113.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 48.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -520,7 +590,7 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -557,7 +627,44 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 15,
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-4a9eaa43f7a6924a099d",
+        "title": "华阳国际：暂无算力方向的布局和业务",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2555816",
+        "summary": "财联社12月8日电，华阳国际在互动平台表示，公司暂无算力方向的布局和业务。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-08T03:47:05.000Z",
+        "date": "2026-12-08",
+        "time": "11:47",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2555816"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612083949897113.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -594,7 +701,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 16,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -631,122 +738,15 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0fc1eac41112c5dc9943",
-        "title": "华为算力概念震荡走弱 神州数码等多股跌停",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555653",
-        "summary": "财联社12月8日电，早盘华为算力概念震荡走弱，神州数码、深圳华强、东华软件、荣联科技跌停，创意信息跌超15%，四川长虹、拓维信息、卡莱特、真视通等跌幅靠前。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-08T01:43:18.000Z",
-        "date": "2026-12-08",
-        "time": "09:43",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555653"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083949824434.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 46.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7664d911990545b10e45",
-        "title": "普京：俄罗斯第三季度经济同比增长1%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612083950338433.html",
-        "summary": "据克里姆林宫12月8日发布的消息，俄罗斯总统普京当天主持召开会议，讨论2026年第三季度俄经济主要指标和地区财政问题。普京说，俄罗斯经济形势总体稳定，第三季度国内生产总值（GDP）同比增长1%，符合政府现行预测。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-08T13:44:43.000Z",
-        "date": "2026-12-08",
-        "time": "21:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612083950338433.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556650"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 46.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-933a932ef0053727f733",
-        "title": "法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2555460",
-        "summary": "财联社12月8日电，法国欧盟事务部长布恩称，欧洲央行必须密切关注金融稳定风险；到目前为止，市场一直保持有序；存在价格突然重估的风险；当预期出现偏离时，央行必须迅速采取行动。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-07T16:19:59.000Z",
-        "date": "2026-12-08",
-        "time": "00:19",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2555460"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612083949309574.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 46.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 13.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-08T15:46:27.820Z",
-    "collectedAt": "2026-12-08T15:46:27.820Z",
-    "latestPublishedAt": "2026-12-08T15:45:10.000Z",
-    "totalCandidates": 1062,
-    "financeCandidates": 722,
+    "asOf": "2026-12-08T16:48:06.727Z",
+    "collectedAt": "2026-12-08T16:48:06.727Z",
+    "latestPublishedAt": "2026-12-08T15:57:11.000Z",
+    "totalCandidates": 1074,
+    "financeCandidates": 727,
     "sources": [
       {
         "id": "cls",
@@ -754,9 +754,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
-        "count": 8,
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
+        "count": 12,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -765,8 +765,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -776,7 +776,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -787,8 +787,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-08T15:46:27.820Z",
-        "lastSuccessAt": "2026-12-08T15:46:27.820Z",
+        "checkedAt": "2026-12-08T16:48:06.727Z",
+        "lastSuccessAt": "2026-12-08T16:48:06.727Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -804,8 +804,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-08T16:48:14.305Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-07T16:45:37.101Z"
