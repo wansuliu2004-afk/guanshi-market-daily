@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-10",
   "cutoffAt": "2026-12-10T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-10T18:52:50.747Z",
   "createdAt": "2026-12-10T03:37:02.709Z",
-  "updatedAt": "2026-12-10T03:37:03.600Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-10T18:52:50.783Z",
+  "finalizedAt": "2026-12-10T18:52:50.783Z",
+  "status": "final",
   "news": {
     "date": "2026-12-10",
     "cutoffAt": "2026-12-10T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.9,
+        "score": 61.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.6,
+          "engagement": 20.4,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -119,6 +119,37 @@
         "importance": "重磅"
       },
       {
+        "id": "topic-dce92d62f9885031aefe",
+        "title": "汇丰预计美联储将在2027年3月加息25个基点 而此前的预测为维持利率不变",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612103952709874.html",
+        "publishedAt": "2026-12-10T15:11:46.000Z",
+        "date": "2026-12-10",
+        "time": "23:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612103952709874.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
         "id": "topic-38b7121eea055c3eac50",
         "title": "《聚合物基固态电池电化学性能测试方法》公开征求意见",
         "source": "财联社",
@@ -140,17 +171,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.4,
+        "score": 37.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.9,
+          "engagement": 17.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "政策",
         "sectors": [],
-        "rank": 4,
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b5d74c1831064c1c9a53",
+        "title": "特朗普：利率应该更低",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612103952669411.html",
+        "summary": "美国总统特朗普表示，利率应该更低。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-10T14:17:56.000Z",
+        "date": "2026-12-10",
+        "time": "22:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612103952669411.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 36.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -185,7 +249,67 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 5,
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-a15dc3085656c1f1b64c",
+        "title": "美国白宫经济顾问哈塞特表示：加息没有道理",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612103952715820.html",
+        "publishedAt": "2026-12-10T15:21:02.000Z",
+        "date": "2026-12-10",
+        "time": "23:21",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612103952715820.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 35.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-53c8b7fa38ae20d71be4",
+        "title": "欧盟能源专员：今年已多花1600亿欧元进口能源",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952672256.html",
+        "summary": "欧盟能源专员丹·约根森10日在比利时布鲁塞尔举行的欧盟能源部长会议上表示，今年以来，欧盟已为进口同等数量的化石燃料额外支出约1600亿欧元。他表示，能源转型的必要性从未如此突出，但能源结构的根本性调整需要时间。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-10T14:20:42.000Z",
+        "date": "2026-12-10",
+        "time": "22:20",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612103952672256.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 34.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -220,8 +344,99 @@
         },
         "category": "公司",
         "sectors": [],
-        "rank": 6,
+        "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-bb8f26b31b3a4d8a6fe9",
+        "title": "美国白宫经济顾问哈塞特表示：通胀数据非常出色",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952712015.html",
+        "publishedAt": "2026-12-10T15:16:24.000Z",
+        "date": "2026-12-10",
+        "time": "23:16",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612103952712015.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 33.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 21.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-4089db4dbd99169e1d84",
+        "title": "日媒曝日本拟将安保相关经费提高至GDP的3%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952716222.html",
+        "summary": "据日本《读卖新闻》10日报道，日本政府已确定相关方针，拟在年内修订的“安保三文件”中明确提出，到2031财年，将防卫费及相关经费合计构成的安保相关经费提升至相当于2026财年国内生产总值（GDP）的3%。日本共同社同日报道称，日本2027财年起5年的安保相关经费总额或超过80万…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-10T15:24:47.000Z",
+        "date": "2026-12-10",
+        "time": "23:24",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612103952716222.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 33.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-f47501c3e185ae42ce04",
+        "title": "前11个月西安进出口总值9903.3亿元 增速居副省级城市首位",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952648850.html",
+        "summary": "据西安发布消息，12月10日，记者从西安海关所属关中海关获悉：2026年前11个月，西安进出口总值9903.3亿元，在全国15个副省级城市中排名第4；同比增长124%，增速居副省级城市首位。其中，出口7654.1亿元，同比增长148.8%；进口2249.2亿元，同比增长67.2…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-10T14:05:00.000Z",
+        "date": "2026-12-10",
+        "time": "22:05",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612103952648850.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 32.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-fa774ca0243134003425",
@@ -255,24 +470,24 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
       },
       {
-        "id": "topic-4f423d155c1f322cb599",
-        "title": "AI芯片需求再获验证，存储扩产预期升温，科创创业人工智能ETF永赢盘中涨超3%！",
+        "id": "topic-b39b2c71e3f294752bcf",
+        "title": "博通涨幅扩大至8.8%：公司AI芯片收入暴增245% 并上调全年AI收入预期",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952147314.html",
-        "summary": "12月10日，A股人工智能产业链活跃，算力芯片、高速光模块等方向走强。相关ETF方面，科创创业人工智能ETF永赢（159141）涨超3%，成分股慧博云通涨超10%，影石创新涨超6%，协创数据、新易盛、芯原股份、中际旭创等个股跟涨。消息面上，博通最新业绩进一步验证AI基础设施需求…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952695720.html",
+        "summary": "博通股价大涨8.8%，报343美元/股。公司公布的2026财年第四财季营收为354.4亿美元，同比增长97%；调整后每股收益3.91美元，同比增长101%，均超市场预期。其中，AI半导体收入达223亿美元，同比增长245%。公司预计2027财年第一财季AI半导体收入将达260亿…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T03:14:11.000Z",
+        "publishedAt": "2026-12-10T14:52:28.000Z",
         "date": "2026-12-10",
-        "time": "11:14",
+        "time": "22:52",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952147314.html"
+            "url": "https://finance.eastmoney.com/a/202612103952695720.html"
           }
         ],
         "sourceCount": 1,
@@ -284,111 +499,76 @@
           "emphasis": 0,
           "impact": 7.5
         },
-        "category": "行业",
+        "category": "公司",
         "sectors": [
           "半导体",
           "人工智能"
         ],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 15,
+        "importance": "一般"
       },
       {
-        "id": "topic-75ee9b4eb6b0ebd61c3a",
-        "title": "北方华创涨停！半导体设备ETF招商连续吸金6日！",
+        "id": "topic-516706b36cba73239269",
+        "title": "行云科技牵手华为昇腾与火山引擎 共建算力生态深度合作token出海新范式",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952148759.html",
-        "summary": "12月10日，半导体设备、算力制造链再度爆发！截至发稿，半导体设备ETF招商（561980）直线拉升一度涨停、标的指数中证半导涨超9%，权重股北方华创10cm涨停，中微公司、拓荆科技涨超10%、18%，长川科技、华海清科涨超9%，成份股中康强电子、雅克科技、金海通多股涨停。数据…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952696385.html",
+        "summary": "长沙词元（Token）工厂点亮仪式暨算力生态签约活动举办，行云科技与华为签署合作协议，双方将围绕昇腾算力及昇腾生态深度协同，推进AI推理算力规模化落地，加速昇腾技术体系在Token出海领域落地实践 。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T03:16:25.000Z",
+        "publishedAt": "2026-12-10T14:50:58.000Z",
         "date": "2026-12-10",
-        "time": "11:16",
+        "time": "22:50",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952148759.html"
+            "url": "https://finance.eastmoney.com/a/202612103952696385.html"
           }
         ],
         "sourceCount": 1,
-        "score": 31.3,
+        "score": 30.8,
         "signals": {
           "coverage": 0,
-          "engagement": 23.8,
+          "engagement": 23.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
         "category": "行业",
         "sectors": [
-          "半导体"
+          "人工智能"
         ],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 16,
+        "importance": "一般"
       },
       {
-        "id": "topic-f4661df44c76b9a6ad7a",
-        "title": "房地产概念短线拉升 荣丰控股涨停",
+        "id": "topic-a9cc8dea88fef74d93a4",
+        "title": "中远海控：拟向沪东中华及中国船舶贸易购买12艘船舶 交易金额16.86亿美元",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952112474.html",
-        "summary": "房地产概念短线拉升，荣丰控股涨停，津投城开、天府文旅、招商积余、*ST高科等跟涨。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952705350.html",
+        "summary": "中远海控（01919.HK）发布须予披露交易公告，公司间接附属公司东方海外货柜航运与卖方（中国船舶贸易及沪东中华）订立造船合约，建造12艘船舶。每艘船舶代价为1.405亿美元，全部船舶总价格为16.86亿美元（约合131.508亿港元）。该等船舶预期于2029年第三季度至203…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:02:27.000Z",
+        "publishedAt": "2026-12-10T15:02:00.000Z",
         "date": "2026-12-10",
-        "time": "10:02",
+        "time": "23:02",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952112474.html"
+            "url": "https://finance.eastmoney.com/a/202612103952705350.html"
           }
         ],
         "sourceCount": 1,
-        "score": 30.1,
+        "score": 30.2,
         "signals": {
           "coverage": 0,
-          "engagement": 22.6,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 0,
-          "impact": 7.5
+          "impact": 12
         },
         "category": "行业",
-        "sectors": [
-          "房地产"
-        ],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-28ba2db96388ad94d741",
-        "title": "比亚迪半导体推出二代偏航率传感器BIE1T7A1",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952127523.html",
-        "summary": "12月10日，比亚迪半导体宣布推出二代偏航率传感器——BIE1T7A1，是集成三轴陀螺和三轴加速度计的通用型惯性测量单元。据介绍，该产品主要用于测量汽车行驶过程中车辆的俯仰角（pitch）、翻滚角（roll）、偏航角（yaw）以及汽车前进方向上纵向加速度、横向加速度、重力加速度…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:30:27.000Z",
-        "date": "2026-12-10",
-        "time": "10:30",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952127523.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 30.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 11,
+        "sectors": [],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -423,229 +603,31 @@
         },
         "category": "公司",
         "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-41efcda53aff76fe3d85",
-        "title": "午评：科创50指数半日涨超4% 半导体设备板块爆发",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2558304",
-        "summary": "财联社12月10日电，市场早盘震荡反弹，科创50指数涨超4%，创业板指涨超3%。沪深两市半日成交额1.09万亿，较上个交易日放量1857亿。全市场超5100只个股上涨。盘面上，热点快速轮动，芯片产业链走强，半导体设备方向领涨，臻宝科技、托伦斯、恒运昌20CM涨停，诚邦股份、百傲…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-10T03:33:26.000Z",
-        "date": "2026-12-10",
-        "time": "11:33",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2558304"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 29.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 5.8,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-239e30a0039138555482",
-        "title": "半导体设备板块领涨两市，科创半导体设备ETF华泰柏瑞涨超3.34%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952140115.html",
-        "summary": "今日市场整体上行，43个板块中41个飘红，平均涨幅1.53%。科创半导体材料设备指数以3.47%的涨幅位列全市场第2，仅落后食品饮料0.21个百分点，领涨效应显著。截至今日10:35，科创半导体设备ETF华泰柏瑞（588710）强势上涨3.34%，跟踪的科创半导体材料设备指数同…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:56:40.000Z",
-        "date": "2026-12-10",
-        "time": "10:56",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952140115.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 20.2,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7e0cebaaf87b43f1d674",
-        "title": "晶科能源、天合光能等10家头部企业参与发起的光伏组件质量提升工作正式启动",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952123717.html",
-        "summary": "中国光伏行业协会执行秘书长刘译阳在今日进行的2026光伏行业年度大会上宣布，光伏组件质量提升工作正式启动。该项工作的目的是让产品质量可视化，营造“良币驱逐劣币”的市场环境，引导行业从价格竞争转向质量提升，发起单位包括中国光伏行业协会和中国电子技术标准化研究院，晶科能源、隆基绿能…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:18:46.000Z",
-        "date": "2026-12-10",
-        "time": "10:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952123717.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-36bfb295c85260c7ffc5",
-        "title": "利通电子：加大国产算力、技术服务及维保等方面的业务布局",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952112916.html",
-        "summary": "利通电子在2026年第三季度业绩说明会中介绍，公司充分发挥前期算力业务的技术积累和资源优势，将积极根据行业发展和客户需求动态调整产业布局，加大国产算力、技术服务及维保等方面的业务布局。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:02:00.000Z",
-        "date": "2026-12-10",
-        "time": "10:02",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952112916.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 25.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 17.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-14ae4f20292b8bd71852",
-        "title": "半导体设备板块震荡走高 臻宝科技20cm涨停",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952128980.html",
-        "summary": "半导体设备板块盘中震荡走高，臻宝科技20cm涨停，此前快克智能涨停，恒运昌、高凯技术、托伦斯、屹唐股份等跟涨。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:32:00.000Z",
-        "date": "2026-12-10",
-        "time": "10:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952128980.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 25.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 17.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a4229818b0c9d2558539",
-        "title": "创业板指涨逾3% 芯片股大幅拉升",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612103952139085.html",
-        "summary": "指数走强，创业板指拉升涨逾3%，沪指涨0.70%，深成指涨1.96%。半导体芯片、算力硬件、白酒、酒店旅游、食品零售等方向涨幅居前，沪深京三市上涨个股近4700只。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:49:53.000Z",
-        "date": "2026-12-10",
-        "time": "10:49",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612103952139085.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 25.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 17.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
         "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-2a6d1244761a0ec98a5d",
-        "title": "国产算力赛道新品动态密集释放，芯片ETF东财上涨5.29%",
+        "id": "topic-4f423d155c1f322cb599",
+        "title": "AI芯片需求再获验证，存储扩产预期升温，科创创业人工智能ETF永赢盘中涨超3%！",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952139388.html",
-        "summary": "截至今日10:51，芯片ETF东财（159599）盘中上涨5.29%，报价2.370元，成交额8768万，换手率5.13%。跟踪指数成分股中，拓荆科技、珂玛科技、北方华创、佰维存储、燕东微、中微公司、长川科技等多只个股跟涨超7%。消息面上，据财联社报道，中科曙光即将推出搭载全新…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952147314.html",
+        "summary": "12月10日，A股人工智能产业链活跃，算力芯片、高速光模块等方向走强。相关ETF方面，科创创业人工智能ETF永赢（159141）涨超3%，成分股慧博云通涨超10%，影石创新涨超6%，协创数据、新易盛、芯原股份、中际旭创等个股跟涨。消息面上，博通最新业绩进一步验证AI基础设施需求…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T02:53:15.000Z",
+        "publishedAt": "2026-12-10T03:14:11.000Z",
         "date": "2026-12-10",
-        "time": "10:53",
+        "time": "11:14",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952139388.html"
+            "url": "https://finance.eastmoney.com/a/202612103952147314.html"
           }
         ],
         "sourceCount": 1,
-        "score": 25.4,
+        "score": 29.6,
         "signals": {
           "coverage": 0,
-          "engagement": 17.9,
+          "engagement": 22.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -659,45 +641,44 @@
         "importance": "一般"
       },
       {
-        "id": "topic-8995064aa07d2c130108",
-        "title": "倪光南院士：AI端侧芯片发展为RISC-V发展带来新机遇",
+        "id": "topic-75ee9b4eb6b0ebd61c3a",
+        "title": "北方华创涨停！半导体设备ETF招商连续吸金6日！",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612103952143572.html",
-        "summary": "在2026 RISC-V 产业发展大会上，倪光南院士表示，端侧AI产品进入了规模化的拐点，据统计，全球端侧AI出货量5年的增长超过了10倍，2026年Q1出货量同比增长78%，AI正从云端向边缘侧加速下沉。当前国产RISC-V 端侧芯片，例如进迭时空的K3和达摩院的A210等，…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612103952148759.html",
+        "summary": "12月10日，半导体设备、算力制造链再度爆发！截至发稿，半导体设备ETF招商（561980）直线拉升一度涨停、标的指数中证半导涨超9%，权重股北方华创10cm涨停，中微公司、拓荆科技涨超10%、18%，长川科技、华海清科涨超9%，成份股中康强电子、雅克科技、金海通多股涨停。数据…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-10T03:00:39.000Z",
+        "publishedAt": "2026-12-10T03:16:25.000Z",
         "date": "2026-12-10",
-        "time": "11:00",
+        "time": "11:16",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612103952143572.html"
+            "url": "https://finance.eastmoney.com/a/202612103952148759.html"
           }
         ],
         "sourceCount": 1,
-        "score": 25.4,
+        "score": 29.6,
         "signals": {
           "coverage": 0,
-          "engagement": 17.9,
+          "engagement": 22.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
         "category": "行业",
         "sectors": [
-          "半导体",
-          "人工智能"
+          "半导体"
         ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-10T03:36:41.595Z",
-    "collectedAt": "2026-12-10T03:36:41.595Z",
-    "latestPublishedAt": "2026-12-10T03:33:26.000Z",
-    "totalCandidates": 119,
-    "financeCandidates": 76,
+    "asOf": "2026-12-10T18:52:47.316Z",
+    "collectedAt": "2026-12-10T18:52:47.316Z",
+    "latestPublishedAt": "2026-12-10T15:57:59.000Z",
+    "totalCandidates": 188,
+    "financeCandidates": 121,
     "sources": [
       {
         "id": "cls",
@@ -705,9 +686,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-10T03:36:41.595Z",
-        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
-        "count": 19,
+        "checkedAt": "2026-12-10T18:52:47.316Z",
+        "lastSuccessAt": "2026-12-10T18:52:47.316Z",
+        "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -716,8 +697,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-10T03:36:41.595Z",
-        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
+        "checkedAt": "2026-12-10T18:52:47.316Z",
+        "lastSuccessAt": "2026-12-10T18:52:47.316Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -727,7 +708,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-10T03:36:41.595Z",
+        "checkedAt": "2026-12-10T18:52:47.316Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -738,9 +719,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-10T03:36:41.595Z",
-        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
-        "count": 3,
+        "checkedAt": "2026-12-10T18:52:47.316Z",
+        "lastSuccessAt": "2026-12-10T18:52:47.316Z",
+        "count": 5,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -755,14 +736,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-10T18:52:50.783Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-10T03:36:43.011Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2026-12-10",
     "collectedAt": "2026-12-10T03:36:41.727Z",
@@ -1374,6 +1355,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }
