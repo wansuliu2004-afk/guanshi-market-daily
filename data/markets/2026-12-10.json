@@ -1,0 +1,1686 @@
+{
+  "date": "2026-12-10",
+  "demo": false,
+  "status": "intraday",
+  "version": "live",
+  "previousClose": 3635.07,
+  "asOf": "2026-12-10T03:36:00.000Z",
+  "collectedAt": "2026-12-10T03:36:41.727Z",
+  "timezone": "Asia/Shanghai",
+  "markets": [
+    {
+      "id": "sh",
+      "name": "上证指数",
+      "code": "000001.SH",
+      "category": "A股",
+      "value": "3,673.08",
+      "rawValue": 3673.08,
+      "previousClose": 3635.07,
+      "change": 1.05,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [
+        3646.83,
+        3636.16,
+        3630.28,
+        3630.95,
+        3642.6,
+        3638.52,
+        3638.12,
+        3638.78,
+        3656.71,
+        3648.05,
+        3660.07,
+        3670.35,
+        3671.29,
+        3668.53,
+        3670.51,
+        3673.08
+      ],
+      "turnoverYuan": 519951150000,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000001"
+    },
+    {
+      "id": "sz",
+      "name": "深证成指",
+      "code": "399001.SZ",
+      "category": "A股",
+      "value": "10,917.48",
+      "rawValue": 10917.48,
+      "previousClose": 10667.45,
+      "change": 2.34,
+      "time": "11:36:30",
+      "asOf": "2026-12-10T03:36:30.000Z",
+      "sourceLocalTime": "20261210113630",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [
+        10726.52,
+        10715.67,
+        10693.53,
+        10720.45,
+        10768.74,
+        10754.93,
+        10749.98,
+        10749.99,
+        10846.74,
+        10817.43,
+        10881.4,
+        10911.03,
+        10906.89,
+        10892.9,
+        10907.38,
+        10917.48
+      ],
+      "turnoverYuan": 570957270000,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sz399001"
+    },
+    {
+      "id": "cy",
+      "name": "创业板指",
+      "code": "399006.SZ",
+      "category": "A股",
+      "value": "2,379.98",
+      "rawValue": 2379.98,
+      "previousClose": 2304.29,
+      "change": 3.28,
+      "time": "11:35:45",
+      "asOf": "2026-12-10T03:35:45.000Z",
+      "sourceLocalTime": "20261210113545",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [
+        2326.17,
+        2323.85,
+        2317.39,
+        2324.92,
+        2338.04,
+        2332.51,
+        2330.79,
+        2331.16,
+        2362.24,
+        2354.18,
+        2375.55,
+        2387.62,
+        2382.34,
+        2374.55,
+        2378.56,
+        2379.98
+      ],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sz399006"
+    },
+    {
+      "id": "kc",
+      "name": "科创 50",
+      "code": "000688.SH",
+      "category": "A股",
+      "value": "1,438.33",
+      "rawValue": 1438.33,
+      "previousClose": 1381,
+      "change": 4.15,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [
+        1396.31,
+        1384.41,
+        1380.21,
+        1382.77,
+        1389.44,
+        1386.49,
+        1386.57,
+        1386.3,
+        1409.27,
+        1405.09,
+        1428.85,
+        1451.87,
+        1449.2,
+        1434.92,
+        1439.17,
+        1438.33
+      ],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000688"
+    },
+    {
+      "id": "hk",
+      "name": "恒生指数",
+      "code": "HSI · 延迟",
+      "category": "全球",
+      "value": "22,443.48",
+      "rawValue": 22443.48,
+      "previousClose": 22443.29,
+      "change": 0,
+      "time": "11:21:41",
+      "asOf": "2026-12-10T03:21:41.000Z",
+      "sourceLocalTime": "2026/12/10 11:21:41",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "delayed",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "港股",
+      "sourceUrl": "https://gu.qq.com/hkHSI"
+    },
+    {
+      "id": "sp",
+      "name": "标普 500",
+      "code": "SPX",
+      "category": "全球",
+      "value": "7,258.07",
+      "rawValue": 7258.07,
+      "previousClose": 7257.08,
+      "change": 0.01,
+      "time": "05:52:42",
+      "asOf": "2026-12-09T21:52:42.000Z",
+      "sourceLocalTime": "2026-12-09 16:52:42",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "exchangeQuoteDate": "2026-12-09",
+      "exchangeQuoteTime": "16:52:42",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.INX"
+    },
+    {
+      "id": "nas",
+      "name": "纳斯达克",
+      "code": "IXIC",
+      "category": "全球",
+      "value": "24,063.38",
+      "rawValue": 24063.38,
+      "previousClose": 24026.1,
+      "change": 0.16,
+      "time": "06:15:59",
+      "asOf": "2026-12-09T22:15:59.000Z",
+      "sourceLocalTime": "2026-12-09 17:15:59",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "exchangeQuoteDate": "2026-12-09",
+      "exchangeQuoteTime": "17:15:59",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.IXIC"
+    },
+    {
+      "id": "hs300",
+      "name": "沪深 300",
+      "code": "000300.SH",
+      "category": "A股",
+      "value": "4,047.35",
+      "rawValue": 4047.35,
+      "previousClose": 3995.85,
+      "change": 1.29,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000300"
+    },
+    {
+      "id": "sz50",
+      "name": "上证 50",
+      "code": "000016.SH",
+      "category": "A股",
+      "value": "2,842.71",
+      "rawValue": 2842.71,
+      "previousClose": 2823.69,
+      "change": 0.67,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000016"
+    },
+    {
+      "id": "zz500",
+      "name": "中证 500",
+      "code": "000905.SH",
+      "category": "A股",
+      "value": "6,657.52",
+      "rawValue": 6657.52,
+      "previousClose": 6494.16,
+      "change": 2.52,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000905"
+    },
+    {
+      "id": "zz1000",
+      "name": "中证 1000",
+      "code": "000852.SH",
+      "category": "A股",
+      "value": "6,263.18",
+      "rawValue": 6263.18,
+      "previousClose": 6115.92,
+      "change": 2.41,
+      "time": "11:36:00",
+      "asOf": "2026-12-10T03:36:00.000Z",
+      "sourceLocalTime": "20261210113600",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000852"
+    },
+    {
+      "id": "bj50",
+      "name": "北证 50",
+      "code": "899050.BJ",
+      "category": "A股",
+      "value": "836.20",
+      "rawValue": 836.2,
+      "previousClose": 815.79,
+      "change": 2.5,
+      "time": "11:36:11",
+      "asOf": "2026-12-10T03:36:11.000Z",
+      "sourceLocalTime": "20261210113611",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "午间休市 · 保留上午行情",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/bj899050"
+    },
+    {
+      "id": "hktech",
+      "name": "恒生科技",
+      "code": "HSTECH · 延迟",
+      "category": "全球",
+      "value": "3,573.25",
+      "rawValue": 3573.25,
+      "previousClose": 3523.02,
+      "change": 1.43,
+      "time": "11:21:40",
+      "asOf": "2026-12-10T03:21:40.000Z",
+      "sourceLocalTime": "2026/12/10 11:21:40",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "delayed",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "港股",
+      "sourceUrl": "https://gu.qq.com/hkHSTECH"
+    },
+    {
+      "id": "dji",
+      "name": "道琼斯",
+      "code": "DJI",
+      "category": "全球",
+      "value": "50,735.17",
+      "rawValue": 50735.17,
+      "previousClose": 50738.8,
+      "change": -0.01,
+      "time": "05:52:59",
+      "asOf": "2026-12-09T21:52:59.000Z",
+      "sourceLocalTime": "2026-12-09 16:52:59",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "exchangeQuoteDate": "2026-12-09",
+      "exchangeQuoteTime": "16:52:59",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.DJI"
+    },
+    {
+      "id": "oil",
+      "name": "布伦特原油",
+      "code": "USD / 桶 · 期货",
+      "category": "商品汇率",
+      "value": "89.66",
+      "rawValue": 89.66,
+      "change": -0.04,
+      "time": "11:36:03",
+      "asOf": "2026-12-10T03:36:03.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_OIL"
+    },
+    {
+      "id": "gold",
+      "name": "纽约黄金",
+      "code": "USD / 盎司 · 期货",
+      "category": "商品汇率",
+      "value": "3,804.09",
+      "rawValue": 3804.09,
+      "change": 0.06,
+      "time": "11:36:06",
+      "asOf": "2026-12-10T03:36:06.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_GC"
+    },
+    {
+      "id": "copper",
+      "name": "LME 铜",
+      "code": "USD / 吨",
+      "category": "商品汇率",
+      "value": "12,270.71",
+      "rawValue": 12270.71,
+      "change": -0.7,
+      "time": "11:35:03",
+      "asOf": "2026-12-10T03:35:03.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_CAD"
+    },
+    {
+      "id": "nk",
+      "name": "日经 225",
+      "code": "N225",
+      "category": "全球",
+      "value": "59,895.78",
+      "change": 0.91,
+      "time": "11:36:36",
+      "asOf": "2026-12-10T03:36:36.000Z",
+      "source": "东方财富",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "亚太",
+      "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+    },
+    {
+      "id": "fx",
+      "name": "美元 / 离岸人民币",
+      "code": "USD / CNH",
+      "category": "商品汇率",
+      "value": "6.6715",
+      "change": -0.04,
+      "time": "11:36:45",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "source": "东方财富",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-10",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-10",
+      "group": "汇率",
+      "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+    },
+    {
+      "id": "bond",
+      "name": "中国 10Y 国债",
+      "code": "到期收益率 · 日度",
+      "category": "商品汇率",
+      "value": "1.5368%",
+      "rawValue": 1.5368,
+      "change": -0.0093,
+      "time": "12-09 · 日度",
+      "asOf": null,
+      "quoteDate": "2026-12-09",
+      "frequency": "daily",
+      "source": "东方财富",
+      "status": "daily",
+      "trend": [],
+      "reference": false,
+      "quoteLabel": "日度 · 2026-12-09",
+      "group": "利率",
+      "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+    }
+  ],
+  "intraday": [],
+  "candles": [],
+  "sectors": [
+    {
+      "id": "BK1201",
+      "name": "电子",
+      "value": 3136.03,
+      "change": 3.6,
+      "flow": 135.23,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1201.html"
+    },
+    {
+      "id": "BK1036",
+      "name": "半导体",
+      "value": 1941.62,
+      "change": 4.85,
+      "flow": 99.96,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1036.html"
+    },
+    {
+      "id": "BK1207",
+      "name": "计算机",
+      "value": 1184.57,
+      "change": 2.12,
+      "flow": -13.39,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1207.html"
+    },
+    {
+      "id": "BK1205",
+      "name": "机械设备",
+      "value": 883.64,
+      "change": 2.21,
+      "flow": 30.52,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1205.html"
+    },
+    {
+      "id": "BK1215",
+      "name": "通信",
+      "value": 782.41,
+      "change": 2.7,
+      "flow": 36.01,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1215.html"
+    },
+    {
+      "id": "BK1331",
+      "name": "数字芯片设计",
+      "value": 710.68,
+      "change": 3.77,
+      "flow": 24.62,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1331.html"
+    },
+    {
+      "id": "BK0448",
+      "name": "通信设备",
+      "value": 697.81,
+      "change": 2.85,
+      "flow": 27.84,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0448.html"
+    },
+    {
+      "id": "BK1200",
+      "name": "电力设备",
+      "value": 593.14,
+      "change": 2.51,
+      "flow": 25.28,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1200.html"
+    },
+    {
+      "id": "BK1591",
+      "name": "通信网络设备及器件",
+      "value": 480.19,
+      "change": 3.32,
+      "flow": 23.38,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1591.html"
+    },
+    {
+      "id": "BK1216",
+      "name": "医药生物",
+      "value": 473.84,
+      "change": 2.55,
+      "flow": 5.22,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1216.html"
+    },
+    {
+      "id": "BK0459",
+      "name": "元件",
+      "value": 454.32,
+      "change": 3.39,
+      "flow": 17.96,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0459.html"
+    },
+    {
+      "id": "BK1326",
+      "name": "半导体设备",
+      "value": 452.79,
+      "change": 7.44,
+      "flow": 43.22,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1326.html"
+    },
+    {
+      "id": "BK0545",
+      "name": "通用设备",
+      "value": 414.12,
+      "change": 2.19,
+      "flow": 14.85,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0545.html"
+    },
+    {
+      "id": "BK0478",
+      "name": "有色金属",
+      "value": 411.2,
+      "change": 2.13,
+      "flow": 9.6,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0478.html"
+    },
+    {
+      "id": "BK1340",
+      "name": "印制电路板",
+      "value": 392.12,
+      "change": 3.37,
+      "flow": 15.19,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1340.html"
+    },
+    {
+      "id": "BK1206",
+      "name": "基础化工",
+      "value": 390.7,
+      "change": 2.11,
+      "flow": 5.74,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1206.html"
+    },
+    {
+      "id": "BK0737",
+      "name": "软件开发",
+      "value": 374.4,
+      "change": 2.34,
+      "flow": -3.18,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0737.html"
+    },
+    {
+      "id": "BK1211",
+      "name": "汽车",
+      "value": 347.78,
+      "change": 1.55,
+      "flow": 4.74,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1211.html"
+    },
+    {
+      "id": "BK0438",
+      "name": "食品饮料",
+      "value": 309.85,
+      "change": 3.34,
+      "flow": 15.84,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0438.html"
+    },
+    {
+      "id": "BK1447",
+      "name": "垂直应用软件",
+      "value": 284.06,
+      "change": 2.31,
+      "flow": -3.97,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1447.html"
+    },
+    {
+      "id": "BK0481",
+      "name": "汽车零部件",
+      "value": 277.87,
+      "change": 1.53,
+      "flow": 2.37,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0481.html"
+    },
+    {
+      "id": "BK0735",
+      "name": "计算机设备",
+      "value": 267.57,
+      "change": 2.1,
+      "flow": -5.01,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0735.html"
+    },
+    {
+      "id": "BK1325",
+      "name": "半导体材料",
+      "value": 266.38,
+      "change": 7.32,
+      "flow": 15.93,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1325.html"
+    },
+    {
+      "id": "BK0486",
+      "name": "传媒",
+      "value": 260.37,
+      "change": 2.34,
+      "flow": 15.92,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0486.html"
+    },
+    {
+      "id": "BK0456",
+      "name": "家用电器",
+      "value": 256.87,
+      "change": 1.76,
+      "flow": 15.62,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0456.html"
+    },
+    {
+      "id": "BK1204",
+      "name": "国防军工",
+      "value": 256.63,
+      "change": 1.57,
+      "flow": -1.31,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1204.html"
+    },
+    {
+      "id": "BK1037",
+      "name": "消费电子",
+      "value": 245.86,
+      "change": 2.54,
+      "flow": 6.91,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1037.html"
+    },
+    {
+      "id": "BK1446",
+      "name": "其他计算机设备",
+      "value": 242.92,
+      "change": 2.14,
+      "flow": -5.87,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1446.html"
+    },
+    {
+      "id": "BK1033",
+      "name": "电池",
+      "value": 225.76,
+      "change": 2.85,
+      "flow": 10.86,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1033.html"
+    },
+    {
+      "id": "BK1338",
+      "name": "消费电子零部件及组装",
+      "value": 223.31,
+      "change": 2.54,
+      "flow": 5.95,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1338.html"
+    },
+    {
+      "id": "BK0910",
+      "name": "专用设备",
+      "value": 212.36,
+      "change": 2.34,
+      "flow": 6.16,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0910.html"
+    },
+    {
+      "id": "BK1038",
+      "name": "光学光电子",
+      "value": 210.13,
+      "change": 2.34,
+      "flow": -1.18,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1038.html"
+    },
+    {
+      "id": "BK1237",
+      "name": "自动化设备",
+      "value": 204.05,
+      "change": 2.35,
+      "flow": 4.59,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1237.html"
+    },
+    {
+      "id": "BK1329",
+      "name": "集成电路制造",
+      "value": 177.12,
+      "change": 4.01,
+      "flow": 4.79,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1329.html"
+    },
+    {
+      "id": "BK1283",
+      "name": "银行",
+      "value": 169.28,
+      "change": -0.36,
+      "flow": -6.58,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1283.html"
+    },
+    {
+      "id": "BK1203",
+      "name": "非银金融",
+      "value": 164.58,
+      "change": 1.27,
+      "flow": 9.99,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1203.html"
+    },
+    {
+      "id": "BK0457",
+      "name": "电网设备",
+      "value": 159.27,
+      "change": 2.43,
+      "flow": 6.77,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0457.html"
+    },
+    {
+      "id": "BK0433",
+      "name": "农林牧渔",
+      "value": 154.62,
+      "change": 2.04,
+      "flow": -0.57,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0433.html"
+    },
+    {
+      "id": "BK0538",
+      "name": "化学制品",
+      "value": 154.54,
+      "change": 2.26,
+      "flow": 1.53,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0538.html"
+    },
+    {
+      "id": "BK1396",
+      "name": "金属制品",
+      "value": 153.99,
+      "change": 1.64,
+      "flow": -2.58,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1396.html"
+    },
+    {
+      "id": "BK1526",
+      "name": "底盘与发动机系统",
+      "value": 151.42,
+      "change": 1.59,
+      "flow": 1.78,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1526.html"
+    },
+    {
+      "id": "BK1405",
+      "name": "其他专用设备",
+      "value": 149.53,
+      "change": 2.76,
+      "flow": 5.52,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1405.html"
+    },
+    {
+      "id": "BK0427",
+      "name": "公用事业",
+      "value": 149.42,
+      "change": 0.79,
+      "flow": -3.89,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0427.html"
+    },
+    {
+      "id": "BK1287",
+      "name": "工业金属",
+      "value": 137.89,
+      "change": 1.79,
+      "flow": 0.97,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1287.html"
+    },
+    {
+      "id": "BK0465",
+      "name": "化学制药",
+      "value": 135.43,
+      "change": 2.29,
+      "flow": 1.98,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0465.html"
+    },
+    {
+      "id": "BK0428",
+      "name": "电力",
+      "value": 132.96,
+      "change": 0.85,
+      "flow": -3.89,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0428.html"
+    },
+    {
+      "id": "BK1328",
+      "name": "集成电路封测",
+      "value": 129.3,
+      "change": 4.09,
+      "flow": 8.21,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1328.html"
+    },
+    {
+      "id": "BK1303",
+      "name": "锂电池",
+      "value": 129.18,
+      "change": 2.95,
+      "flow": 7.71,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1303.html"
+    },
+    {
+      "id": "BK1334",
+      "name": "光学元件",
+      "value": 123.37,
+      "change": 2.88,
+      "flow": -1.13,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1334.html"
+    },
+    {
+      "id": "BK1327",
+      "name": "分立器件",
+      "value": 121.58,
+      "change": 3.92,
+      "flow": 2.64,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1327.html"
+    },
+    {
+      "id": "BK0727",
+      "name": "医疗服务",
+      "value": 121.49,
+      "change": 3.67,
+      "flow": 2.03,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0727.html"
+    },
+    {
+      "id": "BK1214",
+      "name": "社会服务",
+      "value": 120.92,
+      "change": 3.59,
+      "flow": 6.15,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1214.html"
+    },
+    {
+      "id": "BK1209",
+      "name": "建筑装饰",
+      "value": 119.69,
+      "change": 1.99,
+      "flow": 1.66,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1209.html"
+    },
+    {
+      "id": "BK1593",
+      "name": "通信终端及配件",
+      "value": 116.94,
+      "change": 2.52,
+      "flow": 0.3,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1593.html"
+    },
+    {
+      "id": "BK1213",
+      "name": "商贸零售",
+      "value": 116.17,
+      "change": 2.8,
+      "flow": 6.63,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1213.html"
+    },
+    {
+      "id": "BK1210",
+      "name": "交通运输",
+      "value": 115.8,
+      "change": 0.85,
+      "flow": -3.28,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1210.html"
+    },
+    {
+      "id": "BK1594",
+      "name": "化学制剂",
+      "value": 114.8,
+      "change": 2.29,
+      "flow": 1.82,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1594.html"
+    },
+    {
+      "id": "BK0458",
+      "name": "仪器仪表",
+      "value": 106.37,
+      "change": 2.55,
+      "flow": 6.73,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0458.html"
+    },
+    {
+      "id": "BK1208",
+      "name": "建筑材料",
+      "value": 101.6,
+      "change": 1.99,
+      "flow": 5.67,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1208.html"
+    },
+    {
+      "id": "BK1031",
+      "name": "光伏设备",
+      "value": 101.42,
+      "change": 2.51,
+      "flow": 6.53,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1031.html"
+    },
+    {
+      "id": "BK1202",
+      "name": "房地产",
+      "value": 100.9,
+      "change": 2.15,
+      "flow": 3.39,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1202.html"
+    },
+    {
+      "id": "BK1027",
+      "name": "小金属",
+      "value": 94.7,
+      "change": 2.29,
+      "flow": 5.44,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1027.html"
+    },
+    {
+      "id": "BK0732",
+      "name": "贵金属",
+      "value": 93.29,
+      "change": 2.34,
+      "flow": -0.83,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0732.html"
+    },
+    {
+      "id": "BK1041",
+      "name": "医疗器械",
+      "value": 91.04,
+      "change": 3.06,
+      "flow": 1.36,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1041.html"
+    },
+    {
+      "id": "BK1448",
+      "name": "横向通用软件",
+      "value": 90.34,
+      "change": 2.44,
+      "flow": 0.79,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1448.html"
+    },
+    {
+      "id": "BK1592",
+      "name": "通信线缆及配套",
+      "value": 89.12,
+      "change": 3.36,
+      "flow": 4.41,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1592.html"
+    },
+    {
+      "id": "BK0451",
+      "name": "房地产开发",
+      "value": 88.56,
+      "change": 2.04,
+      "flow": 2.53,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0451.html"
+    },
+    {
+      "id": "BK1212",
+      "name": "轻工制造",
+      "value": 86.16,
+      "change": 2.56,
+      "flow": 3.27,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1212.html"
+    },
+    {
+      "id": "BK1241",
+      "name": "黑色家电",
+      "value": 86.1,
+      "change": 2.25,
+      "flow": 18.85,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1241.html"
+    },
+    {
+      "id": "BK0736",
+      "name": "通信服务",
+      "value": 84.6,
+      "change": 2.32,
+      "flow": 8.17,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0736.html"
+    },
+    {
+      "id": "BK1330",
+      "name": "模拟芯片设计",
+      "value": 83.79,
+      "change": 3.47,
+      "flow": 0.55,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1330.html"
+    },
+    {
+      "id": "BK0454",
+      "name": "塑料",
+      "value": 83.41,
+      "change": 2.46,
+      "flow": 1.39,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0454.html"
+    },
+    {
+      "id": "BK1453",
+      "name": "彩电",
+      "value": 80.2,
+      "change": 2.23,
+      "flow": 18.89,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1453.html"
+    },
+    {
+      "id": "BK1600",
+      "name": "医疗研发外包",
+      "value": 78.97,
+      "change": 3.37,
+      "flow": -0.81,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1600.html"
+    },
+    {
+      "id": "BK1615",
+      "name": "铜",
+      "value": 76.83,
+      "change": 2.19,
+      "flow": 3.4,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1615.html"
+    },
+    {
+      "id": "BK0482",
+      "name": "一般零售",
+      "value": 75.12,
+      "change": 2.75,
+      "flow": 4.46,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0482.html"
+    },
+    {
+      "id": "BK1617",
+      "name": "黄金",
+      "value": 68.14,
+      "change": 1.59,
+      "flow": -1.65,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1617.html"
+    },
+    {
+      "id": "BK1302",
+      "name": "电池化学品",
+      "value": 66.4,
+      "change": 2.67,
+      "flow": 1.81,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1302.html"
+    },
+    {
+      "id": "BK0464",
+      "name": "石油石化",
+      "value": 66.07,
+      "change": 0.81,
+      "flow": -3.59,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0464.html"
+    },
+    {
+      "id": "BK1220",
+      "name": "广告营销",
+      "value": 65.65,
+      "change": 2.66,
+      "flow": 8.93,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1220.html"
+    },
+    {
+      "id": "BK1311",
+      "name": "输变电设备",
+      "value": 63.25,
+      "change": 3.34,
+      "flow": 4,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1311.html"
+    },
+    {
+      "id": "BK0728",
+      "name": "环保",
+      "value": 62.38,
+      "change": 2.08,
+      "flow": 1.2,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK0728.html"
+    },
+    {
+      "id": "BK1339",
+      "name": "被动元件",
+      "value": 62.19,
+      "change": 3.45,
+      "flow": 2.77,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1339.html"
+    },
+    {
+      "id": "BK1335",
+      "name": "面板",
+      "value": 60.76,
+      "change": 1.91,
+      "flow": -0.61,
+      "source": "东方财富",
+      "asOf": "2026-12-10T03:36:45.000Z",
+      "sourceUrl": "https://quote.eastmoney.com/bk/90.BK1335.html"
+    }
+  ],
+  "events": [],
+  "news": [],
+  "sources": [
+    {
+      "id": "quotes",
+      "name": "腾讯财经",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "trends",
+      "name": "腾讯财经分钟线",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "extra",
+      "name": "东方财富跨市场",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "intraday",
+      "name": "东方财富分时",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "fetch failed"
+    },
+    {
+      "id": "candles",
+      "name": "东方财富日 K",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "fetch failed"
+    },
+    {
+      "id": "sectors",
+      "name": "东方财富板块",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "up",
+      "name": "东方财富涨停池",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "down",
+      "name": "东方财富跌停池",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "broken",
+      "name": "东方财富炸板池",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "bond",
+      "name": "东方财富国债收益率",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    },
+    {
+      "id": "breadth",
+      "name": "东方财富全 A 股情绪",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T03:36:41.727Z"
+    }
+  ],
+  "limitThemes": [
+    {
+      "name": "半导体",
+      "count": 7
+    },
+    {
+      "name": "通用设备",
+      "count": 3
+    },
+    {
+      "name": "通信服务",
+      "count": 3
+    },
+    {
+      "name": "旅游及景",
+      "count": 3
+    },
+    {
+      "name": "化学制品",
+      "count": 2
+    },
+    {
+      "name": "汽车零部",
+      "count": 2
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "count": 2
+    },
+    {
+      "name": "家居用品",
+      "count": 2
+    },
+    {
+      "name": "白酒Ⅱ",
+      "count": 2
+    },
+    {
+      "name": "房地产开",
+      "count": 2
+    },
+    {
+      "name": "工程机械",
+      "count": 1
+    },
+    {
+      "name": "专用设备",
+      "count": 1
+    },
+    {
+      "name": "电机Ⅱ",
+      "count": 1
+    },
+    {
+      "name": "自动化设",
+      "count": 1
+    },
+    {
+      "name": "通信设备",
+      "count": 1
+    },
+    {
+      "name": "酒店餐饮",
+      "count": 1
+    },
+    {
+      "name": "环境治理",
+      "count": 1
+    },
+    {
+      "name": "饲料",
+      "count": 1
+    },
+    {
+      "name": "软件开发",
+      "count": 1
+    },
+    {
+      "name": "消费电子",
+      "count": 1
+    },
+    {
+      "name": "计算机设",
+      "count": 1
+    },
+    {
+      "name": "电网设备",
+      "count": 1
+    },
+    {
+      "name": "照明设备",
+      "count": 1
+    },
+    {
+      "name": "一般零售",
+      "count": 1
+    },
+    {
+      "name": "食品加工",
+      "count": 1
+    },
+    {
+      "name": "包装印刷",
+      "count": 1
+    },
+    {
+      "name": "出版",
+      "count": 1
+    },
+    {
+      "name": "动物保健",
+      "count": 1
+    },
+    {
+      "name": "饮料乳品",
+      "count": 1
+    },
+    {
+      "name": "装修装饰",
+      "count": 1
+    },
+    {
+      "name": "元件",
+      "count": 1
+    },
+    {
+      "name": "塑料",
+      "count": 1
+    },
+    {
+      "name": "光伏设备",
+      "count": 1
+    },
+    {
+      "name": "电池",
+      "count": 1
+    },
+    {
+      "name": "环保设备",
+      "count": 1
+    },
+    {
+      "name": "其他电源",
+      "count": 1
+    },
+    {
+      "name": "农化制品",
+      "count": 1
+    },
+    {
+      "name": "装修建材",
+      "count": 1
+    },
+    {
+      "name": "工程咨询",
+      "count": 1
+    }
+  ],
+  "sentiment": {
+    "up": 5115,
+    "down": 388,
+    "flat": 77,
+    "moneyEffect": 2.04,
+    "temperature": 91.7,
+    "percentile": null,
+    "breadth": {
+      "date": "2026-12-10",
+      "up": 5115,
+      "down": 388,
+      "flat": 77,
+      "moneyEffect": 2.04,
+      "temperature": 91.7,
+      "sampleCount": 5580,
+      "totalListed": 5935,
+      "excludedCount": 355,
+      "complete": true,
+      "asOf": "2026-12-10T03:36:57.000Z",
+      "oldestQuoteAt": "2026-12-10T03:35:54.000Z",
+      "collectedAt": "2026-12-10T03:37:00.827Z",
+      "collectionStartedAt": "2026-12-10T03:36:48.237Z",
+      "isCloseSample": false,
+      "source": {
+        "name": "东方财富 · 全 A 股行情",
+        "url": "https://quote.eastmoney.com/center/gridlist.html#hs_a_board"
+      },
+      "scope": "沪深京 A 股当日有成交且报价有效的股票；剔除停牌、无有效报价与非当日行情",
+      "method": "日涨跌幅中位数；市场温度 = 上涨家数 / 有效成交家数 × 100",
+      "percentile": null,
+      "historyCount": 17,
+      "historyWindow": 250
+    },
+    "limitUp": 57,
+    "limitDown": 1,
+    "height": 4,
+    "brokenRate": 27.8
+  },
+  "recap": {
+    "regime": "事实快照",
+    "summary": "盘中数据已接入，收盘复盘待定稿",
+    "turnover": "1.09",
+    "turnoverDelta": "",
+    "mainline": null,
+    "support": null,
+    "resistance": null,
+    "paragraphs": [
+      {
+        "title": "盘面事实",
+        "brief": "上证指数 3,673.08，涨跌幅 +1.05%。沪深指数口径成交额合计约 1.09 万亿元。报价时间 2026-12-10 11:36:00 北京时间。",
+        "full": "上证指数 3,673.08，涨跌幅 +1.05%。沪深指数口径成交额合计约 1.09 万亿元。报价时间 2026-12-10 11:36:00 北京时间。"
+      },
+      {
+        "title": "板块观察",
+        "brief": "已采集的行业板块样本中，半导体设备 +7.44%、半导体材料 +7.32%、半导体 +4.85%。数据来自东方财富，不作为因果结论。",
+        "full": "已采集的行业板块样本中，半导体设备 +7.44%、半导体材料 +7.32%、半导体 +4.85%。数据来自东方财富，不作为因果结论。"
+      },
+      {
+        "title": "明日观察",
+        "brief": "等待收盘数据完整并确认复盘后发布。关键位、情绪历史分位和主线归因暂不生成。",
+        "full": "等待收盘数据完整并确认复盘后发布。关键位、情绪历史分位和主线归因暂不生成。"
+      }
+    ]
+  },
+  "marketContext": {
+    "phase": "midday",
+    "label": "午间休市 · 保留上午行情",
+    "hasTodayQuote": true,
+    "quoteDate": "2026-12-10"
+  },
+  "sourceLinks": {
+    "price": {
+      "name": "东方财富 · 上证指数",
+      "url": "https://quote.eastmoney.com/zs000001.html"
+    },
+    "sectors": {
+      "name": "东方财富 · 行业板块",
+      "url": "https://quote.eastmoney.com/center/boardlist.html#industry_board"
+    },
+    "flows": {
+      "name": "东方财富 · 行业资金",
+      "url": "https://data.eastmoney.com/bkzj/hy.html"
+    },
+    "limits": {
+      "name": "东方财富 · 涨停板池",
+      "url": "https://quote.eastmoney.com/ztb/detail#type=ztgc"
+    }
+  }
+}

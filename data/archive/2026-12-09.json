@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
   "cutoffAt": "2026-12-09T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-08T16:48:13.394Z",
-  "lastSavedAt": "2026-12-09T12:38:15.409Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-10T03:37:02.682Z",
+  "sealedAt": "2026-12-10T03:36:41.588Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 75.7,
+        "score": 70.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.9,
-          "recency": 21.9,
+          "recency": 16.5,
           "emphasis": 6.5
         },
         "category": "政策",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 70.3,
+        "score": 65.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.7,
-          "recency": 18.6,
+          "recency": 14.1,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -97,11 +97,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.5,
+        "score": 60.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.4,
-          "recency": 21.6,
+          "recency": 16.3,
           "emphasis": 0
         },
         "category": "行业",
@@ -131,50 +131,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.8,
+        "score": 59,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.1,
-          "recency": 15.7,
+          "recency": 11.9,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
         "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-415a276b0ac85d41eacc",
-        "title": "泸州老窖：控股股东拟增持5000万至1亿元股份",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2557437",
-        "summary": "财联社12月9日电，泸州老窖(000568.SZ)公告称，公司控股股东老窖集团计划自公告披露之日起6个月内，以增持专项贷款及自有资金通过集中竞价交易方式增持公司股份，增持金额不低于5000万元，不超过1亿元。本次增持计划不设定价格区间，将根据资本市场整体趋势及对公司股票价值的合…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-09T09:05:53.000Z",
-        "date": "2026-12-09",
-        "time": "17:05",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2557437"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612093951173791.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 60.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24,
-          "recency": 18.6,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 5,
         "importance": "关注"
       },
       {
@@ -199,16 +165,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.7,
+        "score": 56.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.7,
-          "recency": 12.5,
+          "recency": 9.5,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 6,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -233,14 +199,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.5,
+        "score": 56.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.4,
-          "recency": 12.6,
+          "recency": 9.6,
           "emphasis": 0
         },
         "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-a103d1ec9b5874779f84",
+        "title": "美股三大指数集体收涨 SpaceX涨超5%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2556772",
+        "summary": "美股三大指数集体收涨，纳指涨0.84%，道指涨0.63%，标普500指数涨0.48%。SpaceX涨超5%，微软涨约4%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T21:00:22.000Z",
+        "date": "2026-12-09",
+        "time": "05:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556772"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612093950469852.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 56.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 27.1,
+          "recency": 5.1,
+          "emphasis": 6.5
+        },
+        "category": "海外",
         "sectors": [],
         "rank": 7,
         "importance": "关注"
@@ -267,11 +267,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.3,
+        "score": 56.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.8,
-          "recency": 13.1,
+          "recency": 9.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -303,16 +303,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59,
+        "score": 55.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.5,
-          "recency": 13,
+          "recency": 9.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-415a276b0ac85d41eacc",
+        "title": "泸州老窖：控股股东拟增持5000万至1亿元股份",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2557437",
+        "summary": "财联社12月9日电，泸州老窖(000568.SZ)公告称，公司控股股东老窖集团计划自公告披露之日起6个月内，以增持专项贷款及自有资金通过集中竞价交易方式增持公司股份，增持金额不低于5000万元，不超过1亿元。本次增持计划不设定价格区间，将根据资本市场整体趋势及对公司股票价值的合…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-09T09:05:53.000Z",
+        "date": "2026-12-09",
+        "time": "17:05",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2557437"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612093951173791.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 55.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24,
+          "recency": 14.1,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -337,51 +371,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.9,
+        "score": 54.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.9,
-          "recency": 13.5,
+          "recency": 10.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-a103d1ec9b5874779f84",
-        "title": "美股三大指数集体收涨 SpaceX涨超5%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2556772",
-        "summary": "美股三大指数集体收涨，纳指涨0.84%，道指涨0.63%，标普500指数涨0.48%。SpaceX涨超5%，微软涨约4%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-08T21:00:22.000Z",
-        "date": "2026-12-09",
-        "time": "05:00",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2556772"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612093950469852.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 57.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27.1,
-          "recency": 6.8,
-          "emphasis": 6.5
-        },
-        "category": "海外",
-        "sectors": [],
         "rank": 11,
         "importance": "一般"
       },
@@ -407,50 +407,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.9,
+        "score": 54.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.1,
-          "recency": 10.4,
+          "recency": 7.8,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
         "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-3d8a08cc6e5a14b7f4ee",
-        "title": "多家头部量化机构确认 获得阿布扎比主权财富基金投资",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2557217",
-        "summary": "财联社12月9日电，近日，管理着超过1万亿美元资产的阿布扎比主权财富基金已投资于国内多家头部量化机构。对此，记者12月9日向多家头部量化私募进行了求证。至少有两家量化私募的负责人向记者确认了该消息的真实性，并介绍了相关情况。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-09T06:59:33.000Z",
-        "date": "2026-12-09",
-        "time": "14:59",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2557217"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://fund.eastmoney.com/a/202612093951080948.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.6,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.5,
-          "recency": 15.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 13,
         "importance": "一般"
       },
       {
@@ -475,16 +441,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.4,
+        "score": 53.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.5,
-          "recency": 11.3,
+          "recency": 8.6,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
-        "rank": 14,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -509,52 +475,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.2,
+        "score": 53.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.1,
-          "recency": 10.5,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-e03d5ce31f79157d8f85",
-        "title": "量子科技概念逆势拉升 东信和平直线涨停",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2557116",
-        "summary": "财联社12月9日电，午后量子科技概念再度逆势拉升，东信和平直线涨停，此前大豪科技、大唐电信、神州信息、星光股份涨停，飞天诚信、恒宝股份、楚天龙、信雅达等快速跟涨。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-09T05:25:13.000Z",
-        "date": "2026-12-09",
-        "time": "13:25",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2557116"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612093951045764.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.9,
-          "recency": 13.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 16,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -579,52 +511,86 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.8,
-          "recency": 10.5,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
+        "rank": 15,
         "importance": "一般"
       },
       {
-        "id": "topic-9a8a43eaaa21cd8b15f4",
-        "title": "淮北矿业：控股股东拟增持1亿元至2亿元股份",
+        "id": "topic-3d8a08cc6e5a14b7f4ee",
+        "title": "多家头部量化机构确认 获得阿布扎比主权财富基金投资",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2557581",
-        "summary": "财联社12月9日电，淮北矿业(600985.SH)公告称，公司控股股东淮北矿业集团计划自2026年12月10日起6个月内，通过上交所系统以集中竞价方式增持公司股份，增持总金额为1亿元至2亿元，资金来源为自有资金及自筹资金。",
+        "sourceUrl": "https://www.cls.cn/detail/2557217",
+        "summary": "财联社12月9日电，近日，管理着超过1万亿美元资产的阿布扎比主权财富基金已投资于国内多家头部量化机构。对此，记者12月9日向多家头部量化私募进行了求证。至少有两家量化私募的负责人向记者确认了该消息的真实性，并介绍了相关情况。",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-09T10:50:00.000Z",
+        "publishedAt": "2026-12-09T06:59:33.000Z",
         "date": "2026-12-09",
-        "time": "18:50",
+        "time": "14:59",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2557581"
+            "url": "https://www.cls.cn/detail/2557217"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612093951257615.html"
+            "url": "https://fund.eastmoney.com/a/202612093951080948.html"
           }
         ],
         "sourceCount": 2,
-        "score": 54.8,
+        "score": 52.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.8,
-          "recency": 21.5,
+          "engagement": 23.5,
+          "recency": 11.8,
           "emphasis": 0
         },
-        "category": "公司",
+        "category": "行业",
         "sectors": [],
-        "rank": 18,
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e03d5ce31f79157d8f85",
+        "title": "量子科技概念逆势拉升 东信和平直线涨停",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2557116",
+        "summary": "财联社12月9日电，午后量子科技概念再度逆势拉升，东信和平直线涨停，此前大豪科技、大唐电信、神州信息、星光股份涨停，飞天诚信、恒宝股份、楚天龙、信雅达等快速跟涨。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-09T05:25:13.000Z",
+        "date": "2026-12-09",
+        "time": "13:25",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2557116"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612093951045764.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 52.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.9,
+          "recency": 10.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -649,16 +615,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.7,
+        "score": 52.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.4,
-          "recency": 10.8,
+          "recency": 8.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 19,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -683,21 +649,55 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.1,
+        "score": 51.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.2,
-          "recency": 8.4,
+          "recency": 6.4,
           "emphasis": 0
         },
         "category": "行业",
+        "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-c86a184dfa9921ec2ff2",
+        "title": "11月全球投资者净买入67亿美元中国股票",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612093950454459.html",
+        "summary": "国际金融协会（IIF）当地时间12月7日发布的报告显示：11月，全球投资者从新兴市场股票和债券中净撤资228亿美元，为连续第四个月净流出；同期，中国股票市场获得67亿美元净买入，为8月以来首次转为资金净流入。尽管外部“逆风”未歇——美联储加息预期升温，市场对AI产业链投资回报的…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-08T22:23:12.000Z",
+        "date": "2026-12-09",
+        "time": "06:23",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612093950454459.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2556790"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 50.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 27.5,
+          "recency": 5.8,
+          "emphasis": 0
+        },
+        "category": "海外",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-09T12:38:02.738Z",
-    "collectedAt": "2026-12-09T12:38:02.738Z",
+    "asOf": "2026-12-10T03:36:41.595Z",
+    "collectedAt": "2026-12-10T03:36:41.595Z",
     "latestPublishedAt": "2026-12-09T12:33:01.000Z",
     "totalCandidates": 827,
     "financeCandidates": 543,
@@ -707,11 +707,11 @@
         "name": "财联社",
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
-        "status": "error",
-        "checkedAt": "2026-12-09T12:38:02.738Z",
-        "lastSuccessAt": "2026-12-09T11:04:09.131Z",
-        "count": 0,
-        "message": "fetch failed"
+        "status": "ok",
+        "checkedAt": "2026-12-10T03:36:41.595Z",
+        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
+        "count": 19,
+        "message": "提取标题、可用来源摘要及原文链接"
       },
       {
         "id": "eastmoney",
@@ -719,8 +719,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-09T12:38:02.738Z",
-        "lastSuccessAt": "2026-12-09T12:38:02.738Z",
+        "checkedAt": "2026-12-10T03:36:41.595Z",
+        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -730,7 +730,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-09T12:38:02.738Z",
+        "checkedAt": "2026-12-10T03:36:41.595Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -741,8 +741,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-09T12:38:02.738Z",
-        "lastSuccessAt": "2026-12-09T12:38:02.738Z",
+        "checkedAt": "2026-12-10T03:36:41.595Z",
+        "lastSuccessAt": "2026-12-10T03:36:41.595Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -760,7 +760,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-09",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-09T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-09",
@@ -4376,5 +4377,12 @@
       "status": "locked",
       "lockedAt": "2026-12-08T22:18:56.108Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-09T16:00:00.000Z",
+    "completedAt": "2026-12-10T03:37:02.682Z",
+    "newsCollectedAt": "2026-12-10T03:36:41.595Z",
+    "marketCollectedAt": "2026-12-09T12:38:02.790Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
