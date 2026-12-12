@@ -1,10 +1,10 @@
 {
   "date": "2026-12-11",
   "cutoffAt": "2026-12-11T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-10T18:52:50.704Z",
-  "lastSavedAt": "2026-12-11T09:29:09.307Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-12T02:43:35.686Z",
+  "sealedAt": "2026-12-12T02:43:23.621Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 77.8,
+        "score": 67.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.1,
-          "recency": 24.7,
+          "recency": 14.4,
           "emphasis": 6.5
         },
         "category": "公司",
@@ -65,11 +65,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 70.1,
+        "score": 59.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 21.4,
-          "recency": 24.7,
+          "recency": 14.3,
           "emphasis": 6.5
         },
         "category": "公司",
@@ -101,11 +101,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.6,
+        "score": 55.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 23.6,
-          "recency": 24.5,
+          "recency": 14.2,
           "emphasis": 0
         },
         "category": "行业",
@@ -131,11 +131,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 52.2,
+        "score": 42,
         "signals": {
           "coverage": 0,
           "engagement": 27.9,
-          "recency": 24.4,
+          "recency": 14.2,
           "emphasis": 0
         },
         "category": "行业",
@@ -161,46 +161,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 51.5,
+        "score": 42,
         "signals": {
           "coverage": 0,
           "engagement": 28.8,
-          "recency": 22.7,
+          "recency": 13.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-a35e4fb67ae29027d569",
-        "title": "知情人士：阿维塔10%股权意向受让方已经初步确认",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612113953488088.html",
-        "summary": "记者从知情人士处获悉，针对底价为 31.828 亿元的挂牌，目前阿维塔已经征集到意向受让方，仅需就交易细节做进一步确认，“由于时间较紧，有部分投资人还在完善相应的内部合规流程。”该知情人士透露。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T08:29:07.000Z",
-        "date": "2026-12-11",
-        "time": "16:29",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612113953488088.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.2,
-          "recency": 23,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 6,
         "importance": "关注"
       },
       {
@@ -221,18 +191,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.9,
+        "score": 42,
         "signals": {
           "coverage": 0,
           "engagement": 29.7,
-          "recency": 21.2,
+          "recency": 12.3,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [
           "半导体"
         ],
-        "rank": 7,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -253,46 +223,46 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.7,
+        "score": 41.7,
         "signals": {
           "coverage": 0,
           "engagement": 29.4,
-          "recency": 21.3,
+          "recency": 12.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-a35e4fb67ae29027d569",
+        "title": "知情人士：阿维塔10%股权意向受让方已经初步确认",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612113953488088.html",
+        "summary": "记者从知情人士处获悉，针对底价为 31.828 亿元的挂牌，目前阿维塔已经征集到意向受让方，仅需就交易细节做进一步确认，“由于时间较紧，有部分投资人还在完善相应的内部合规流程。”该知情人士透露。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-11T08:29:07.000Z",
+        "date": "2026-12-11",
+        "time": "16:29",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612113953488088.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 41.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.2,
+          "recency": 13.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-4bdde2bdd5f1e7d2114f",
-        "title": "12月11日涨停复盘：61只股涨停 西安饮食8天6板",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612113953505642.html",
-        "summary": "涨停个股数量方面，今日共计61股涨停，另有21只个股盘中一度触及涨停，封板率74.39%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T08:41:22.000Z",
-        "date": "2026-12-11",
-        "time": "16:41",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612113953505642.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.2,
-          "recency": 23.4,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 9,
         "importance": "关注"
       },
       {
@@ -313,14 +283,44 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.3,
+        "score": 41.2,
         "signals": {
           "coverage": 0,
           "engagement": 28.5,
-          "recency": 21.8,
+          "recency": 12.7,
           "emphasis": 0
         },
         "category": "公司",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-4bdde2bdd5f1e7d2114f",
+        "title": "12月11日涨停复盘：61只股涨停 西安饮食8天6板",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612113953505642.html",
+        "summary": "涨停个股数量方面，今日共计61股涨停，另有21只个股盘中一度触及涨停，封板率74.39%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-11T08:41:22.000Z",
+        "date": "2026-12-11",
+        "time": "16:41",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612113953505642.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 40.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.2,
+          "recency": 13.6,
+          "emphasis": 0
+        },
+        "category": "行业",
         "sectors": [],
         "rank": 10,
         "importance": "关注"
@@ -343,11 +343,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50,
+        "score": 40.7,
         "signals": {
           "coverage": 0,
           "engagement": 27.9,
-          "recency": 22.2,
+          "recency": 12.9,
           "emphasis": 0
         },
         "category": "宏观",
@@ -375,16 +375,48 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.2,
+        "score": 39.6,
         "signals": {
           "coverage": 0,
           "engagement": 26.3,
-          "recency": 22.9,
+          "recency": 13.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-94a9fcd61d03b999d367",
+        "title": "上海：推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612113953441119.html",
+        "summary": "上海市委、市政府印发《上海国际金融中心建设“十五五”规划》。其中提到，促进数字金融创新应用。支持在沪金融市场、金融基础设施和金融机构接入航运贸易区块链网络，探索打造数字金融新型基础设施。推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-11T07:36:30.000Z",
+        "date": "2026-12-11",
+        "time": "15:36",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612113953441119.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.6,
+          "recency": 12.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -405,41 +437,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.4,
+        "score": 39,
         "signals": {
           "coverage": 0,
           "engagement": 26,
-          "recency": 22.4,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-597b6f64da5bd52c1f40",
-        "title": "瑞银预计美联储将在2027年1月和3月各加息25个基点",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612113953478092.html",
-        "summary": "瑞银预计美联储将在2027年1月和3月各加息25个基点，而此前预测仅在3月加息一次。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T08:21:15.000Z",
-        "date": "2026-12-11",
-        "time": "16:21",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612113953478092.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.4,
-          "recency": 22.7,
+          "recency": 13,
           "emphasis": 0
         },
         "category": "海外",
@@ -465,11 +467,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.2,
+        "score": 38.8,
         "signals": {
           "coverage": 0,
           "engagement": 25.7,
-          "recency": 22.5,
+          "recency": 13.1,
           "emphasis": 0
         },
         "category": "行业",
@@ -478,35 +480,67 @@
         "importance": "一般"
       },
       {
-        "id": "topic-94a9fcd61d03b999d367",
-        "title": "上海：推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设",
+        "id": "topic-1c8a0f4e089b6fe60b7f",
+        "title": "惠誉上调2026至2027年欧洲天然气价格预期",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2559137",
+        "summary": "财联社12月11日电，惠誉上调2026至2027年欧洲天然气价格预期，下调2026至2027年美国天然气价格预期。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-10T18:13:06.000Z",
+        "date": "2026-12-11",
+        "time": "02:13",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2559137"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612113952756429.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 38.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.1,
+          "recency": 4.1,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-597b6f64da5bd52c1f40",
+        "title": "瑞银预计美联储将在2027年1月和3月各加息25个基点",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612113953441119.html",
-        "summary": "上海市委、市政府印发《上海国际金融中心建设“十五五”规划》。其中提到，促进数字金融创新应用。支持在沪金融市场、金融基础设施和金融机构接入航运贸易区块链网络，探索打造数字金融新型基础设施。推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设。",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612113953478092.html",
+        "summary": "瑞银预计美联储将在2027年1月和3月各加息25个基点，而此前预测仅在3月加息一次。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T07:36:30.000Z",
+        "publishedAt": "2026-12-11T08:21:15.000Z",
         "date": "2026-12-11",
-        "time": "15:36",
+        "time": "16:21",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612113953441119.html"
+            "url": "https://forex.eastmoney.com/a/202612113953478092.html"
           }
         ],
         "sourceCount": 1,
-        "score": 48,
+        "score": 38.6,
         "signals": {
           "coverage": 0,
-          "engagement": 26.6,
-          "recency": 21.4,
+          "engagement": 25.4,
+          "recency": 13.2,
           "emphasis": 0
         },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 16,
+        "category": "海外",
+        "sectors": [],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -527,18 +561,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 47.4,
+        "score": 37.9,
         "signals": {
           "coverage": 0,
           "engagement": 24.8,
-          "recency": 22.6,
+          "recency": 13.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "医药生物"
         ],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -559,16 +593,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.8,
+        "score": 36.9,
         "signals": {
           "coverage": 0,
           "engagement": 23.3,
-          "recency": 23.5,
+          "recency": 13.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 18,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -589,56 +623,26 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.2,
+        "score": 36.6,
         "signals": {
           "coverage": 0,
           "engagement": 23.3,
-          "recency": 22.9,
+          "recency": 13.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "新能源"
         ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-91e1bde2ec77fe93ce2f",
-        "title": "中信证券工商变更 邹迎光任法定代表人、董事长",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612113953469287.html",
-        "summary": "天眼查App显示，12月10日，中信证券（600030）发生工商变更，张佑君卸任法定代表人、董事长，由邹迎光接任。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T08:10:06.000Z",
-        "date": "2026-12-11",
-        "time": "16:10",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612113953469287.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 45.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.3,
-          "recency": 22.4,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-11T09:28:58.239Z",
-    "collectedAt": "2026-12-11T09:28:58.239Z",
-    "latestPublishedAt": "2026-12-11T09:28:08.000Z",
-    "totalCandidates": 162,
-    "financeCandidates": 112,
+    "asOf": "2026-12-12T02:43:23.627Z",
+    "collectedAt": "2026-12-12T02:43:23.627Z",
+    "latestPublishedAt": "2026-12-11T11:00:00.000Z",
+    "totalCandidates": 165,
+    "financeCandidates": 115,
     "sources": [
       {
         "id": "cls",
@@ -646,9 +650,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-11T09:28:58.239Z",
-        "lastSuccessAt": "2026-12-11T09:28:58.239Z",
-        "count": 11,
+        "checkedAt": "2026-12-12T02:43:23.627Z",
+        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+        "count": 19,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -657,8 +661,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-11T09:28:58.239Z",
-        "lastSuccessAt": "2026-12-11T09:28:58.239Z",
+        "checkedAt": "2026-12-12T02:43:23.627Z",
+        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -668,7 +672,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-11T09:28:58.239Z",
+        "checkedAt": "2026-12-12T02:43:23.627Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -678,11 +682,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "empty",
-        "checkedAt": "2026-12-11T09:28:58.239Z",
-        "lastSuccessAt": "2026-12-11T09:28:58.239Z",
-        "count": 0,
-        "message": "暂无带独立标题的可用条目"
+        "status": "ok",
+        "checkedAt": "2026-12-12T02:43:23.627Z",
+        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+        "count": 3,
+        "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
     "ranking": {
@@ -698,7 +702,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-11",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-11T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-11",
@@ -4287,5 +4292,12 @@
       "status": "locked",
       "lockedAt": "2026-12-11T09:29:08.354Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-11T16:00:00.000Z",
+    "completedAt": "2026-12-12T02:43:35.686Z",
+    "newsCollectedAt": "2026-12-12T02:43:23.627Z",
+    "marketCollectedAt": "2026-12-11T09:28:58.282Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

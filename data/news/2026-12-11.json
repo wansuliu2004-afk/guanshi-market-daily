@@ -1,7 +1,43 @@
 {
   "date": "2026-12-11",
-  "asOf": "2026-12-11T09:28:58.239Z",
+  "asOf": "2026-12-12T02:43:23.627Z",
   "records": [
+    {
+      "id": "cctv-9173cf5be1c451d7065c",
+      "title": "完整版[视频]人民日报评论员文章：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+      "source": "央视新闻联播",
+      "sourceId": "cctv",
+      "sourceUrl": "https://tv.cctv.com/2026/12/11/VIDEQLqcBFC1LoTKfdOsNrjn261211.shtml",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "date": "2026-12-11",
+      "observedAt": "2026-12-12T02:43:24.656Z",
+      "attention": 0,
+      "emphasis": 0
+    },
+    {
+      "id": "cctv-a6bfcfe3f5855b1dedb2",
+      "title": "完整版[视频]我国风电产业加快向深远海挺进",
+      "source": "央视新闻联播",
+      "sourceId": "cctv",
+      "sourceUrl": "https://tv.cctv.com/2026/12/11/VIDEIhQuUvPzcmxaJhKUzk6Q261211.shtml",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "date": "2026-12-11",
+      "observedAt": "2026-12-12T02:43:24.656Z",
+      "attention": 0,
+      "emphasis": 0
+    },
+    {
+      "id": "cctv-b91b0df9c1b9dd5b1c4b",
+      "title": "完整版[视频]国际人士表示中国经济展现强劲韧性 为全球经济注入新动能",
+      "source": "央视新闻联播",
+      "sourceId": "cctv",
+      "sourceUrl": "https://tv.cctv.com/2026/12/11/VIDE7dXqZRKTsXMq1ZgQ0pcq261211.shtml",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "date": "2026-12-11",
+      "observedAt": "2026-12-12T02:43:24.656Z",
+      "attention": 0,
+      "emphasis": 0
+    },
     {
       "id": "cls-7b0ef9fc601e8082daa4",
       "title": "若羽臣港股上市申请获中国证监会备案",
@@ -2256,9 +2292,9 @@
       "home": "https://www.cls.cn/telegraph",
       "kind": "快讯",
       "status": "ok",
-      "checkedAt": "2026-12-11T09:28:58.239Z",
-      "lastSuccessAt": "2026-12-11T09:28:58.239Z",
-      "count": 11,
+      "checkedAt": "2026-12-12T02:43:23.627Z",
+      "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+      "count": 19,
       "message": "提取标题、可用来源摘要及原文链接"
     },
     {
@@ -2267,8 +2303,8 @@
       "home": "https://kuaixun.eastmoney.com/",
       "kind": "快讯",
       "status": "ok",
-      "checkedAt": "2026-12-11T09:28:58.239Z",
-      "lastSuccessAt": "2026-12-11T09:28:58.239Z",
+      "checkedAt": "2026-12-12T02:43:23.627Z",
+      "lastSuccessAt": "2026-12-12T02:43:23.627Z",
       "count": 100,
       "message": "提取标题、可用来源摘要及原文链接"
     },
@@ -2278,7 +2314,7 @@
       "home": "https://wallstreetcn.com/live/global",
       "kind": "快讯",
       "status": "error",
-      "checkedAt": "2026-12-11T09:28:58.239Z",
+      "checkedAt": "2026-12-12T02:43:23.627Z",
       "lastSuccessAt": "2026-11-24T04:41:08.064Z",
       "count": 0,
       "message": "fetch failed"
@@ -2288,11 +2324,11 @@
       "name": "央视新闻联播",
       "home": "https://tv.cctv.com/lm/xwlb/",
       "kind": "权威发布",
-      "status": "empty",
-      "checkedAt": "2026-12-11T09:28:58.239Z",
-      "lastSuccessAt": "2026-12-11T09:28:58.239Z",
-      "count": 0,
-      "message": "暂无带独立标题的可用条目"
+      "status": "ok",
+      "checkedAt": "2026-12-12T02:43:23.627Z",
+      "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+      "count": 3,
+      "message": "提取标题、可用来源摘要及原文链接"
     }
   ]
 }
