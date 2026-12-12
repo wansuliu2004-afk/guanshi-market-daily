@@ -1,0 +1,1043 @@
+{
+  "date": "2026-12-13",
+  "demo": false,
+  "status": "awaiting-data",
+  "version": "live",
+  "previousClose": 3652.71,
+  "asOf": "2026-12-11T08:14:27.000Z",
+  "collectedAt": "2026-12-13T06:56:33.435Z",
+  "timezone": "Asia/Shanghai",
+  "markets": [
+    {
+      "id": "sh",
+      "name": "上证指数",
+      "code": "000001.SH",
+      "category": "A股",
+      "value": "3,629.10",
+      "rawValue": 3629.1,
+      "previousClose": 3652.71,
+      "change": -0.65,
+      "time": "12-11 16:14:27",
+      "asOf": "2026-12-11T08:14:27.000Z",
+      "sourceLocalTime": "20261211161427",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000001"
+    },
+    {
+      "id": "sz",
+      "name": "深证成指",
+      "code": "399001.SZ",
+      "category": "A股",
+      "value": "10,684.36",
+      "rawValue": 10684.36,
+      "previousClose": 10795.1,
+      "change": -1.03,
+      "time": "12-11 16:14:12",
+      "asOf": "2026-12-11T08:14:12.000Z",
+      "sourceLocalTime": "20261211161412",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sz399001"
+    },
+    {
+      "id": "cy",
+      "name": "创业板指",
+      "code": "399006.SZ",
+      "category": "A股",
+      "value": "2,316.96",
+      "rawValue": 2316.96,
+      "previousClose": 2339.31,
+      "change": -0.96,
+      "time": "12-11 16:14:27",
+      "asOf": "2026-12-11T08:14:27.000Z",
+      "sourceLocalTime": "20261211161427",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sz399006"
+    },
+    {
+      "id": "kc",
+      "name": "科创 50",
+      "code": "000688.SH",
+      "category": "A股",
+      "value": "1,347.97",
+      "rawValue": 1347.97,
+      "previousClose": 1387.14,
+      "change": -2.82,
+      "time": "12-11 16:14:09",
+      "asOf": "2026-12-11T08:14:09.000Z",
+      "sourceLocalTime": "20261211161409",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000688"
+    },
+    {
+      "id": "hk",
+      "name": "恒生指数",
+      "code": "HSI · 延迟",
+      "category": "全球",
+      "value": "22,227.41",
+      "rawValue": 22227.41,
+      "previousClose": 22424.43,
+      "change": -0.88,
+      "time": "12-11 18:31:35",
+      "asOf": "2026-12-11T10:31:35.000Z",
+      "sourceLocalTime": "2026/12/11 18:31:35",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "delayed",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-11",
+      "group": "港股",
+      "sourceUrl": "https://gu.qq.com/hkHSI"
+    },
+    {
+      "id": "sp",
+      "name": "标普 500",
+      "code": "SPX",
+      "category": "全球",
+      "value": "7,066.17",
+      "rawValue": 7066.17,
+      "previousClose": 7046.57,
+      "change": 0.28,
+      "time": "12-12 05:39:52",
+      "asOf": "2026-12-11T21:39:52.000Z",
+      "sourceLocalTime": "2026-12-11 16:39:52",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "exchangeQuoteDate": "2026-12-11",
+      "exchangeQuoteTime": "16:39:52",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.INX"
+    },
+    {
+      "id": "nas",
+      "name": "纳斯达克",
+      "code": "IXIC",
+      "category": "全球",
+      "value": "23,587.96",
+      "rawValue": 23587.96,
+      "previousClose": 23334.34,
+      "change": 1.09,
+      "time": "12-12 06:15:59",
+      "asOf": "2026-12-11T22:15:59.000Z",
+      "sourceLocalTime": "2026-12-11 17:15:59",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "exchangeQuoteDate": "2026-12-11",
+      "exchangeQuoteTime": "17:15:59",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.IXIC"
+    },
+    {
+      "id": "hs300",
+      "name": "沪深 300",
+      "code": "000300.SH",
+      "category": "A股",
+      "value": "3,989.75",
+      "rawValue": 3989.75,
+      "previousClose": 4016.95,
+      "change": -0.68,
+      "time": "12-11 16:14:09",
+      "asOf": "2026-12-11T08:14:09.000Z",
+      "sourceLocalTime": "20261211161409",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000300"
+    },
+    {
+      "id": "sz50",
+      "name": "上证 50",
+      "code": "000016.SH",
+      "category": "A股",
+      "value": "2,799.54",
+      "rawValue": 2799.54,
+      "previousClose": 2822.84,
+      "change": -0.83,
+      "time": "12-11 16:14:27",
+      "asOf": "2026-12-11T08:14:27.000Z",
+      "sourceLocalTime": "20261211161427",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000016"
+    },
+    {
+      "id": "zz500",
+      "name": "中证 500",
+      "code": "000905.SH",
+      "category": "A股",
+      "value": "6,486.88",
+      "rawValue": 6486.88,
+      "previousClose": 6561.45,
+      "change": -1.14,
+      "time": "12-11 16:14:09",
+      "asOf": "2026-12-11T08:14:09.000Z",
+      "sourceLocalTime": "20261211161409",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000905"
+    },
+    {
+      "id": "zz1000",
+      "name": "中证 1000",
+      "code": "000852.SH",
+      "category": "A股",
+      "value": "6,135.91",
+      "rawValue": 6135.91,
+      "previousClose": 6188.1,
+      "change": -0.84,
+      "time": "12-11 16:14:27",
+      "asOf": "2026-12-11T08:14:27.000Z",
+      "sourceLocalTime": "20261211161427",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/sh000852"
+    },
+    {
+      "id": "bj50",
+      "name": "北证 50",
+      "code": "899050.BJ",
+      "category": "A股",
+      "value": "810.76",
+      "rawValue": 810.76,
+      "previousClose": 823.76,
+      "change": -1.58,
+      "time": "12-11 15:32:08",
+      "asOf": "2026-12-11T07:32:08.000Z",
+      "sourceLocalTime": "20261211153208",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": true,
+      "quoteLabel": "上一交易日参考 · 2026-12-11",
+      "group": "A股",
+      "sourceUrl": "https://gu.qq.com/bj899050"
+    },
+    {
+      "id": "hktech",
+      "name": "恒生科技",
+      "code": "HSTECH · 延迟",
+      "category": "全球",
+      "value": "3,560.25",
+      "rawValue": 3560.25,
+      "previousClose": 3549.1,
+      "change": 0.31,
+      "time": "12-11 16:08:58",
+      "asOf": "2026-12-11T08:08:58.000Z",
+      "sourceLocalTime": "2026/12/11 16:08:58",
+      "exchangeTimezone": "Asia/Shanghai",
+      "source": "腾讯财经",
+      "status": "delayed",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-11",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-11",
+      "group": "港股",
+      "sourceUrl": "https://gu.qq.com/hkHSTECH"
+    },
+    {
+      "id": "dji",
+      "name": "道琼斯",
+      "code": "DJI",
+      "category": "全球",
+      "value": "48,993.88",
+      "rawValue": 48993.88,
+      "previousClose": 49148.59,
+      "change": -0.31,
+      "time": "12-12 05:40:01",
+      "asOf": "2026-12-11T21:40:01.000Z",
+      "sourceLocalTime": "2026-12-11 16:40:01",
+      "exchangeTimezone": "America/New_York",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "turnoverYuan": null,
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "exchangeQuoteDate": "2026-12-11",
+      "exchangeQuoteTime": "16:40:01",
+      "sessionLabel": "常规收盘后时段",
+      "group": "美股",
+      "sourceUrl": "https://gu.qq.com/us.DJI"
+    },
+    {
+      "id": "oil",
+      "name": "布伦特原油",
+      "code": "USD / 桶 · 期货",
+      "category": "商品汇率",
+      "value": "84.43",
+      "rawValue": 84.43,
+      "change": -6.37,
+      "time": "06:59:49",
+      "asOf": "2026-12-11T22:59:49.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_OIL"
+    },
+    {
+      "id": "gold",
+      "name": "纽约黄金",
+      "code": "USD / 盎司 · 期货",
+      "category": "商品汇率",
+      "value": "3,754.47",
+      "rawValue": 3754.47,
+      "change": 0.23,
+      "time": "05:59:55",
+      "asOf": "2026-12-11T21:59:55.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_GC"
+    },
+    {
+      "id": "copper",
+      "name": "LME 铜",
+      "code": "USD / 吨",
+      "category": "商品汇率",
+      "value": "11,969.34",
+      "rawValue": 11969.34,
+      "change": 0.42,
+      "time": "02:59:58",
+      "asOf": "2026-12-11T18:59:58.000Z",
+      "source": "腾讯财经",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "group": "商品",
+      "sourceUrl": "https://gu.qq.com/hf_CAD"
+    },
+    {
+      "id": "nk",
+      "name": "日经 225",
+      "code": "N225",
+      "category": "全球",
+      "value": "57,564.61",
+      "change": -3.76,
+      "time": "14:30:00",
+      "asOf": "2026-12-11T06:30:00.000Z",
+      "source": "东方财富",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-11",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-11",
+      "group": "亚太",
+      "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+    },
+    {
+      "id": "fx",
+      "name": "美元 / 离岸人民币",
+      "code": "USD / CNH",
+      "category": "商品汇率",
+      "value": "6.6856",
+      "change": 0.03,
+      "time": "05:58:56",
+      "asOf": "2026-12-11T21:58:56.000Z",
+      "source": "东方财富",
+      "status": "quoted",
+      "trend": [],
+      "quoteDate": "2026-12-12",
+      "reference": false,
+      "quoteLabel": "报价 · 2026-12-12",
+      "group": "汇率",
+      "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+    },
+    {
+      "id": "bond",
+      "name": "中国 10Y 国债",
+      "code": "到期收益率 · 日度",
+      "category": "商品汇率",
+      "value": "1.5173%",
+      "rawValue": 1.5173,
+      "change": -0.0072,
+      "time": "12-11 · 日度",
+      "asOf": null,
+      "quoteDate": "2026-12-11",
+      "frequency": "daily",
+      "source": "东方财富",
+      "status": "daily",
+      "trend": [],
+      "reference": false,
+      "quoteLabel": "日度 · 2026-12-11",
+      "group": "利率",
+      "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+    }
+  ],
+  "intraday": [],
+  "candles": [
+    {
+      "date": "10-19",
+      "tradeDate": "2026-10-19",
+      "values": [
+        3694.12,
+        3730.92,
+        3692.29,
+        3743.8
+      ],
+      "volume": 6870.1
+    },
+    {
+      "date": "10-20",
+      "tradeDate": "2026-10-20",
+      "values": [
+        3718.44,
+        3735.37,
+        3702.44,
+        3740.07
+      ],
+      "volume": 6999.7
+    },
+    {
+      "date": "10-21",
+      "tradeDate": "2026-10-21",
+      "values": [
+        3740.57,
+        3713.03,
+        3703.12,
+        3743.08
+      ],
+      "volume": 6427.52
+    },
+    {
+      "date": "10-22",
+      "tradeDate": "2026-10-22",
+      "values": [
+        3714.48,
+        3658.03,
+        3649.86,
+        3714.48
+      ],
+      "volume": 7060.96
+    },
+    {
+      "date": "10-23",
+      "tradeDate": "2026-10-23",
+      "values": [
+        3623.57,
+        3690.48,
+        3574.27,
+        3691.4
+      ],
+      "volume": 8986.67
+    },
+    {
+      "date": "10-26",
+      "tradeDate": "2026-10-26",
+      "values": [
+        3671,
+        3697.52,
+        3664.82,
+        3699.01
+      ],
+      "volume": 7465.28
+    },
+    {
+      "date": "10-27",
+      "tradeDate": "2026-10-27",
+      "values": [
+        3698.44,
+        3648.3,
+        3648.3,
+        3708.2
+      ],
+      "volume": 6724.14
+    },
+    {
+      "date": "10-28",
+      "tradeDate": "2026-10-28",
+      "values": [
+        3676.92,
+        3681.47,
+        3652.37,
+        3684.49
+      ],
+      "volume": 7510.19
+    },
+    {
+      "date": "10-29",
+      "tradeDate": "2026-10-29",
+      "values": [
+        3676.77,
+        3651.43,
+        3645.26,
+        3678.46
+      ],
+      "volume": 7156.21
+    },
+    {
+      "date": "10-30",
+      "tradeDate": "2026-10-30",
+      "values": [
+        3605.65,
+        3599.02,
+        3595.26,
+        3660.21
+      ],
+      "volume": 7642.27
+    },
+    {
+      "date": "11-02",
+      "tradeDate": "2026-11-02",
+      "values": [
+        3614.31,
+        3638.03,
+        3594.77,
+        3648.13
+      ],
+      "volume": 8474.59
+    },
+    {
+      "date": "11-03",
+      "tradeDate": "2026-11-03",
+      "values": [
+        3624.58,
+        3608.1,
+        3580.38,
+        3624.58
+      ],
+      "volume": 8108.29
+    },
+    {
+      "date": "11-04",
+      "tradeDate": "2026-11-04",
+      "values": [
+        3605.39,
+        3686.17,
+        3590.8,
+        3686.17
+      ],
+      "volume": 9532.65
+    },
+    {
+      "date": "11-05",
+      "tradeDate": "2026-11-05",
+      "values": [
+        3646.57,
+        3689.91,
+        3646.57,
+        3701.59
+      ],
+      "volume": 9797.12
+    },
+    {
+      "date": "11-06",
+      "tradeDate": "2026-11-06",
+      "values": [
+        3612.15,
+        3649.18,
+        3610.2,
+        3660.49
+      ],
+      "volume": 7726.35
+    },
+    {
+      "date": "11-09",
+      "tradeDate": "2026-11-09",
+      "values": [
+        3659.02,
+        3660.79,
+        3653.05,
+        3679.09
+      ],
+      "volume": 6825.33
+    },
+    {
+      "date": "11-10",
+      "tradeDate": "2026-11-10",
+      "values": [
+        3682.04,
+        3663.72,
+        3660.72,
+        3683.73
+      ],
+      "volume": 6739.52
+    },
+    {
+      "date": "11-11",
+      "tradeDate": "2026-11-11",
+      "values": [
+        3655.66,
+        3680.64,
+        3650.31,
+        3689.65
+      ],
+      "volume": 7361.55
+    },
+    {
+      "date": "11-12",
+      "tradeDate": "2026-11-12",
+      "values": [
+        3673.06,
+        3655.83,
+        3647.44,
+        3699.58
+      ],
+      "volume": 8795.37
+    },
+    {
+      "date": "11-13",
+      "tradeDate": "2026-11-13",
+      "values": [
+        3658.72,
+        3634.35,
+        3623.84,
+        3669.44
+      ],
+      "volume": 7706.14
+    },
+    {
+      "date": "11-16",
+      "tradeDate": "2026-11-16",
+      "values": [
+        3611.54,
+        3602.57,
+        3586.57,
+        3623.12
+      ],
+      "volume": 7062.14
+    },
+    {
+      "date": "11-17",
+      "tradeDate": "2026-11-17",
+      "values": [
+        3585.67,
+        3584.58,
+        3565.59,
+        3604.98
+      ],
+      "volume": 6905.15
+    },
+    {
+      "date": "11-18",
+      "tradeDate": "2026-11-18",
+      "values": [
+        3596.55,
+        3587.83,
+        3560.45,
+        3596.55
+      ],
+      "volume": 6502.32
+    },
+    {
+      "date": "11-19",
+      "tradeDate": "2026-11-19",
+      "values": [
+        3583.12,
+        3577.62,
+        3547.94,
+        3584.28
+      ],
+      "volume": 6369.09
+    },
+    {
+      "date": "11-20",
+      "tradeDate": "2026-11-20",
+      "values": [
+        3527.3,
+        3533.79,
+        3500.83,
+        3538.27
+      ],
+      "volume": 7025.74
+    },
+    {
+      "date": "11-23",
+      "tradeDate": "2026-11-23",
+      "values": [
+        3503.52,
+        3538.95,
+        3476.65,
+        3544.6
+      ],
+      "volume": 7385
+    },
+    {
+      "date": "11-24",
+      "tradeDate": "2026-11-24",
+      "values": [
+        3567.84,
+        3548.37,
+        3539.01,
+        3585.22
+      ],
+      "volume": 7718.61
+    },
+    {
+      "date": "11-25",
+      "tradeDate": "2026-11-25",
+      "values": [
+        3522.59,
+        3476.47,
+        3468.65,
+        3526.34
+      ],
+      "volume": 6527.09
+    },
+    {
+      "date": "11-26",
+      "tradeDate": "2026-11-26",
+      "values": [
+        3490.14,
+        3476.88,
+        3455.04,
+        3497.81
+      ],
+      "volume": 6133.33
+    },
+    {
+      "date": "11-27",
+      "tradeDate": "2026-11-27",
+      "values": [
+        3482.38,
+        3606.49,
+        3467.41,
+        3610.72
+      ],
+      "volume": 9297.77
+    },
+    {
+      "date": "11-30",
+      "tradeDate": "2026-11-30",
+      "values": [
+        3600.54,
+        3674.49,
+        3592.51,
+        3674.49
+      ],
+      "volume": 10948.2
+    },
+    {
+      "date": "12-01",
+      "tradeDate": "2026-12-01",
+      "values": [
+        3644.2,
+        3653.22,
+        3640.41,
+        3667.18
+      ],
+      "volume": 8872.96
+    },
+    {
+      "date": "12-02",
+      "tradeDate": "2026-12-02",
+      "values": [
+        3655.25,
+        3667.76,
+        3649.23,
+        3682.58
+      ],
+      "volume": 8354.37
+    },
+    {
+      "date": "12-03",
+      "tradeDate": "2026-12-03",
+      "values": [
+        3657.99,
+        3664.02,
+        3649.47,
+        3673.76
+      ],
+      "volume": 7287.2
+    },
+    {
+      "date": "12-04",
+      "tradeDate": "2026-12-04",
+      "values": [
+        3685.62,
+        3618.69,
+        3607.62,
+        3685.62
+      ],
+      "volume": 9341.6
+    },
+    {
+      "date": "12-07",
+      "tradeDate": "2026-12-07",
+      "values": [
+        3606.14,
+        3600.62,
+        3578,
+        3622.4
+      ],
+      "volume": 7332.21
+    },
+    {
+      "date": "12-08",
+      "tradeDate": "2026-12-08",
+      "values": [
+        3600.1,
+        3639.59,
+        3583.17,
+        3644.41
+      ],
+      "volume": 7431.42
+    },
+    {
+      "date": "12-09",
+      "tradeDate": "2026-12-09",
+      "values": [
+        3630.07,
+        3635.07,
+        3613.72,
+        3644.24
+      ],
+      "volume": 6859.17
+    },
+    {
+      "date": "12-10",
+      "tradeDate": "2026-12-10",
+      "values": [
+        3646.83,
+        3652.71,
+        3628.2,
+        3679.27
+      ],
+      "volume": 8037.81
+    },
+    {
+      "date": "12-11",
+      "tradeDate": "2026-12-11",
+      "values": [
+        3616.7,
+        3629.1,
+        3604.43,
+        3634.02
+      ],
+      "volume": 8518.78
+    }
+  ],
+  "sectors": [],
+  "events": [],
+  "news": [],
+  "sources": [
+    {
+      "id": "quotes",
+      "name": "腾讯财经",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T06:56:33.435Z"
+    },
+    {
+      "id": "trends",
+      "name": "腾讯财经分钟线",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T06:56:33.435Z"
+    },
+    {
+      "id": "extra",
+      "name": "东方财富跨市场",
+      "status": "error",
+      "lastSuccessAt": "2026-12-12T17:22:29.532Z",
+      "message": "HTTP 502"
+    },
+    {
+      "id": "intraday",
+      "name": "东方财富分时",
+      "status": "error",
+      "lastSuccessAt": "2026-12-12T17:22:29.532Z",
+      "message": "fetch failed"
+    },
+    {
+      "id": "candles",
+      "name": "东方财富日 K",
+      "status": "error",
+      "lastSuccessAt": "2026-12-12T17:22:29.532Z",
+      "message": "fetch failed"
+    },
+    {
+      "id": "sectors",
+      "name": "东方财富板块",
+      "status": "error",
+      "lastSuccessAt": "2026-12-12T17:22:29.532Z",
+      "message": "HTTP 502"
+    },
+    {
+      "id": "up",
+      "name": "东方财富涨停池",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "当日涨跌停数据暂无"
+    },
+    {
+      "id": "down",
+      "name": "东方财富跌停池",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "当日涨跌停数据暂无"
+    },
+    {
+      "id": "broken",
+      "name": "东方财富炸板池",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "当日涨跌停数据暂无"
+    },
+    {
+      "id": "bond",
+      "name": "东方财富国债收益率",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-13T06:56:33.435Z"
+    },
+    {
+      "id": "breadth",
+      "name": "东方财富全 A 股情绪",
+      "status": "error",
+      "lastSuccessAt": null,
+      "message": "HTTP 502"
+    }
+  ],
+  "limitThemes": [],
+  "sentiment": {
+    "up": null,
+    "down": null,
+    "flat": null,
+    "moneyEffect": null,
+    "temperature": null,
+    "percentile": null,
+    "breadth": null,
+    "limitUp": null,
+    "limitDown": null,
+    "height": null,
+    "brokenRate": null
+  },
+  "recap": {
+    "regime": "等待当日行情",
+    "summary": "周末 · 暂无当日交易数据",
+    "turnover": "—",
+    "turnoverDelta": "",
+    "mainline": null,
+    "support": null,
+    "resistance": null,
+    "paragraphs": [
+      {
+        "title": "今日盘面",
+        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-11 报价，属于上一交易日参考，不代表 2026-12-13 行情。",
+        "full": "周末 · 暂无当日交易数据。仅有 2026-12-11 报价，属于上一交易日参考，不代表 2026-12-13 行情。"
+      },
+      {
+        "title": "板块观察",
+        "brief": "当日板块数据尚未产生时保持空白，报价到齐后自动显示。",
+        "full": "当日板块数据尚未产生时保持空白，报价到齐后自动显示。"
+      },
+      {
+        "title": "收盘记录",
+        "brief": "等待所选日期收盘，不沿用上一交易日的收盘结论。",
+        "full": "等待所选日期收盘，不沿用上一交易日的收盘结论。"
+      }
+    ]
+  },
+  "marketContext": {
+    "phase": "non-trading",
+    "label": "周末 · 暂无当日交易数据",
+    "hasTodayQuote": false,
+    "quoteDate": "2026-12-11",
+    "message": "仅有 2026-12-11 报价，属于上一交易日参考，不代表 2026-12-13 行情。"
+  },
+  "sourceLinks": {
+    "price": {
+      "name": "东方财富 · 上证指数",
+      "url": "https://quote.eastmoney.com/zs000001.html"
+    },
+    "sectors": {
+      "name": "东方财富 · 行业板块",
+      "url": "https://quote.eastmoney.com/center/boardlist.html#industry_board"
+    },
+    "flows": {
+      "name": "东方财富 · 行业资金",
+      "url": "https://data.eastmoney.com/bkzj/hy.html"
+    },
+    "limits": {
+      "name": "东方财富 · 涨停板池",
+      "url": "https://quote.eastmoney.com/ztb/detail#type=ztgc"
+    }
+  }
+}

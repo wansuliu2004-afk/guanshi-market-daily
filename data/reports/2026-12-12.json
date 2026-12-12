@@ -2,85 +2,44 @@
   "version": 4,
   "date": "2026-12-12",
   "cutoffAt": "2026-12-12T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-12T17:22:32.817Z",
   "createdAt": "2026-12-12T02:43:35.707Z",
-  "updatedAt": "2026-12-12T02:43:36.076Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-12T17:22:32.857Z",
+  "finalizedAt": "2026-12-12T17:22:32.857Z",
+  "status": "final",
   "news": {
     "date": "2026-12-12",
     "cutoffAt": "2026-12-12T16:00:00.000Z",
     "items": [
       {
-        "id": "topic-a7404876ce515d2bd549",
-        "title": "2027年新增107种药品可由医保报销",
+        "id": "topic-38bac028bb44ea3033d2",
+        "title": "财政部：明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560387",
-        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。2026版商保创新药目录品种增至28个，2个原商保创新药目录品种转入基本医保，实现“双目录”有效衔接。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T01:30:58.000Z",
+        "sourceUrl": "https://www.cls.cn/detail/2560546",
+        "summary": "财政部党组书记、部长蓝佛安12月11日主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。会议强调，按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T13:34:08.000Z",
         "date": "2026-12-12",
-        "time": "09:30",
+        "time": "21:34",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560387"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954156712.html"
+            "url": "https://www.cls.cn/detail/2560546"
           }
         ],
-        "sourceCount": 2,
-        "score": 56.2,
+        "sourceCount": 1,
+        "score": 54.9,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 19.4,
+          "coverage": 0,
+          "engagement": 23.6,
           "recency": 0,
           "emphasis": 16.3,
-          "impact": 3
+          "impact": 15
         },
-        "category": "行业",
-        "sectors": [
-          "医药生物"
-        ],
-        "rank": 1,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-30db933b08d4df11c920",
-        "title": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560386",
-        "summary": "财联社12月12日电，据深圳海关统计，今年前11个月，深圳市累计进出口5.8万亿元人民币，同比（下同）增长41.1%。其中，出口3.01万亿元，增长21%；进口2.79万亿元，增长72%。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:26:39.000Z",
-        "date": "2026-12-12",
-        "time": "09:26",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560386"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954153895.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 51.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 22.2,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "行业",
+        "category": "政策",
         "sectors": [],
-        "rank": 2,
+        "rank": 1,
         "importance": "重磅"
       },
       {
@@ -105,18 +64,158 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.7,
+        "score": 51.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.2,
+          "engagement": 19.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-a7404876ce515d2bd549",
+        "title": "2027年新增107种药品可由医保报销",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560387",
+        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。2026版商保创新药目录品种增至28个，2个原商保创新药目录品种转入基本医保，实现“双目录”有效衔接。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T01:30:58.000Z",
+        "date": "2026-12-12",
+        "time": "09:30",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560387"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954156712.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 50.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 13.6,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "医药生物"
+        ],
         "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-30db933b08d4df11c920",
+        "title": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560386",
+        "summary": "财联社12月12日电，据深圳海关统计，今年前11个月，深圳市累计进出口5.8万亿元人民币，同比（下同）增长41.1%。其中，出口3.01万亿元，增长21%；进口2.79万亿元，增长72%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T01:26:39.000Z",
+        "date": "2026-12-12",
+        "time": "09:26",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560386"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954153895.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-495f51172446936b29cc",
+        "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560558",
+        "summary": "财联社12月12日电，中国驻塞尔维亚大使馆12日证实，受当天凌晨在首都贝尔格莱德郊区发生的军工厂爆炸事故波及，邻近的两家中资企业的20余名中方员工受伤，无人死亡。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T14:41:40.000Z",
+        "date": "2026-12-12",
+        "time": "22:41",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560558"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954252627.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 41.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ec165c1a2e4645a0ebee",
+        "title": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954246459.html",
+        "summary": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议。会议强调，按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等。安排地方政府专项债券，用于项目建设、补充政府性基金财…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T13:33:34.000Z",
+        "date": "2026-12-12",
+        "time": "21:33",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954246459.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 6,
+        "importance": "关注"
       },
       {
         "id": "topic-a6728df4c83bb33a2bf9",
@@ -136,17 +235,54 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.7,
+        "score": 38.5,
         "signals": {
           "coverage": 0,
-          "engagement": 23.7,
+          "engagement": 23.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
-        "rank": 4,
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-42e22116918df6580f0f",
+        "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560547",
+        "summary": "财联社12月12日电，部分大模型企业尚未公开具身智能布局，数据需求已先找上供应商。“现在陆续有很多大语言模型厂商的需求，所以这个量一下变得更大了。”在第七届中国机器人行业年会期间，他山科技市场及生态副总裁付宜晖接受记者采访时表示，公司早期数采需求主要来自人形机器人及具身智能厂商…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T13:44:50.000Z",
+        "date": "2026-12-12",
+        "time": "21:44",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560547"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954247114.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 38.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -171,17 +307,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.5,
+        "score": 36.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17,
+          "engagement": 16,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 5,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -206,17 +342,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.5,
+        "score": 36.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17,
+          "engagement": 16,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -237,53 +373,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 37.3,
+        "score": 36.4,
         "signals": {
           "coverage": 0,
-          "engagement": 22.3,
+          "engagement": 21.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-fa1c99b604398c6bd0fe",
-        "title": "国家医保局：截至11月底 共追回医保基金312亿元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954157465.html",
-        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局持续深化医保基金管理突出问题专项整治。截至11月底，共检查定点医药机构65万家，追回医保基金312亿元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T01:37:02.000Z",
-        "date": "2026-12-12",
-        "time": "09:37",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954157465.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560392"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 37.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-8691a0f038a680e1ad5c",
@@ -303,18 +404,53 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36.9,
+        "score": 36.1,
         "signals": {
           "coverage": 0,
-          "engagement": 21.9,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-08b9fc0ac8f3d5f44a30",
+        "title": "俄军称打击乌军多处交通和能源设施",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954252743.html",
+        "summary": "俄罗斯国防部12日通报称，俄武装力量过去一夜使用无人机打击乌克兰军队使用的交通、能源设施和海上船只，命中多处目标。此外，过去一夜，俄防空部队还在多地拦截并摧毁了892架乌克兰固定翼无人机。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T14:45:00.000Z",
+        "date": "2026-12-12",
+        "time": "22:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954252743.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560557"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 35.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-97763a7cca81f30f81d3",
@@ -334,18 +470,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36,
+        "score": 35.6,
         "signals": {
           "coverage": 0,
-          "engagement": 21,
+          "engagement": 20.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
       },
       {
         "id": "topic-60bff3eb69da4991744d",
@@ -375,42 +511,7 @@
         },
         "category": "海外",
         "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-e19a7c8354b6ff833dc3",
-        "title": "2026年全国基本医保基金运行安全平稳",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560388",
-        "summary": "财联社12月12日电，记者12月12日从2026年全国医疗保障工作会议上获悉，1至11月，全国基本医保统筹基金（含生育保险）总收入2.81万亿元、总支出2.14万亿元，当期结存6656.18亿元，累计结存4.96万亿元，基金运行总体安全平稳。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:31:57.000Z",
-        "date": "2026-12-12",
-        "time": "09:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560388"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://insurance.eastmoney.com/a/202612123954156118.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 34.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 13.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 12,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -431,17 +532,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 34.2,
+        "score": 34.4,
         "signals": {
           "coverage": 0,
-          "engagement": 19.2,
+          "engagement": 19.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 13,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -462,17 +563,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.9,
+        "score": 32.2,
         "signals": {
           "coverage": 0,
-          "engagement": 17.9,
+          "engagement": 17.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
-        "rank": 14,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -493,10 +594,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 30.7,
+        "score": 30.6,
         "signals": {
           "coverage": 0,
-          "engagement": 23.2,
+          "engagement": 23.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -505,28 +606,28 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-a70ca0f7457464ac4c9c",
-        "title": "全国基本实现生育保险政策范围内住院分娩“无自付”",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560393",
-        "summary": "财联社12月12日电，2026年全国医疗保障工作会议12月12日举行。据会议 介绍，国家医保局稳步提升住院分娩医疗费用保障水平，全国基本实现生育保险政策范围内住院分娩“无自付”，有力减轻参保群众生育分娩费用负担。今年1至11月，生育保险基金支出1243.67亿元，享受待遇423…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:35:40.000Z",
+        "id": "topic-fa1c99b604398c6bd0fe",
+        "title": "国家医保局：截至11月底 共追回医保基金312亿元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954157465.html",
+        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局持续深化医保基金管理突出问题专项整治。截至11月底，共检查定点医药机构65万家，追回医保基金312亿元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T01:37:02.000Z",
         "date": "2026-12-12",
-        "time": "09:35",
+        "time": "09:37",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560393"
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954157465.html"
           },
           {
-            "name": "东方财富",
-            "url": "https://insurance.eastmoney.com/a/202612123954157655.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560392"
           }
         ],
         "sourceCount": 2,
@@ -538,40 +639,9 @@
           "emphasis": 0,
           "impact": 3
         },
-        "category": "政策",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-01c470a94ca598e4db9a",
-        "title": "财务造假！这只A股将被*ST！如何赔付投资者？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953965744.html",
-        "summary": "又见中介机构先行赔付！12月11日晚间，科创板股票晶华微收到浙江证监局《行政处罚事先告知书》，公司因IPO发行文件造假等，可能被重大违法强制退市。公司股票将于12月14日停牌一天，12月15日起复牌并被实施退市风险警示，A股简称变更为“*ST晶华”。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T23:19:00.000Z",
-        "date": "2026-12-12",
-        "time": "07:19",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953965744.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -604,77 +674,15 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-736377e0ccb94b86a1cd",
-        "title": "华为今年营收有望首次突破万亿元 昇腾发货量已超百万",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954164488.html",
-        "summary": "12月12日，据来自华为官方“心声社区”的信息显示，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T02:05:47.000Z",
-        "date": "2026-12-12",
-        "time": "10:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954164488.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-423bc4db09e9051a0e35",
-        "title": "OpenAI据传冲刺2027年上半年上市 万亿美元估值IPO在望",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953950625.html",
-        "summary": "【据悉OpenAI着眼2027年初进行IPO】据报道，OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于2027年上市。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T22:05:48.000Z",
-        "date": "2026-12-12",
-        "time": "06:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953950625.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 25.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-12T02:43:23.627Z",
-    "collectedAt": "2026-12-12T02:43:23.627Z",
-    "latestPublishedAt": "2026-12-12T02:34:00.000Z",
-    "totalCandidates": 119,
-    "financeCandidates": 65,
+    "asOf": "2026-12-12T17:22:29.486Z",
+    "collectedAt": "2026-12-12T17:22:29.486Z",
+    "latestPublishedAt": "2026-12-12T15:54:39.000Z",
+    "totalCandidates": 233,
+    "financeCandidates": 128,
     "sources": [
       {
         "id": "cls",
@@ -682,9 +690,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
-        "count": 19,
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
+        "count": 18,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -693,8 +701,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -704,7 +712,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
+        "checkedAt": "2026-12-12T17:22:29.486Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -715,9 +723,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
-        "count": 3,
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
+        "count": 7,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -732,8 +740,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-12T17:22:32.857Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-12T02:43:24.871Z"

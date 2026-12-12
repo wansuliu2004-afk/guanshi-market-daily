@@ -1,81 +1,177 @@
 {
   "date": "2026-12-12",
   "cutoffAt": "2026-12-12T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-12T02:43:35.664Z",
-  "lastSavedAt": "2026-12-12T02:43:35.664Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-12T17:22:32.817Z",
+  "sealedAt": "2026-12-12T17:22:29.483Z",
   "news": {
     "items": [
       {
-        "id": "topic-a7404876ce515d2bd549",
-        "title": "2027年新增107种药品可由医保报销",
+        "id": "topic-495f51172446936b29cc",
+        "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560387",
-        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。2026版商保创新药目录品种增至28个，2个原商保创新药目录品种转入基本医保，实现“双目录”有效衔接。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T01:30:58.000Z",
+        "sourceUrl": "https://www.cls.cn/detail/2560558",
+        "summary": "财联社12月12日电，中国驻塞尔维亚大使馆12日证实，受当天凌晨在首都贝尔格莱德郊区发生的军工厂爆炸事故波及，邻近的两家中资企业的20余名中方员工受伤，无人死亡。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T14:41:40.000Z",
         "date": "2026-12-12",
-        "time": "09:30",
+        "time": "22:41",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560387"
+            "url": "https://www.cls.cn/detail/2560558"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954156712.html"
+            "url": "https://finance.eastmoney.com/a/202612123954252627.html"
           }
         ],
         "sourceCount": 2,
-        "score": 70.1,
+        "score": 64.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 22.7,
-          "emphasis": 6.5
+          "engagement": 25,
+          "recency": 22.4,
+          "emphasis": 0
         },
         "category": "行业",
-        "sectors": [
-          "医药生物"
-        ],
+        "sectors": [],
         "rank": 1,
         "importance": "重磅"
       },
       {
-        "id": "topic-30db933b08d4df11c920",
-        "title": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成",
+        "id": "topic-42e22116918df6580f0f",
+        "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560386",
-        "summary": "财联社12月12日电，据深圳海关统计，今年前11个月，深圳市累计进出口5.8万亿元人民币，同比（下同）增长41.1%。其中，出口3.01万亿元，增长21%；进口2.79万亿元，增长72%。",
+        "sourceUrl": "https://www.cls.cn/detail/2560547",
+        "summary": "财联社12月12日电，部分大模型企业尚未公开具身智能布局，数据需求已先找上供应商。“现在陆续有很多大语言模型厂商的需求，所以这个量一下变得更大了。”在第七届中国机器人行业年会期间，他山科技市场及生态副总裁付宜晖接受记者采访时表示，公司早期数采需求主要来自人形机器人及具身智能厂商…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:26:39.000Z",
+        "publishedAt": "2026-12-12T13:44:50.000Z",
         "date": "2026-12-12",
-        "time": "09:26",
+        "time": "21:44",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560386"
+            "url": "https://www.cls.cn/detail/2560547"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954153895.html"
+            "url": "https://finance.eastmoney.com/a/202612123954247114.html"
           }
         ],
         "sourceCount": 2,
-        "score": 66.6,
+        "score": 59.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.7,
+          "engagement": 21.6,
+          "recency": 20.7,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-08b9fc0ac8f3d5f44a30",
+        "title": "俄军称打击乌军多处交通和能源设施",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954252743.html",
+        "summary": "俄罗斯国防部12日通报称，俄武装力量过去一夜使用无人机打击乌克兰军队使用的交通、能源设施和海上船只，命中多处目标。此外，过去一夜，俄防空部队还在多地拦截并摧毁了892架乌克兰固定翼无人机。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T14:45:00.000Z",
+        "date": "2026-12-12",
+        "time": "22:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954252743.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560557"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 58.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.3,
           "recency": 22.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 2,
+        "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-38bac028bb44ea3033d2",
+        "title": "财政部：明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560546",
+        "summary": "财政部党组书记、部长蓝佛安12月11日主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。会议强调，按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T13:34:08.000Z",
+        "date": "2026-12-12",
+        "time": "21:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560546"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 55.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.3,
+          "recency": 20.4,
+          "emphasis": 6.5
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ec165c1a2e4645a0ebee",
+        "title": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954246459.html",
+        "summary": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议。会议强调，按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等。安排地方政府专项债券，用于项目建设、补充政府性基金财…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T13:33:34.000Z",
+        "date": "2026-12-12",
+        "time": "21:33",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954246459.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.7,
+          "recency": 20.4,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-7e3d01f2f6d1ec101776",
@@ -99,17 +195,147 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.3,
+        "score": 48.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23,
-          "recency": 22.8,
+          "engagement": 23.3,
+          "recency": 7.5,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-30db933b08d4df11c920",
+        "title": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560386",
+        "summary": "财联社12月12日电，据深圳海关统计，今年前11个月，深圳市累计进出口5.8万亿元人民币，同比（下同）增长41.1%。其中，出口3.01万亿元，增长21%；进口2.79万亿元，增长72%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T01:26:39.000Z",
+        "date": "2026-12-12",
+        "time": "09:26",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560386"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954153895.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.3,
+          "recency": 7.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-a7404876ce515d2bd549",
+        "title": "2027年新增107种药品可由医保报销",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560387",
+        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。2026版商保创新药目录品种增至28个，2个原商保创新药目录品种转入基本医保，实现“双目录”有效衔接。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T01:30:58.000Z",
+        "date": "2026-12-12",
+        "time": "09:30",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560387"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954156712.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.3,
+          "recency": 7.5,
+          "emphasis": 6.5
+        },
+        "category": "行业",
+        "sectors": [
+          "医药生物"
+        ],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-66bf41dfc28a758fed8a",
+        "title": "我国煤层气浅层稳产、深层突破 冬季保供底气更足",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560544",
+        "summary": "财联社12月12日电，记者今天（12日）从中国石油获悉，由我国牵头制定的全球首个煤层气行业评价国际标准《煤层气可采性评价方法》正式发布，填补了煤层气可采性评价标准的空白。煤层气俗称煤矿瓦斯，主要成分为甲烷。过去，它是煤矿井下的安全隐患；如今，提前抽采出来，就是优质的清洁能源。此…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T13:27:24.000Z",
+        "date": "2026-12-12",
+        "time": "21:27",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560544"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.7,
+          "recency": 20.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-f426761c87a7c59f5be8",
+        "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954231673.html",
+        "summary": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T10:28:01.000Z",
+        "date": "2026-12-12",
+        "time": "18:28",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954231673.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.4,
+          "recency": 15.8,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
       },
       {
         "id": "topic-1c73aa95694e70e841cb",
@@ -133,17 +359,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 62.4,
+        "score": 44.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.4,
-          "recency": 24.5,
+          "engagement": 19.2,
+          "recency": 8.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 4,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-2123c051eead9e1e6a73",
@@ -167,449 +393,223 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.8,
+        "score": 44.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.4,
-          "recency": 23,
+          "engagement": 19.2,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-fa1c99b604398c6bd0fe",
-        "title": "国家医保局：截至11月底 共追回医保基金312亿元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954157465.html",
-        "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局持续深化医保基金管理突出问题专项整治。截至11月底，共检查定点医药机构65万家，追回医保基金312亿元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T01:37:02.000Z",
-        "date": "2026-12-12",
-        "time": "09:37",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954157465.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560392"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 60.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 20,
-          "recency": 22.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-e19a7c8354b6ff833dc3",
-        "title": "2026年全国基本医保基金运行安全平稳",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560388",
-        "summary": "财联社12月12日电，记者12月12日从2026年全国医疗保障工作会议上获悉，1至11月，全国基本医保统筹基金（含生育保险）总收入2.81万亿元、总支出2.14万亿元，当期结存6656.18亿元，累计结存4.96万亿元，基金运行总体安全平稳。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:31:57.000Z",
-        "date": "2026-12-12",
-        "time": "09:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560388"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://insurance.eastmoney.com/a/202612123954156118.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.7,
-          "recency": 22.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-736377e0ccb94b86a1cd",
-        "title": "华为今年营收有望首次突破万亿元 昇腾发货量已超百万",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954164488.html",
-        "summary": "12月12日，据来自华为官方“心声社区”的信息显示，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T02:05:47.000Z",
-        "date": "2026-12-12",
-        "time": "10:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954164488.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 52.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.9,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-a70ca0f7457464ac4c9c",
-        "title": "全国基本实现生育保险政策范围内住院分娩“无自付”",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2560393",
-        "summary": "财联社12月12日电，2026年全国医疗保障工作会议12月12日举行。据会议 介绍，国家医保局稳步提升住院分娩医疗费用保障水平，全国基本实现生育保险政策范围内住院分娩“无自付”，有力减轻参保群众生育分娩费用负担。今年1至11月，生育保险基金支出1243.67亿元，享受待遇423…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-12T01:35:40.000Z",
-        "date": "2026-12-12",
-        "time": "09:35",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2560393"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://insurance.eastmoney.com/a/202612123954157655.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 50.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 10,
-          "recency": 22.7,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-01c470a94ca598e4db9a",
-        "title": "财务造假！这只A股将被*ST！如何赔付投资者？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953965744.html",
-        "summary": "又见中介机构先行赔付！12月11日晚间，科创板股票晶华微收到浙江证监局《行政处罚事先告知书》，公司因IPO发行文件造假等，可能被重大违法强制退市。公司股票将于12月14日停牌一天，12月15日起复牌并被实施退市风险警示，A股简称变更为“*ST晶华”。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T23:19:00.000Z",
-        "date": "2026-12-12",
-        "time": "07:19",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953965744.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.5,
-          "recency": 18.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-17876377e35c081e3cc3",
-        "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954140649.html",
-        "summary": "马斯克周五在社交平台上转发风险投资机构Andreessen Horowitz（a16z）的数据并表示，未来两至三年内，AI智能体消耗的Token(词元)数量将达到人类用户的1000倍。今年2月，AI智能体的Token消耗量已超过人类用户，成为AI最大的用户群体，目前其Token…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T00:12:32.000Z",
-        "date": "2026-12-12",
-        "time": "08:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954140649.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 46,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.7,
-          "recency": 20.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1c57374abe2b343709ae",
-        "title": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953957460.html",
-        "summary": "12月12日，美国白宫发布第19号国家安全总统备忘录（NSPM-19），旨在利用超级人工智能（SI）加强联邦政府及关键基础设施的网络安全。特朗普要求各联邦民事机构在30天内完成对接入互联网的信息技术及运营技术系统的全面清查，90天内完成风险评估并按风险优先级修复漏洞，最迟在12…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T22:32:06.000Z",
-        "date": "2026-12-12",
-        "time": "06:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953957460.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 45.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.9,
-          "recency": 17.6,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
         "rank": 12,
         "importance": "一般"
       },
       {
-        "id": "topic-b38d28e282462189a1da",
-        "title": "AI算力技术迭代催生新需求 部分PCB设备企业排产至2027年年底",
+        "id": "topic-5bab6a1c6342f22cfd21",
+        "title": "机票价格低至1折 多地预订量翻倍！冬季旅游消费升温",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954141077.html",
-        "summary": "受下游扩产、技术迭代等因素影响，2026年以来，PCB设备行业景气度持续处于高位。记者多方采访了解到，今年以来，PCB设备订单量相比往年呈现集中爆发态势，部分相关上市公司业绩也实现“翻倍式”增长。普通PCB设备从接单到交付一般需要3至6个月，不少公司近期集中交付上半年签订的订单。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954254647.html",
+        "summary": "12月，民航市场进入传统出行淡季，冰雪旅游市场却日益升温，部分热门航线呈现“量增价降”态势。航旅纵横民航官方直销平台数据显示，12月12日至19日，北京出发的国内机票价格（不含税）环比下降约6%，飞往呼伦贝尔、乌鲁木齐、长春等热门冰雪旅游目的地的部分机票价格低至1折。与此同时，…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T00:20:55.000Z",
+        "publishedAt": "2026-12-12T15:14:10.000Z",
         "date": "2026-12-12",
-        "time": "08:20",
+        "time": "23:14",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954141077.html"
+            "url": "https://finance.eastmoney.com/a/202612123954254647.html"
           }
         ],
         "sourceCount": 1,
-        "score": 44.6,
+        "score": 42.7,
         "signals": {
           "coverage": 0,
-          "engagement": 24.1,
-          "recency": 20.5,
+          "engagement": 19.2,
+          "recency": 23.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
-          "人工智能"
+          "食品饮料"
         ],
         "rank": 13,
         "importance": "一般"
       },
       {
-        "id": "topic-423bc4db09e9051a0e35",
-        "title": "OpenAI据传冲刺2027年上半年上市 万亿美元估值IPO在望",
+        "id": "topic-b09a20e0b873730fb506",
+        "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953950625.html",
-        "summary": "【据悉OpenAI着眼2027年初进行IPO】据报道，OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于2027年上市。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954251926.html",
+        "summary": "一份递交给美国证券交易委员会（SEC）的Form144文件，让沉寂已久的拼多多创始人黄峥再度进入投资者视野。文件显示，黄峥关联持股主体Walnut Street Investment, Ltd于12月11日提交拟出售证券通知，计划通过花旗集团全球市场出售95万份拼多多美国存托股…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T22:05:48.000Z",
+        "publishedAt": "2026-12-12T15:50:43.000Z",
         "date": "2026-12-12",
-        "time": "06:05",
+        "time": "23:50",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953950625.html"
+            "url": "https://finance.eastmoney.com/a/202612123954251926.html"
           }
         ],
         "sourceCount": 1,
-        "score": 44.3,
+        "score": 42.2,
         "signals": {
           "coverage": 0,
-          "engagement": 27.3,
-          "recency": 17,
+          "engagement": 17.5,
+          "recency": 24.7,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "公司",
         "sectors": [],
         "rank": 14,
         "importance": "一般"
       },
       {
-        "id": "topic-1f5972eec794df10e668",
-        "title": "“转折点就在当下”！RISC-V开源架构获强推 10只超跌股真金白银回购增持",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954141167.html",
-        "summary": "近日，2026RISC-V产业发展大会在上海举办，大会贯彻落实《电子信息制造业发展“十五五”规划》中RISC-V产业化的部署要求，汇聚IP、芯片设计、EDA等上下游企业以及科研院所、高校专家，围绕标准建设、软件生态、AI算力与行业落地集中交流。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T00:25:44.000Z",
+        "id": "topic-b186a04363bc7a754954",
+        "title": "总投资超21亿元 昆山三个项目同步开工",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560545",
+        "summary": "财联社12月12日电，长三角（昆山）娄江供应链综合提升项目开工仪式12月12日上午举行，与该项目地块毗邻、连片布局的苏州柏庐农产品城郊大仓项目（柏庐市场提升改造项目）、昆山高新区明星路新建工程同步开工，3个项目总投资超21亿元，将连片打造现代化城郊大仓基地，为区域重要农产品保供…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T13:29:02.000Z",
         "date": "2026-12-12",
-        "time": "08:25",
+        "time": "21:29",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954141167.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 43.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.5,
-          "recency": 20.6,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a6728df4c83bb33a2bf9",
-        "title": "美联储理事库克：美联储将于2027年5月21日召开金融稳定会议",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953941276.html",
-        "summary": "【美联储理事库克：美联储将于5月21日召开金融稳定会议】美联储理事库克表示，美联储将于2027年5月21日召开金融稳定会议。AI相关金融稳定风险考量包括基础设施建设和网络安全风险。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T19:17:51.000Z",
-        "date": "2026-12-12",
-        "time": "03:17",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953941276.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560545"
           }
         ],
         "sourceCount": 1,
         "score": 41.9,
         "signals": {
           "coverage": 0,
-          "engagement": 28.4,
-          "recency": 13.5,
+          "engagement": 21.7,
+          "recency": 20.3,
           "emphasis": 0
         },
-        "category": "海外",
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ef00b2a8926591da326a",
+        "title": "2026量子科技和产业大会开幕 科大国创参展",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954225713.html",
+        "summary": "科大国创消息，12月12日，2026量子科技和产业大会在合肥开幕。科大国创携量子软件、量子云平台与量子应用三大核心板块参展，呈现从软件底座到行业场景的工程化落地能力。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T09:23:02.000Z",
+        "date": "2026-12-12",
+        "time": "17:23",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954225713.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 41.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.1,
+          "recency": 14.4,
+          "emphasis": 0
+        },
+        "category": "行业",
         "sectors": [],
         "rank": 16,
         "importance": "一般"
       },
       {
-        "id": "topic-b9893a1c885743648eed",
-        "title": "美联储理事库克：美联储加息幅度仍不够 至少还应加息两到三次",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953942113.html",
-        "summary": "美联储理事库克表示，迄今为止的美联储加息幅度仍不够，至少还应加息两到三次。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T20:05:27.000Z",
+        "id": "topic-a6f3d2097277b733c493",
+        "title": "京津冀对俄跨境电商专列实现常态化开行",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560551",
+        "summary": "财联社12月12日电，一列满载跨境电商货物的中欧班列12日从石家庄国际陆港驶出，驶向俄罗斯的莫斯科别雷拉斯特物流中心。这是继12月5日首发后，开行的又一列中俄跨境电商快线，标志着京津冀对俄跨境电商专列迈入常态化开行阶段。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T14:01:48.000Z",
         "date": "2026-12-12",
-        "time": "04:05",
+        "time": "22:01",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953942113.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560551"
           }
         ],
         "sourceCount": 1,
         "score": 41.2,
         "signals": {
           "coverage": 0,
-          "engagement": 26.8,
-          "recency": 14.4,
+          "engagement": 20,
+          "recency": 21.2,
           "emphasis": 0
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
         "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-8691a0f038a680e1ad5c",
-        "title": "美联储理事库克：通胀范围已变得更加广泛 美联储必须控制住通胀",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953941768.html",
-        "summary": "美联储理事库克表示，通胀范围已变得更加广泛，美联储必须控制住通胀。美联储的主要关注点是通胀，这推动了利率决策。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T19:42:30.000Z",
+        "id": "topic-e2e0b5dc3546b4fd93e5",
+        "title": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2560562",
+        "summary": "财联社12月12日电，当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的军工厂爆炸事故已造成11人死亡，截至当天15时，已有1772名伤员寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。 马楚特表…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-12T15:54:39.000Z",
         "date": "2026-12-12",
-        "time": "03:42",
+        "time": "23:54",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953941768.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560562"
           }
         ],
         "sourceCount": 1,
-        "score": 40.2,
+        "score": 39.8,
         "signals": {
           "coverage": 0,
-          "engagement": 26.3,
-          "recency": 13.9,
+          "engagement": 15,
+          "recency": 24.8,
           "emphasis": 0
         },
-        "category": "宏观",
+        "category": "行业",
         "sectors": [],
         "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-b24143511a01b19aa9d9",
-        "title": "成都国资通过参与基金投资DeepSeek",
+        "id": "topic-442cb90887316e77290d",
+        "title": "海康威视终止分拆海康机器人上市 股价较高点下跌超五成",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123953993389.html",
-        "summary": "12月11日，成都发布官微消息，近日，成都产投旗下成都科创投集团通过参与基金，投资人工智能企业DeepSeek。据悉，这家成都国有创投机构管基金规模上千亿，现已构建起“天使+VC+PE+S+并购”覆盖企业全生命周期的科创投资基金体系。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954252263.html",
+        "summary": "12月11日晚，海康威视（002415.SZ）一纸公告为一场长达近五年的资本长跑画上了句号。公司公告称，董事会审议通过终止分拆杭州海康机器人股份有限公司（以下简称“海康机器人”）至深交所创业板上市的议案，并拟撤回相关上市申请文件。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T23:38:00.000Z",
+        "publishedAt": "2026-12-12T14:37:08.000Z",
         "date": "2026-12-12",
-        "time": "07:38",
+        "time": "22:37",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123953993389.html"
+            "url": "https://finance.eastmoney.com/a/202612123954252263.html"
           }
         ],
         "sourceCount": 1,
-        "score": 38.6,
+        "score": 39.8,
         "signals": {
           "coverage": 0,
-          "engagement": 19.3,
-          "recency": 19.3,
+          "engagement": 17.5,
+          "recency": 22.3,
           "emphasis": 0
         },
         "category": "行业",
@@ -618,41 +618,41 @@
         "importance": "一般"
       },
       {
-        "id": "topic-9c72c37464f8f414db05",
-        "title": "周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息 交易员基本撤销对美联储2027年加息超过两次的押注 OpenAI或于2027年初进行IPO 国际原油期货大跌约6%",
+        "id": "topic-1800eaa614025de5629c",
+        "title": "OpenAI据报第四季度几乎所有业务板块营收均未达标 企业产品目标落差达42%",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612123953951244.html",
-        "summary": "1、美联储理事库克表示，迄今为止的美联储加息幅度仍不够，至少还应加息两到三次。2、美联储理事沃勒表示，12月加息25个基点、明年1月再加息25个基点，相当于12月一次更大幅度的加息。3、美联储古尔斯比表示，美联储的加息行动绝对有可能迟了，未来可能需要采取更激进的行",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954215161.html",
+        "summary": "12月12日，据报道，OpenAI上月几乎所有业务板块均未达到第四季度营收目标，涵盖消费者订阅和企业销售等业务。内部数据显示，OpenAI企业产品第四季度营收较内部目标低42%。报道称，近期一款模型发布表现不及预期，拖累了公司的增长计划。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-11T22:15:02.000Z",
+        "publishedAt": "2026-12-12T07:53:06.000Z",
         "date": "2026-12-12",
-        "time": "06:15",
+        "time": "15:53",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612123953951244.html"
+            "url": "https://finance.eastmoney.com/a/202612123954215161.html"
           }
         ],
         "sourceCount": 1,
-        "score": 38.6,
+        "score": 39.8,
         "signals": {
           "coverage": 0,
-          "engagement": 21.4,
-          "recency": 17.2,
+          "engagement": 27.1,
+          "recency": 12.7,
           "emphasis": 0
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-12T02:43:23.627Z",
-    "collectedAt": "2026-12-12T02:43:23.627Z",
-    "latestPublishedAt": "2026-12-12T02:34:00.000Z",
-    "totalCandidates": 119,
-    "financeCandidates": 65,
+    "asOf": "2026-12-12T17:22:29.486Z",
+    "collectedAt": "2026-12-12T17:22:29.486Z",
+    "latestPublishedAt": "2026-12-12T15:54:39.000Z",
+    "totalCandidates": 233,
+    "financeCandidates": 128,
     "sources": [
       {
         "id": "cls",
@@ -660,9 +660,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
-        "count": 19,
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
+        "count": 18,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -671,8 +671,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -682,7 +682,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
+        "checkedAt": "2026-12-12T17:22:29.486Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -693,9 +693,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-12T02:43:23.627Z",
-        "lastSuccessAt": "2026-12-12T02:43:23.627Z",
-        "count": 3,
+        "checkedAt": "2026-12-12T17:22:29.486Z",
+        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
+        "count": 7,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -712,7 +712,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-12",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-12T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-12",
@@ -1308,5 +1309,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-12T16:00:00.000Z",
+    "completedAt": "2026-12-12T17:22:32.817Z",
+    "newsCollectedAt": "2026-12-12T17:22:29.486Z",
+    "marketCollectedAt": "2026-12-12T02:43:23.661Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
