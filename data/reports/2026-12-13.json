@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-13",
   "cutoffAt": "2026-12-13T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-13T22:29:42.244Z",
   "createdAt": "2026-12-12T17:22:32.857Z",
-  "updatedAt": "2026-12-13T06:56:45.808Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-13T22:29:42.267Z",
+  "finalizedAt": "2026-12-13T22:29:42.267Z",
+  "status": "final",
   "news": {
     "date": "2026-12-13",
     "cutoffAt": "2026-12-13T16:00:00.000Z",
@@ -29,10 +29,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36.3,
+        "score": 36.6,
         "signals": {
           "coverage": 0,
-          "engagement": 24.3,
+          "engagement": 24.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -60,10 +60,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.7,
+        "score": 33.9,
         "signals": {
           "coverage": 0,
-          "engagement": 20.7,
+          "engagement": 21.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -91,10 +91,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 29.6,
+        "score": 30.7,
         "signals": {
           "coverage": 0,
-          "engagement": 22.1,
+          "engagement": 23.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -107,33 +107,35 @@
         "importance": "重磅"
       },
       {
-        "id": "topic-3d41b9ba3907ef943255",
-        "title": "低空经济商业化提速 eVTOL企业算起经济账",
+        "id": "topic-c22e0c8f804e20079d22",
+        "title": "高盛将中国工商银行A股评级上调至买进 目标价9.71元",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954253295.html",
-        "summary": "2026年是低空经济身份升级的一年。年初的《政府工作报告》将其明确列为新兴支柱产业；7月1日，新修订的民用航空法施行，首次把“低空经济”写入国家法律文本，并明确300米以下低空空域分类分级管理。资本与订单随之涌动，但与政策热度并行的，是商业化的整体后移。",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612133954330535.html",
+        "summary": "高盛将中国工商银行A股评级上调至买进，目标价9.71元；高盛将邮储银行A股评级下调至中性，目标价5.58元。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T20:38:10.000Z",
+        "publishedAt": "2026-12-13T08:55:38.000Z",
         "date": "2026-12-13",
-        "time": "04:38",
+        "time": "16:55",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954253295.html"
+            "url": "https://bank.eastmoney.com/a/202612133954330535.html"
           }
         ],
         "sourceCount": 1,
-        "score": 27,
+        "score": 30.3,
         "signals": {
           "coverage": 0,
-          "engagement": 15,
+          "engagement": 22.8,
           "recency": 0,
           "emphasis": 0,
-          "impact": 12
+          "impact": 7.5
         },
-        "category": "宏观",
-        "sectors": [],
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
         "rank": 4,
         "importance": "关注"
       },
@@ -155,10 +157,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 26.8,
+        "score": 28.5,
         "signals": {
           "coverage": 0,
-          "engagement": 19.3,
+          "engagement": 21,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -168,6 +170,37 @@
           "银行"
         ],
         "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3d41b9ba3907ef943255",
+        "title": "低空经济商业化提速 eVTOL企业算起经济账",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612123954253295.html",
+        "summary": "2026年是低空经济身份升级的一年。年初的《政府工作报告》将其明确列为新兴支柱产业；7月1日，新修订的民用航空法施行，首次把“低空经济”写入国家法律文本，并明确300米以下低空空域分类分级管理。资本与订单随之涌动，但与政策热度并行的，是商业化的整体后移。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-12T20:38:10.000Z",
+        "date": "2026-12-13",
+        "time": "04:38",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612123954253295.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 28.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 16.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -188,10 +221,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 26.6,
+        "score": 27.1,
         "signals": {
           "coverage": 0,
-          "engagement": 23.6,
+          "engagement": 24.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -200,7 +233,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -221,17 +254,50 @@
           }
         ],
         "sourceCount": 1,
-        "score": 25.9,
+        "score": 26.7,
         "signals": {
           "coverage": 0,
-          "engagement": 22.9,
+          "engagement": 23.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3b0766dd57bc49ae8c56",
+        "title": "人工智能热潮推动多国电脑价格创纪录上涨",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612133954379291.html",
+        "summary": "英国《金融时报》分析的数据显示，截至11月，美国电脑价格同比上涨10.5％；截至10月，欧元区电脑价格同比上涨超过13％，加拿大上涨10.8％，英国上涨近8％。尽管各个国家和地区统计机构对“电脑”的界定不尽相同，但相关涨幅均创各自现行统计序列启动约十年来的新高，并达到当地整体通…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-13T14:54:32.000Z",
+        "date": "2026-12-13",
+        "time": "22:54",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612133954379291.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 26.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 19.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -252,17 +318,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 24.4,
+        "score": 25.3,
         "signals": {
           "coverage": 0,
-          "engagement": 21.4,
+          "engagement": 22.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 8,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -283,18 +349,80 @@
           }
         ],
         "sourceCount": 1,
-        "score": 23,
+        "score": 24.4,
         "signals": {
           "coverage": 0,
-          "engagement": 20,
+          "engagement": 21.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-0923a10fdf488e1f4619",
+        "title": "长江经济带城市协同发展能力指数（2026）在沪发布 11个都市圈科创协同指数提升明显",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612133954377263.html",
+        "summary": "日前，华东师范大学在沪发布长江经济带城市协同发展能力指数（2026）（以下简称“报告”）。报告显示，长江经济带110座城市综合指数平均值为18.20分，增幅为5.32%。纳入评价的11个都市圈科创协同指数较上年均有提高，上海连续12年位居城市综合排名首位。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-13T15:14:04.000Z",
+        "date": "2026-12-13",
+        "time": "23:14",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612133954377263.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 23.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 11.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-75aa05e390b54b62aa3e",
+        "title": "国产滑雪手套订单已排至2027年",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612133954333974.html",
+        "summary": "12月13日，随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-13T09:54:25.000Z",
+        "date": "2026-12-13",
+        "time": "17:54",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612133954333974.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 23.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-5bab6a1c6342f22cfd21",
@@ -314,10 +442,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 21.6,
+        "score": 23.1,
         "signals": {
           "coverage": 0,
-          "engagement": 18.6,
+          "engagement": 20.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -326,8 +454,8 @@
         "sectors": [
           "食品饮料"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
       },
       {
         "id": "topic-f0576031797603f78d80",
@@ -347,10 +475,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 20.9,
+        "score": 22.6,
         "signals": {
           "coverage": 0,
-          "engagement": 17.9,
+          "engagement": 19.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -359,7 +487,69 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 11,
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-9082338f40029fa66d35",
+        "title": "农业农村部部署行动应对超强厄尔尼诺",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612133954375420.html",
+        "summary": "记者13日从农业农村部获悉，农业农村部日前启动实施奋战300天应对超强厄尔尼诺夺农业丰收行动，指导各地以超常规措施做好防范应对准备，深入排查隐患，强化监测预警，做好抗灾准备，最大程度减轻灾害损失。具体来看，农业农村部近期分行业制定发布10个防灾减灾技术意见，联合中国气象局发布3…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-13T14:35:14.000Z",
+        "date": "2026-12-13",
+        "time": "22:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612133954375420.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 21.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a1b15d0c8f867bd0daa9",
+        "title": "A股后市怎么走？六大机构最新研判",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612133954381525.html",
+        "summary": "本周，A股市场整体呈区间震荡走势，消费板块表现相对活跃。展望后市，业内机构认为，当前外部流动性扰动尚未完结，短期行情更可能呈现波动延续、板块轮动的特征。随着外部扰动逐步消化、国内政策效力显现，市场有望在底部支撑中涌现结构性机会。在具体配置上，机构建议以低位消费板块和红利资产为核…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-13T15:40:00.000Z",
+        "date": "2026-12-13",
+        "time": "23:40",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612133954381525.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 21.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -380,17 +570,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 20.1,
+        "score": 20.9,
         "signals": {
           "coverage": 0,
-          "engagement": 17.1,
+          "engagement": 17.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -411,48 +601,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 19.4,
+        "score": 20.4,
         "signals": {
           "coverage": 0,
-          "engagement": 16.4,
+          "engagement": 17.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-38d33218730f34319231",
-        "title": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954252879.html",
-        "summary": "12月11日，国家统计局党组召开扩大会议，传达学习中央经济工作会议精神。会议强调，统计部门要紧紧围绕明年经济工作的总体要求、政策取向和重点任务，履职尽责、担当作为，更好发挥统计职能作用。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T20:18:39.000Z",
-        "date": "2026-12-13",
-        "time": "04:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954252879.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 19.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 7.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 14,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -473,172 +632,13 @@
           }
         ],
         "sourceCount": 1,
-        "score": 18,
+        "score": 19.1,
         "signals": {
           "coverage": 0,
-          "engagement": 15,
+          "engagement": 16.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a44a7e9bc1b9923d848b",
-        "title": "“有奖发票+票根联动”密集落地 财政资金撬动持续消费循环",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612123954252933.html",
-        "summary": "近期，广西、河南、江苏、海南、重庆、福建、四川等多地密集启动“有奖发票+票根经济”联动促消费活动。与以往一次性发钱拉动短期消费不同，这轮政策以数电发票作为开票依据，用红包和票根把激励导入下一次实体消费，让财政补贴变成持续的消费循环。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T21:12:05.000Z",
-        "date": "2026-12-13",
-        "time": "05:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612123954252933.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 17.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 14.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "宏观",
-        "sectors": [
-          "食品饮料"
-        ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-cebab0c42ba9eae2d812",
-        "title": "金山办公章庆元：AI落地卡在“不懂企业” 要补上三类“上下文”",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612133954293370.html",
-        "summary": "12月13日，在2026《中国企业家》影响力企业家年会上，金山办公CEO章庆元分享企业在内部落地AI的实践与判断。他提出，员工个人用AI的体验与企业的感受并不一致，AI在企业里“看起来很火、很难用起来”，症结不在模型是否聪明，而在模型拿不到足够的“上下文”、企业又缺少统一的管控…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-13T04:10:03.000Z",
-        "date": "2026-12-13",
-        "time": "12:10",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612133954293370.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 16.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 13.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-2d0c0594f55ec336e6ba",
-        "title": "“丑鞋”风靡全球 高端系列卖到1500欧元 勃肯净利润却下降 CEO坦言扩张过快",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612133954259245.html",
-        "summary": "宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T17:44:19.000Z",
-        "date": "2026-12-13",
-        "time": "01:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612133954259245.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 15.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 12.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-aab7233e5776354c6096",
-        "title": "多家央行料宣布加息",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612133954303286.html",
-        "summary": "21财经12月13日电，按照日程安排，英国央行、欧洲央行将在北京时间下周四晚间先后公布利率决议，日本央行则将在周五登场。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-13T05:44:00.000Z",
-        "date": "2026-12-13",
-        "time": "13:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612133954303286.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 15,
-        "signals": {
-          "coverage": 0,
-          "engagement": 0,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-c87a121ba1f2773dee32",
-        "title": "多地完善防非打非工作机制 推动金融风险防范关口前移",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://bank.eastmoney.com/a/202612123954253178.html",
-        "summary": "2026年是防范和打击非法金融活动三年总体战的开局之年。近期，多地进一步完善防范和打击非法金融活动工作机制，从举报奖励、监测预警、风险排查等方面入手，推动金融风险防范关口前移。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-12T21:32:19.000Z",
-        "date": "2026-12-13",
-        "time": "05:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612123954253178.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 14.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 7.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
         },
         "category": "行业",
         "sectors": [],
@@ -646,22 +646,22 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-13T06:56:33.333Z",
-    "collectedAt": "2026-12-13T06:56:33.333Z",
-    "latestPublishedAt": "2026-12-13T06:43:00.000Z",
-    "totalCandidates": 86,
-    "financeCandidates": 35,
+    "asOf": "2026-12-13T22:29:37.369Z",
+    "collectedAt": "2026-12-13T22:29:37.369Z",
+    "latestPublishedAt": "2026-12-13T15:59:09.000Z",
+    "totalCandidates": 131,
+    "financeCandidates": 58,
     "sources": [
       {
         "id": "cls",
         "name": "财联社",
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
-        "status": "error",
-        "checkedAt": "2026-12-13T06:56:33.333Z",
-        "lastSuccessAt": "2026-12-12T17:22:29.486Z",
-        "count": 0,
-        "message": "fetch failed"
+        "status": "ok",
+        "checkedAt": "2026-12-13T22:29:37.369Z",
+        "lastSuccessAt": "2026-12-13T22:29:37.369Z",
+        "count": 17,
+        "message": "提取标题、可用来源摘要及原文链接"
       },
       {
         "id": "eastmoney",
@@ -669,8 +669,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-13T06:56:33.333Z",
-        "lastSuccessAt": "2026-12-13T06:56:33.333Z",
+        "checkedAt": "2026-12-13T22:29:37.369Z",
+        "lastSuccessAt": "2026-12-13T22:29:37.369Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -680,7 +680,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-13T06:56:33.333Z",
+        "checkedAt": "2026-12-13T22:29:37.369Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -691,9 +691,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-13T06:56:33.333Z",
-        "lastSuccessAt": "2026-12-13T06:56:33.333Z",
-        "count": 7,
+        "checkedAt": "2026-12-13T22:29:37.369Z",
+        "lastSuccessAt": "2026-12-13T22:29:37.369Z",
+        "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -708,8 +708,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-13T22:29:42.267Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-12T17:22:30.367Z"
