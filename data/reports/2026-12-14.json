@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-14",
   "cutoffAt": "2026-12-14T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-15T07:35:08.153Z",
   "createdAt": "2026-12-13T22:29:42.267Z",
-  "updatedAt": "2026-12-14T10:08:38.499Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-15T07:35:08.187Z",
+  "finalizedAt": "2026-12-15T07:35:08.187Z",
+  "status": "final",
   "news": {
     "date": "2026-12-14",
     "cutoffAt": "2026-12-14T16:00:00.000Z",
@@ -662,11 +662,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-14T10:08:24.696Z",
-    "collectedAt": "2026-12-14T10:08:24.696Z",
-    "latestPublishedAt": "2026-12-14T10:07:01.000Z",
-    "totalCandidates": 187,
-    "financeCandidates": 115,
+    "asOf": "2026-12-15T07:34:59.111Z",
+    "collectedAt": "2026-12-15T07:34:59.111Z",
+    "latestPublishedAt": "2026-12-14T11:00:00.000Z",
+    "totalCandidates": 190,
+    "financeCandidates": 118,
     "sources": [
       {
         "id": "cls",
@@ -674,9 +674,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-14T10:08:24.696Z",
-        "lastSuccessAt": "2026-12-14T10:08:24.696Z",
-        "count": 13,
+        "checkedAt": "2026-12-15T07:34:59.111Z",
+        "lastSuccessAt": "2026-12-15T07:34:59.111Z",
+        "count": 17,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -685,8 +685,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-14T10:08:24.696Z",
-        "lastSuccessAt": "2026-12-14T10:08:24.696Z",
+        "checkedAt": "2026-12-15T07:34:59.111Z",
+        "lastSuccessAt": "2026-12-15T07:34:59.111Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -696,7 +696,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-14T10:08:24.696Z",
+        "checkedAt": "2026-12-15T07:34:59.111Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -707,9 +707,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-14T10:08:24.696Z",
-        "lastSuccessAt": "2026-12-14T10:08:24.696Z",
-        "count": 2,
+        "checkedAt": "2026-12-15T07:34:59.111Z",
+        "lastSuccessAt": "2026-12-15T07:34:59.111Z",
+        "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -724,8 +724,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-15T07:35:08.187Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-13T22:29:38.314Z"
