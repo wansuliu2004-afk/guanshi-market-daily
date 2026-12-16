@@ -1,10 +1,10 @@
 {
   "date": "2026-12-15",
   "cutoffAt": "2026-12-15T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-15T07:35:08.117Z",
-  "lastSavedAt": "2026-12-15T07:35:08.117Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-16T03:07:37.777Z",
+  "sealedAt": "2026-12-16T03:07:25.457Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 77.1,
+        "score": 64.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.5,
-          "recency": 24.6,
+          "recency": 12.2,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.8,
+        "score": 51.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 21.6,
-          "recency": 24.6,
+          "recency": 12.2,
           "emphasis": 0
         },
         "category": "行业",
@@ -95,11 +95,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 53.3,
+        "score": 41.3,
         "signals": {
           "coverage": 0,
           "engagement": 29.5,
-          "recency": 23.8,
+          "recency": 11.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -131,11 +131,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.2,
+        "score": 40.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 11.3,
-          "recency": 24.5,
+          "recency": 12.1,
           "emphasis": 0
         },
         "category": "政策",
@@ -163,79 +163,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 52.9,
+        "score": 40.8,
         "signals": {
           "coverage": 0,
           "engagement": 29,
-          "recency": 23.8,
+          "recency": 11.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-391d42d2554b4bcedba3",
-        "title": "十年内治愈癌症？AI制药生成分子时间缩至原来三分之一！临床成功率或仍有待验证",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612153955692737.html",
-        "summary": "12月以来，AI制药领域再迎多项重要合作、融资和研发动态，而关于AI制药或将颠覆医药行业的言论也持续引发热议。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-15T06:58:11.000Z",
-        "date": "2026-12-15",
-        "time": "14:58",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612153955692737.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能",
-          "医药生物"
-        ],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-b8c80d04ba3bd984dc1a",
-        "title": "深圳控股盘中飙涨逾26% 拟参与第三方股权投资",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2562524",
-        "summary": "财联社12月15日电，深圳控股(00604.HK)午后再度拉升，盘中最高触及0.535港元，截至发稿涨逾26%报0.525港元，成交逾2亿港元、换手4.8%，昨日该股盘中曾一度涨近29%。消息面上，公司12月14日晚自愿公告拟参与涉及独立第三方的股权投资事项，若达成或构成须予公…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-15T07:12:55.000Z",
-        "date": "2026-12-15",
-        "time": "15:12",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2562524"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.3,
-          "recency": 24.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 7,
         "importance": "关注"
       },
       {
@@ -256,18 +193,51 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.4,
+        "score": 39.1,
         "signals": {
           "coverage": 0,
           "engagement": 28,
-          "recency": 22.3,
+          "recency": 11.1,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [
           "人工智能"
         ],
-        "rank": 8,
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-391d42d2554b4bcedba3",
+        "title": "十年内治愈癌症？AI制药生成分子时间缩至原来三分之一！临床成功率或仍有待验证",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612153955692737.html",
+        "summary": "12月以来，AI制药领域再迎多项重要合作、融资和研发动态，而关于AI制药或将颠覆医药行业的言论也持续引发热议。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-15T06:58:11.000Z",
+        "date": "2026-12-15",
+        "time": "14:58",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612153955692737.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27,
+          "recency": 11.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能",
+          "医药生物"
+        ],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -288,14 +258,44 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.2,
+        "score": 38.8,
         "signals": {
           "coverage": 0,
           "engagement": 27.5,
-          "recency": 22.6,
+          "recency": 11.2,
           "emphasis": 0
         },
         "category": "公司",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b8c80d04ba3bd984dc1a",
+        "title": "深圳控股盘中飙涨逾26% 拟参与第三方股权投资",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2562524",
+        "summary": "财联社12月15日电，深圳控股(00604.HK)午后再度拉升，盘中最高触及0.535港元，截至发稿涨逾26%报0.525港元，成交逾2亿港元、换手4.8%，昨日该股盘中曾一度涨近29%。消息面上，公司12月14日晚自愿公告拟参与涉及独立第三方的股权投资事项，若达成或构成须予公…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-15T07:12:55.000Z",
+        "date": "2026-12-15",
+        "time": "15:12",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2562524"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.3,
+          "recency": 12,
+          "emphasis": 0
+        },
+        "category": "行业",
         "sectors": [],
         "rank": 9,
         "importance": "关注"
@@ -318,47 +318,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.6,
+        "score": 37.5,
         "signals": {
           "coverage": 0,
           "engagement": 26.6,
-          "recency": 22,
+          "recency": 10.9,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
         "rank": 10,
         "importance": "关注"
-      },
-      {
-        "id": "topic-3808e4fea662aca113f5",
-        "title": "九阳股份触及跌停",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612153955664326.html",
-        "summary": "九阳股份触及跌停，成交额超36亿元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-15T06:15:53.000Z",
-        "date": "2026-12-15",
-        "time": "14:15",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612153955664326.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.6,
-          "recency": 22.4,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
       },
       {
         "id": "topic-328c76c9c3326b1ed42d",
@@ -378,79 +348,46 @@
           }
         ],
         "sourceCount": 1,
-        "score": 47.7,
+        "score": 36.8,
         "signals": {
           "coverage": 0,
           "engagement": 26.1,
-          "recency": 21.6,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 12,
+        "rank": 11,
         "importance": "一般"
       },
       {
-        "id": "topic-13d5daec47da6abc0784",
-        "title": "Cloudflare CEO：AI持续暴露安全漏洞 银行每天都面临“千年虫”危机",
+        "id": "topic-3808e4fea662aca113f5",
+        "title": "九阳股份触及跌停",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612153955709217.html",
-        "summary": "12 月 15 日消息，Cloudflare 首席执行官马修 · 普林斯（Matthew Prince）表示，他预计互联网在未来几年将面临一段艰难的时期。在当地时间周一播出的 CNBC《Mad Money》节目中，普林斯谈到了人工智能（AI）正在如何改变网络安全领域，尤其是银行…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612153955664326.html",
+        "summary": "九阳股份触及跌停，成交额超36亿元。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-15T07:20:54.000Z",
+        "publishedAt": "2026-12-15T06:15:53.000Z",
         "date": "2026-12-15",
-        "time": "15:20",
+        "time": "14:15",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612153955709217.html"
+            "url": "https://finance.eastmoney.com/a/202612153955664326.html"
           }
         ],
         "sourceCount": 1,
-        "score": 47.1,
+        "score": 36.7,
         "signals": {
           "coverage": 0,
-          "engagement": 22.6,
-          "recency": 24.5,
+          "engagement": 25.6,
+          "recency": 11.1,
           "emphasis": 0
         },
-        "category": "行业",
-        "sectors": [
-          "人工智能",
-          "银行"
-        ],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b97ff07122aa46061d48",
-        "title": "ETF两市成交额4453.82亿 同比减少869.72亿",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2562530",
-        "summary": "财联社12月15日电，据财联社盯盘数据显示，今日收盘，ETF两市成交额报4453.82亿元，同比减少869.72亿元。 分类型来看，股票型ETF成交额1411.76亿元，增加70.32亿元；债券型ETF成交额2002.75亿元，减少908.39亿元；货币型ETF成交额385.9…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-15T07:18:34.000Z",
-        "date": "2026-12-15",
-        "time": "15:18",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2562530"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 46.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.5,
-          "recency": 24.4,
-          "emphasis": 0
-        },
-        "category": "行业",
+        "category": "公司",
         "sectors": [],
-        "rank": 14,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -471,17 +408,80 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.6,
+        "score": 35.8,
         "signals": {
           "coverage": 0,
           "engagement": 25.1,
-          "recency": 21.5,
+          "recency": 10.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-13d5daec47da6abc0784",
+        "title": "Cloudflare CEO：AI持续暴露安全漏洞 银行每天都面临“千年虫”危机",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612153955709217.html",
+        "summary": "12 月 15 日消息，Cloudflare 首席执行官马修 · 普林斯（Matthew Prince）表示，他预计互联网在未来几年将面临一段艰难的时期。在当地时间周一播出的 CNBC《Mad Money》节目中，普林斯谈到了人工智能（AI）正在如何改变网络安全领域，尤其是银行…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-15T07:20:54.000Z",
+        "date": "2026-12-15",
+        "time": "15:20",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612153955709217.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 34.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.6,
+          "recency": 12.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能",
+          "银行"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-b97ff07122aa46061d48",
+        "title": "ETF两市成交额4453.82亿 同比减少869.72亿",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2562530",
+        "summary": "财联社12月15日电，据财联社盯盘数据显示，今日收盘，ETF两市成交额报4453.82亿元，同比减少869.72亿元。 分类型来看，股票型ETF成交额1411.76亿元，增加70.32亿元；债券型ETF成交额2002.75亿元，减少908.39亿元；货币型ETF成交额385.9…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-15T07:18:34.000Z",
+        "date": "2026-12-15",
+        "time": "15:18",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2562530"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 34.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.5,
+          "recency": 12.1,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
         "rank": 15,
         "importance": "一般"
       },
@@ -503,11 +503,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.3,
+        "score": 34.4,
         "signals": {
           "coverage": 0,
           "engagement": 22.6,
-          "recency": 23.7,
+          "recency": 11.8,
           "emphasis": 0
         },
         "category": "公司",
@@ -515,36 +515,6 @@
           "人工智能"
         ],
         "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1d9d40d02e54642b81f8",
-        "title": "港股MINIMAX-W日内跌超10%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612153955698228.html",
-        "summary": "港股MINIMAX-W短线走低，日内跌超10%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-15T07:01:11.000Z",
-        "date": "2026-12-15",
-        "time": "15:01",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612153955698228.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 45.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 21.6,
-          "recency": 23.8,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 17,
         "importance": "一般"
       },
       {
@@ -565,16 +535,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 45.5,
+        "score": 34,
         "signals": {
           "coverage": 0,
           "engagement": 22.6,
-          "recency": 22.9,
+          "recency": 11.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 18,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -595,14 +565,44 @@
           }
         ],
         "sourceCount": 1,
-        "score": 45.4,
+        "score": 33.9,
         "signals": {
           "coverage": 0,
           "engagement": 22.6,
-          "recency": 22.8,
+          "recency": 11.3,
           "emphasis": 0
         },
         "category": "公司",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-1d9d40d02e54642b81f8",
+        "title": "港股MINIMAX-W日内跌超10%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612153955698228.html",
+        "summary": "港股MINIMAX-W短线走低，日内跌超10%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-15T07:01:11.000Z",
+        "date": "2026-12-15",
+        "time": "15:01",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612153955698228.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 33.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 21.6,
+          "recency": 11.8,
+          "emphasis": 0
+        },
+        "category": "海外",
         "sectors": [],
         "rank": 19,
         "importance": "一般"
@@ -625,11 +625,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 44.4,
+        "score": 33.4,
         "signals": {
           "coverage": 0,
           "engagement": 22.6,
-          "recency": 21.8,
+          "recency": 10.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -638,22 +638,22 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-15T07:34:59.111Z",
-    "collectedAt": "2026-12-15T07:34:59.111Z",
-    "latestPublishedAt": "2026-12-15T07:33:54.000Z",
-    "totalCandidates": 117,
-    "financeCandidates": 69,
+    "asOf": "2026-12-16T03:07:25.465Z",
+    "collectedAt": "2026-12-16T03:07:25.465Z",
+    "latestPublishedAt": "2026-12-15T11:00:00.000Z",
+    "totalCandidates": 119,
+    "financeCandidates": 71,
     "sources": [
       {
         "id": "cls",
         "name": "财联社",
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
-        "status": "ok",
-        "checkedAt": "2026-12-15T07:34:59.111Z",
+        "status": "error",
+        "checkedAt": "2026-12-16T03:07:25.465Z",
         "lastSuccessAt": "2026-12-15T07:34:59.111Z",
-        "count": 17,
-        "message": "提取标题、可用来源摘要及原文链接"
+        "count": 0,
+        "message": "fetch failed"
       },
       {
         "id": "eastmoney",
@@ -661,8 +661,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-15T07:34:59.111Z",
-        "lastSuccessAt": "2026-12-15T07:34:59.111Z",
+        "checkedAt": "2026-12-16T03:07:25.465Z",
+        "lastSuccessAt": "2026-12-16T03:07:25.465Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -672,7 +672,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-15T07:34:59.111Z",
+        "checkedAt": "2026-12-16T03:07:25.465Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -683,9 +683,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-15T07:34:59.111Z",
-        "lastSuccessAt": "2026-12-15T07:34:59.111Z",
-        "count": 3,
+        "checkedAt": "2026-12-16T03:07:25.465Z",
+        "lastSuccessAt": "2026-12-16T03:07:25.465Z",
+        "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -702,7 +702,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-15",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-15T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-15",
@@ -4237,5 +4238,12 @@
       "status": "locked",
       "lockedAt": "2026-12-15T07:35:07.369Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-15T16:00:00.000Z",
+    "completedAt": "2026-12-16T03:07:37.777Z",
+    "newsCollectedAt": "2026-12-16T03:07:25.465Z",
+    "marketCollectedAt": "2026-12-15T07:34:59.175Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

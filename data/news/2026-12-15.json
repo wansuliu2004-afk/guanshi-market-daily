@@ -1,7 +1,31 @@
 {
   "date": "2026-12-15",
-  "asOf": "2026-12-15T07:34:59.111Z",
+  "asOf": "2026-12-16T03:07:25.465Z",
   "records": [
+    {
+      "id": "cctv-0d95ce345aabc7244b29",
+      "title": "完整版[视频]人民日报评论员文章：加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神",
+      "source": "央视新闻联播",
+      "sourceId": "cctv",
+      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDE2TntCxW7MQy259Tt6zMH261215.shtml",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "date": "2026-12-15",
+      "observedAt": "2026-12-16T03:07:25.998Z",
+      "attention": 0,
+      "emphasis": 0
+    },
+    {
+      "id": "cctv-6e8ebb295ac9bcc9b37a",
+      "title": "完整版[视频]11月份国民经济运行总体平稳 向新向优态势明显",
+      "source": "央视新闻联播",
+      "sourceId": "cctv",
+      "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEaonXFz4Ny8qcfnCgDnr2261215.shtml",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "date": "2026-12-15",
+      "observedAt": "2026-12-16T03:07:25.999Z",
+      "attention": 0,
+      "emphasis": 0
+    },
     {
       "id": "cls-3877355e3af9cdda6bfb",
       "title": "天宸股份：已清仓绿地控股全部股份",
@@ -1639,11 +1663,11 @@
       "name": "财联社",
       "home": "https://www.cls.cn/telegraph",
       "kind": "快讯",
-      "status": "ok",
-      "checkedAt": "2026-12-15T07:34:59.111Z",
+      "status": "error",
+      "checkedAt": "2026-12-16T03:07:25.465Z",
       "lastSuccessAt": "2026-12-15T07:34:59.111Z",
-      "count": 17,
-      "message": "提取标题、可用来源摘要及原文链接"
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "id": "eastmoney",
@@ -1651,8 +1675,8 @@
       "home": "https://kuaixun.eastmoney.com/",
       "kind": "快讯",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:34:59.111Z",
-      "lastSuccessAt": "2026-12-15T07:34:59.111Z",
+      "checkedAt": "2026-12-16T03:07:25.465Z",
+      "lastSuccessAt": "2026-12-16T03:07:25.465Z",
       "count": 100,
       "message": "提取标题、可用来源摘要及原文链接"
     },
@@ -1662,7 +1686,7 @@
       "home": "https://wallstreetcn.com/live/global",
       "kind": "快讯",
       "status": "error",
-      "checkedAt": "2026-12-15T07:34:59.111Z",
+      "checkedAt": "2026-12-16T03:07:25.465Z",
       "lastSuccessAt": "2026-11-24T04:41:08.064Z",
       "count": 0,
       "message": "fetch failed"
@@ -1673,9 +1697,9 @@
       "home": "https://tv.cctv.com/lm/xwlb/",
       "kind": "权威发布",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:34:59.111Z",
-      "lastSuccessAt": "2026-12-15T07:34:59.111Z",
-      "count": 3,
+      "checkedAt": "2026-12-16T03:07:25.465Z",
+      "lastSuccessAt": "2026-12-16T03:07:25.465Z",
+      "count": 2,
       "message": "提取标题、可用来源摘要及原文链接"
     }
   ]
