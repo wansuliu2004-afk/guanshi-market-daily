@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
   "cutoffAt": "2026-12-16T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-16T03:07:37.753Z",
-  "lastSavedAt": "2026-12-16T14:12:56.718Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-16T22:12:06.979Z",
+  "sealedAt": "2026-12-16T22:12:01.298Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 67.2,
+        "score": 63.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 25.7,
-          "recency": 24,
+          "recency": 20.7,
           "emphasis": 0
         },
         "category": "行业",
@@ -65,11 +65,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 63.4,
+        "score": 60,
         "signals": {
           "coverage": 17.5,
           "engagement": 21.4,
-          "recency": 24.5,
+          "recency": 21.1,
           "emphasis": 0
         },
         "category": "行业",
@@ -99,11 +99,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.2,
+        "score": 55.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 17.1,
-          "recency": 24.6,
+          "recency": 21.2,
           "emphasis": 0
         },
         "category": "行业",
@@ -133,16 +133,49 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.7,
+        "score": 54.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16,
-          "recency": 24.3,
+          "engagement": 15.9,
+          "recency": 20.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-47eb41ac0dc6a26bae42",
+        "title": "OpenAI寻求扩大银行信贷额度 部分银行对增加AI行业风险敞口持谨慎态度",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612163957211648.html",
+        "summary": "据知情人士透露，OpenAI近几周已接洽多家银行，希望扩大其信贷额度，但遭到部分银行抵制。一些银行对增加对人工智能企业的风险敞口持谨慎态度，原因是相关企业实现盈利仍需较长时间。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-16T15:06:24.000Z",
+        "date": "2026-12-16",
+        "time": "23:06",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612163957211648.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 52.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.2,
+          "recency": 23.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能",
+          "银行"
+        ],
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -163,16 +196,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 52.3,
+        "score": 48.9,
         "signals": {
           "coverage": 0,
-          "engagement": 28.7,
-          "recency": 23.6,
+          "engagement": 28.6,
+          "recency": 20.3,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -193,18 +226,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 51.8,
+        "score": 48.8,
         "signals": {
           "coverage": 0,
           "engagement": 29.8,
-          "recency": 22.1,
+          "recency": 19,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -225,18 +258,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 51.4,
+        "score": 48,
         "signals": {
           "coverage": 0,
           "engagement": 27.2,
-          "recency": 24.2,
+          "recency": 20.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -257,18 +290,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.8,
+        "score": 47.6,
         "signals": {
           "coverage": 0,
-          "engagement": 28.1,
-          "recency": 22.7,
+          "engagement": 28,
+          "recency": 19.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -293,16 +326,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.6,
+        "score": 47.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 8.6,
-          "recency": 24.5,
+          "recency": 21.1,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -323,44 +356,14 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.1,
+        "score": 47,
         "signals": {
           "coverage": 0,
-          "engagement": 28.9,
-          "recency": 21.2,
+          "engagement": 28.8,
+          "recency": 18.3,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-c1d22feefd858f925c4c",
-        "title": "美股指数期货涨幅扩大 纳斯达克100指数期货涨约1.5%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612163957065528.html",
-        "summary": "美股指数期货涨幅扩大，道琼斯指数期货涨0.19%，标普500指数期货涨0.72%，纳斯达克100指数期货涨1.46%。美股盘前的热门股票中，美光科技涨4.67%，SK海力士涨4.96%，AMD涨5.38%，Arm涨5.22%，闪迪涨4.23%，西部数据涨4.63%，迈威尔科技涨…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-16T12:43:28.000Z",
-        "date": "2026-12-16",
-        "time": "20:43",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612163957065528.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.2,
-          "recency": 22.1,
-          "emphasis": 0
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 11,
         "importance": "一般"
@@ -383,16 +386,46 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.3,
+        "score": 46.3,
         "signals": {
           "coverage": 0,
-          "engagement": 28.1,
-          "recency": 21.3,
+          "engagement": 28,
+          "recency": 18.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-c1d22feefd858f925c4c",
+        "title": "美股指数期货涨幅扩大 纳斯达克100指数期货涨约1.5%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612163957065528.html",
+        "summary": "美股指数期货涨幅扩大，道琼斯指数期货涨0.19%，标普500指数期货涨0.72%，纳斯达克100指数期货涨1.46%。美股盘前的热门股票中，美光科技涨4.67%，SK海力士涨4.96%，AMD涨5.38%，Arm涨5.22%，闪迪涨4.23%，西部数据涨4.63%，迈威尔科技涨…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-16T12:43:28.000Z",
+        "date": "2026-12-16",
+        "time": "20:43",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612163957065528.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.2,
+          "recency": 19,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -413,16 +446,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.8,
+        "score": 46.2,
         "signals": {
           "coverage": 0,
           "engagement": 29.4,
-          "recency": 19.5,
+          "recency": 16.8,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -443,47 +476,15 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.6,
+        "score": 45.5,
         "signals": {
           "coverage": 0,
-          "engagement": 25.9,
-          "recency": 22.7,
+          "engagement": 26,
+          "recency": 19.6,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-6adcff722240e9b7f5a9",
-        "title": "报道称巴西卢拉考虑限制对美科技企业出口稀土以反制特朗普关税",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612163957101132.html",
-        "summary": "据报道，巴西总统卢拉正在考虑限制向美国科技企业出口稀土，以回应特朗普政府加征关税。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-16T13:17:58.000Z",
-        "date": "2026-12-16",
-        "time": "21:17",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612163957101132.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25,
-          "recency": 23.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "有色金属"
-        ],
         "rank": 15,
         "importance": "一般"
       },
@@ -505,16 +506,48 @@
           }
         ],
         "sourceCount": 1,
-        "score": 48.2,
+        "score": 45.2,
         "signals": {
           "coverage": 0,
-          "engagement": 26.3,
-          "recency": 21.9,
+          "engagement": 26.4,
+          "recency": 18.9,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
         "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-6adcff722240e9b7f5a9",
+        "title": "报道称巴西卢拉考虑限制对美科技企业出口稀土以反制特朗普关税",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612163957101132.html",
+        "summary": "据报道，巴西总统卢拉正在考虑限制向美国科技企业出口稀土，以回应特朗普政府加征关税。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-16T13:17:58.000Z",
+        "date": "2026-12-16",
+        "time": "21:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612163957101132.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.2,
+          "recency": 20,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -535,16 +568,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 47.9,
+        "score": 45.1,
         "signals": {
           "coverage": 0,
           "engagement": 27.8,
-          "recency": 20.1,
+          "recency": 17.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -565,18 +598,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.9,
+        "score": 44,
         "signals": {
           "coverage": 0,
-          "engagement": 25,
-          "recency": 21.8,
+          "engagement": 25.2,
+          "recency": 18.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "新能源"
         ],
-        "rank": 18,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -597,56 +630,26 @@
           }
         ],
         "sourceCount": 1,
-        "score": 46.8,
+        "score": 44,
         "signals": {
           "coverage": 0,
-          "engagement": 25.9,
-          "recency": 20.9,
+          "engagement": 26,
+          "recency": 18,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5535713d39bfff9eee92",
-        "title": "ST华谊：股票收盘价首次低于1元 存在可能因股价低于面值被终止上市风险",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612163957018284.html",
-        "summary": "ST华谊(300027.SZ)公告称，公司股票于2026年12月16日收盘价为0.85元/股，首次出现收盘价低于1元情形。根据相关规定，若连续二十个交易日收盘价均低于1元，公司股票将被终止上市。公司目前处于预重整阶段，已确定华人文化为重整产业投资人，但后续是否进入重整程序存在重…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-16T11:48:19.000Z",
-        "date": "2026-12-16",
-        "time": "19:48",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612163957018284.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 46.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.3,
-          "recency": 20.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-16T14:12:46.838Z",
-    "collectedAt": "2026-12-16T14:12:46.838Z",
-    "latestPublishedAt": "2026-12-16T14:09:51.000Z",
-    "totalCandidates": 214,
-    "financeCandidates": 148,
+    "asOf": "2026-12-16T22:12:01.308Z",
+    "collectedAt": "2026-12-16T22:12:01.308Z",
+    "latestPublishedAt": "2026-12-16T15:59:28.000Z",
+    "totalCandidates": 237,
+    "financeCandidates": 158,
     "sources": [
       {
         "id": "cls",
@@ -654,8 +657,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 12,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -665,8 +668,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -676,7 +679,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -687,8 +690,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -706,7 +709,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-16",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-16T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-16",
@@ -4255,5 +4259,12 @@
       "status": "locked",
       "lockedAt": "2026-12-16T03:07:36.780Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-16T16:00:00.000Z",
+    "completedAt": "2026-12-16T22:12:06.979Z",
+    "newsCollectedAt": "2026-12-16T22:12:01.308Z",
+    "marketCollectedAt": "2026-12-16T14:12:46.881Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

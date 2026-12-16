@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-16",
   "cutoffAt": "2026-12-16T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-16T22:12:06.979Z",
   "createdAt": "2026-12-16T03:07:37.820Z",
-  "updatedAt": "2026-12-16T14:12:57.339Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-16T22:12:07.021Z",
+  "finalizedAt": "2026-12-16T22:12:07.021Z",
+  "status": "final",
   "news": {
     "date": "2026-12-16",
     "cutoffAt": "2026-12-16T16:00:00.000Z",
@@ -167,10 +167,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36.9,
+        "score": 37,
         "signals": {
           "coverage": 0,
-          "engagement": 21.9,
+          "engagement": 22,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -198,10 +198,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 35.9,
+        "score": 36,
         "signals": {
           "coverage": 0,
-          "engagement": 20.9,
+          "engagement": 21,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -264,10 +264,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.6,
+        "score": 33,
         "signals": {
           "coverage": 0,
-          "engagement": 17.6,
+          "engagement": 18,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -328,10 +328,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.1,
+        "score": 32.2,
         "signals": {
           "coverage": 0,
-          "engagement": 24.6,
+          "engagement": 24.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -342,6 +342,40 @@
         ],
         "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-47eb41ac0dc6a26bae42",
+        "title": "OpenAI寻求扩大银行信贷额度 部分银行对增加AI行业风险敞口持谨慎态度",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612163957211648.html",
+        "summary": "据知情人士透露，OpenAI近几周已接洽多家银行，希望扩大其信贷额度，但遭到部分银行抵制。一些银行对增加对人工智能企业的风险敞口持谨慎态度，原因是相关企业实现盈利仍需较长时间。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-16T15:06:24.000Z",
+        "date": "2026-12-16",
+        "time": "23:06",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612163957211648.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能",
+          "银行"
+        ],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-724fd40fece22db1b2e2",
@@ -373,7 +407,7 @@
         "sectors": [
           "新能源"
         ],
-        "rank": 11,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -406,7 +440,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 12,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -427,10 +461,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 28.4,
+        "score": 28.5,
         "signals": {
           "coverage": 0,
-          "engagement": 20.9,
+          "engagement": 21,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -439,7 +473,7 @@
         "sectors": [
           "新能源"
         ],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -460,10 +494,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 27.8,
+        "score": 28,
         "signals": {
           "coverage": 0,
-          "engagement": 20.3,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -472,7 +506,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 14,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -507,7 +541,7 @@
         },
         "category": "海外",
         "sectors": [],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -528,41 +562,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 27.3,
+        "score": 27.2,
         "signals": {
           "coverage": 0,
-          "engagement": 24.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-ac0b9637e63db0614d17",
-        "title": "又一只“肉签”股公布中签率",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612163957041714.html",
-        "summary": "羲禾科技公布中签率。羲禾科技（688815）12月16日晚间公告，本次网上发行有效申购户数681.67万户，有效申购数量452.54亿股，因网上初步有效申购倍数超100倍，启动回拨机制，从网下回拨272.50万股至网上。回拨后，网下最终发行1670.97万股，占扣除战略配售后发…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-16T12:13:36.000Z",
-        "date": "2026-12-16",
-        "time": "20:13",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612163957041714.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.1,
+          "engagement": 24.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -590,10 +593,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 26.9,
+        "score": 27.1,
         "signals": {
           "coverage": 0,
-          "engagement": 19.4,
+          "engagement": 19.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -603,6 +606,37 @@
           "人工智能"
         ],
         "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ac0b9637e63db0614d17",
+        "title": "又一只“肉签”股公布中签率",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612163957041714.html",
+        "summary": "羲禾科技公布中签率。羲禾科技（688815）12月16日晚间公告，本次网上发行有效申购户数681.67万户，有效申购数量452.54亿股，因网上初步有效申购倍数超100倍，启动回拨机制，从网下回拨272.50万股至网上。回拨后，网下最终发行1670.97万股，占扣除战略配售后发…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-16T12:13:36.000Z",
+        "date": "2026-12-16",
+        "time": "20:13",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612163957041714.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 27,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -623,56 +657,25 @@
           }
         ],
         "sourceCount": 1,
-        "score": 26.9,
+        "score": 26.8,
         "signals": {
           "coverage": 0,
-          "engagement": 23.9,
+          "engagement": 23.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "海外",
         "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-21362bdbcaea9dcc15e8",
-        "title": "部分宽基ETF显著放量 中证500ETF嘉实（159922）成交额较上一日此时增近6倍",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612163956703450.html",
-        "summary": "数据显示，部分宽基ETF盘中显著放量，截至发稿，中证500ETF嘉实（159922）成交超15亿，环比上一日此时增近6倍，科创50ETF易方达（588080）成交超29亿，中证1000ETF广发（560010）成交超17亿，均较上一日此时增超2倍。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-16T02:36:27.000Z",
-        "date": "2026-12-16",
-        "time": "10:36",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612163956703450.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 26.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-16T14:12:46.838Z",
-    "collectedAt": "2026-12-16T14:12:46.838Z",
-    "latestPublishedAt": "2026-12-16T14:09:51.000Z",
-    "totalCandidates": 214,
-    "financeCandidates": 148,
+    "asOf": "2026-12-16T22:12:01.308Z",
+    "collectedAt": "2026-12-16T22:12:01.308Z",
+    "latestPublishedAt": "2026-12-16T15:59:28.000Z",
+    "totalCandidates": 237,
+    "financeCandidates": 158,
     "sources": [
       {
         "id": "cls",
@@ -680,8 +683,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 12,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -691,8 +694,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -702,7 +705,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -713,8 +716,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-16T14:12:46.838Z",
-        "lastSuccessAt": "2026-12-16T14:12:46.838Z",
+        "checkedAt": "2026-12-16T22:12:01.308Z",
+        "lastSuccessAt": "2026-12-16T22:12:01.308Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -730,8 +733,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-16T22:12:07.021Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-16T03:07:27.170Z"
