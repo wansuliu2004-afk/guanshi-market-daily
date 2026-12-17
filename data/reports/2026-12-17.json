@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-17",
   "cutoffAt": "2026-12-17T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-17T19:48:37.955Z",
   "createdAt": "2026-12-16T22:12:07.021Z",
-  "updatedAt": "2026-12-17T15:21:46.744Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-17T19:48:37.999Z",
+  "finalizedAt": "2026-12-17T19:48:37.999Z",
+  "status": "final",
   "news": {
     "date": "2026-12-17",
     "cutoffAt": "2026-12-17T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60,
+        "score": 60.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
+          "engagement": 23.3,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -46,41 +46,6 @@
           "人工智能"
         ],
         "rank": 1,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-a132c5b37d3afbbe24f1",
-        "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2565415",
-        "summary": "财联社12月17日电，芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”古尔斯比重申，他担心服务等类别的通胀形势恶化，而且人工智能(AI)基础设施建设热潮似乎正在…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-17T14:17:46.000Z",
-        "date": "2026-12-17",
-        "time": "22:17",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2565415"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612173958231815.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 50.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 2,
         "importance": "重磅"
       },
       {
@@ -105,10 +70,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.9,
+        "score": 59.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.2,
+          "engagement": 23.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -117,8 +82,80 @@
         "sectors": [
           "人工智能"
         ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-a132c5b37d3afbbe24f1",
+        "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2565415",
+        "summary": "财联社12月17日电，芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”古尔斯比重申，他担心服务等类别的通胀形势恶化，而且人工智能(AI)基础设施建设热潮似乎正在…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-17T14:17:46.000Z",
+        "date": "2026-12-17",
+        "time": "22:17",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2565415"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612173958231815.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 50.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [],
         "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-b5b7d890787830d5a1de",
+        "title": "美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2565424",
+        "summary": "财联社12月17日电，美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-17T14:34:24.000Z",
+        "date": "2026-12-17",
+        "time": "22:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2565424"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173958249155.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-6bd006c0ed272d0a23d2",
@@ -148,43 +185,6 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-b5b7d890787830d5a1de",
-        "title": "美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2565424",
-        "summary": "财联社12月17日电，美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-17T14:34:24.000Z",
-        "date": "2026-12-17",
-        "time": "22:34",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2565424"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958249155.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 46.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [
-          "银行"
-        ],
         "rank": 5,
         "importance": "关注"
       },
@@ -282,10 +282,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.6,
+        "score": 44.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.6,
+          "engagement": 19.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -481,20 +481,20 @@
         "importance": "一般"
       },
       {
-        "id": "topic-8f144d30f25a0b540a68",
-        "title": "克利夫兰联储主席哈马克：2027年还需再加息几次",
+        "id": "topic-428cfe5ea1c50254a034",
+        "title": "欧洲央行加息25个基点 符合市场预期",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612173958127828.html",
-        "summary": "克利夫兰联储主席哈马克表示，通胀一直较为广泛，且持续处于高位，2027年还需再加息几次。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612173958153031.html",
+        "summary": "欧洲央行加息25个基点，存款机制利率升至2.75%，为2025年1月以来新高，符合市场预期；主要再融资利率和边际贷款利率同步上调25个基点，分别升至2.9%和3.15%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T12:35:26.000Z",
+        "publishedAt": "2026-12-17T13:15:34.000Z",
         "date": "2026-12-17",
-        "time": "20:35",
+        "time": "21:15",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612173958127828.html"
+            "url": "https://finance.eastmoney.com/a/202612173958153031.html"
           }
         ],
         "sourceCount": 1,
@@ -506,7 +506,7 @@
           "emphasis": 0,
           "impact": 15
         },
-        "category": "行业",
+        "category": "政策",
         "sectors": [],
         "rank": 14,
         "importance": "一般"
@@ -547,37 +547,6 @@
         "importance": "一般"
       },
       {
-        "id": "topic-428cfe5ea1c50254a034",
-        "title": "欧洲央行加息25个基点 符合市场预期",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612173958153031.html",
-        "summary": "欧洲央行加息25个基点，存款机制利率升至2.75%，为2025年1月以来新高，符合市场预期；主要再融资利率和边际贷款利率同步上调25个基点，分别升至2.9%和3.15%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T13:15:34.000Z",
-        "date": "2026-12-17",
-        "time": "21:15",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958153031.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 39.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
         "id": "topic-7c2a9b5e3242e1e5223a",
         "title": "英国央行意外维持基准利率在4%不变",
         "source": "东方财富",
@@ -595,10 +564,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.2,
+        "score": 39.3,
         "signals": {
           "coverage": 0,
-          "engagement": 24.2,
+          "engagement": 24.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -607,6 +576,37 @@
         "sectors": [
           "银行"
         ],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-8f144d30f25a0b540a68",
+        "title": "克利夫兰联储主席哈马克：2027年还需再加息几次",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612173958127828.html",
+        "summary": "克利夫兰联储主席哈马克表示，通胀一直较为广泛，且持续处于高位，2027年还需再加息几次。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T12:35:26.000Z",
+        "date": "2026-12-17",
+        "time": "20:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612173958127828.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "行业",
+        "sectors": [],
         "rank": 17,
         "importance": "一般"
       },
@@ -665,10 +665,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.6,
+        "score": 38.9,
         "signals": {
           "coverage": 0,
-          "engagement": 23.6,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -696,10 +696,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.3,
+        "score": 38.6,
         "signals": {
           "coverage": 0,
-          "engagement": 23.3,
+          "engagement": 23.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -710,11 +710,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-17T15:21:35.433Z",
-    "collectedAt": "2026-12-17T15:21:35.433Z",
-    "latestPublishedAt": "2026-12-17T15:11:39.000Z",
-    "totalCandidates": 431,
-    "financeCandidates": 292,
+    "asOf": "2026-12-17T19:48:34.738Z",
+    "collectedAt": "2026-12-17T19:48:34.738Z",
+    "latestPublishedAt": "2026-12-17T15:59:38.000Z",
+    "totalCandidates": 444,
+    "financeCandidates": 304,
     "sources": [
       {
         "id": "cls",
@@ -722,8 +722,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -733,8 +733,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -744,7 +744,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -755,8 +755,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -772,8 +772,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-17T19:48:37.999Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-16T22:12:02.313Z"

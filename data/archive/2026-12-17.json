@@ -1,48 +1,12 @@
 {
   "date": "2026-12-17",
   "cutoffAt": "2026-12-17T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-16T22:12:06.917Z",
-  "lastSavedAt": "2026-12-17T15:21:46.082Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-17T19:48:37.955Z",
+  "sealedAt": "2026-12-17T19:48:34.727Z",
   "news": {
     "items": [
-      {
-        "id": "topic-d753039d98c774c03be9",
-        "title": "美股纳指高开1.8% 英伟达大涨超6%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2565420",
-        "summary": "美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfs…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T14:31:03.000Z",
-        "date": "2026-12-17",
-        "time": "22:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2565420"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958244240.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 75.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 27.9,
-          "recency": 23.3,
-          "emphasis": 6.5
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 1,
-        "importance": "重磅"
-      },
       {
         "id": "topic-f9fc1f209bf91a7db588",
         "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
@@ -65,11 +29,47 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.5,
+        "score": 75,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17,
-          "recency": 24.6,
+          "engagement": 27.8,
+          "recency": 23.3,
+          "emphasis": 6.5
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-d753039d98c774c03be9",
+        "title": "美股纳指高开1.8% 英伟达大涨超6%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2565420",
+        "summary": "美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfs…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T14:31:03.000Z",
+        "date": "2026-12-17",
+        "time": "22:31",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2565420"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173958244240.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 74.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28,
+          "recency": 22.1,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -77,40 +77,6 @@
           "人工智能"
         ],
         "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-a132c5b37d3afbbe24f1",
-        "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2565415",
-        "summary": "财联社12月17日电，芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”古尔斯比重申，他担心服务等类别的通胀形势恶化，而且人工智能(AI)基础设施建设热潮似乎正在…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-17T14:17:46.000Z",
-        "date": "2026-12-17",
-        "time": "22:17",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2565415"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612173958231815.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 62.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 22,
-          "recency": 22.9,
-          "emphasis": 0
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -135,17 +101,51 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.1,
+        "score": 61.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.2,
-          "recency": 23.4,
+          "engagement": 21.5,
+          "recency": 22.2,
           "emphasis": 0
         },
         "category": "宏观",
         "sectors": [
           "银行"
         ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-a132c5b37d3afbbe24f1",
+        "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2565415",
+        "summary": "财联社12月17日电，芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”古尔斯比重申，他担心服务等类别的通胀形势恶化，而且人工智能(AI)基础设施建设热潮似乎正在…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-17T14:17:46.000Z",
+        "date": "2026-12-17",
+        "time": "22:17",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2565415"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612173958231815.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 60.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.5,
+          "recency": 21.7,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [],
         "rank": 4,
         "importance": "关注"
       },
@@ -171,11 +171,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.1,
+        "score": 55.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 25,
-          "recency": 13.6,
+          "recency": 12.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -183,42 +183,6 @@
           "新能源"
         ],
         "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-736fc68a8b500a18506c",
-        "title": "寒武纪：公司相关芯片支持超节点技术",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2564953",
-        "summary": "财联社12月17日电，寒武纪在互动平台表示，公司相关芯片支持超节点技术。公司围绕面向大模型的芯片平台项目、面向大模型的软件平台项目等重点方向，保持高质量研发投入，持续推动智能芯片产品、基础系统软件平台的迭代升级与优化，深化软硬件协同优化能力，巩固并扩大公司在人工智能算力领域的技…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-17T08:25:37.000Z",
-        "date": "2026-12-17",
-        "time": "16:25",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2564953"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173957935044.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.6,
-          "recency": 14,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 6,
         "importance": "关注"
       },
       {
@@ -243,15 +207,51 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.8,
+        "score": 54.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.2,
-          "recency": 8.1,
+          "recency": 7.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-736fc68a8b500a18506c",
+        "title": "寒武纪：公司相关芯片支持超节点技术",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2564953",
+        "summary": "财联社12月17日电，寒武纪在互动平台表示，公司相关芯片支持超节点技术。公司围绕面向大模型的芯片平台项目、面向大模型的软件平台项目等重点方向，保持高质量研发投入，持续推动智能芯片产品、基础系统软件平台的迭代升级与优化，深化软硬件协同优化能力，巩固并扩大公司在人工智能算力领域的技…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-17T08:25:37.000Z",
+        "date": "2026-12-17",
+        "time": "16:25",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2564953"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173957935044.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.2,
+          "recency": 13.3,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [
+          "半导体"
+        ],
         "rank": 7,
         "importance": "关注"
       },
@@ -277,11 +277,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.7,
+        "score": 53,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.5,
-          "recency": 13.7,
+          "recency": 13,
           "emphasis": 0
         },
         "category": "公司",
@@ -311,11 +311,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.2,
+        "score": 52.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.5,
-          "recency": 8.2,
+          "recency": 7.8,
           "emphasis": 0
         },
         "category": "公司",
@@ -345,11 +345,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.4,
+        "score": 52,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.7,
-          "recency": 8.2,
+          "recency": 7.8,
           "emphasis": 0
         },
         "category": "行业",
@@ -381,11 +381,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.1,
+        "score": 51.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.8,
-          "recency": 13.8,
+          "recency": 13,
           "emphasis": 0
         },
         "category": "海外",
@@ -417,11 +417,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.6,
+        "score": 51.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 25.8,
-          "recency": 8.3,
+          "recency": 7.8,
           "emphasis": 0
         },
         "category": "政策",
@@ -429,66 +429,6 @@
           "食品饮料"
         ],
         "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-428cfe5ea1c50254a034",
-        "title": "欧洲央行加息25个基点 符合市场预期",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612173958153031.html",
-        "summary": "欧洲央行加息25个基点，存款机制利率升至2.75%，为2025年1月以来新高，符合市场预期；主要再融资利率和边际贷款利率同步上调25个基点，分别升至2.9%和3.15%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T13:15:34.000Z",
-        "date": "2026-12-17",
-        "time": "21:15",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958153031.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.2,
-          "recency": 21,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b40b0647fc9c251a7b09",
-        "title": "美联储古尔斯比：美联储的职责与股市无关",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612173958192716.html",
-        "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T13:51:03.000Z",
-        "date": "2026-12-17",
-        "time": "21:51",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612173958192716.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28,
-          "recency": 22,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 14,
         "importance": "一般"
       },
       {
@@ -513,48 +453,138 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50,
+        "score": 49.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.2,
-          "recency": 8.3,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [
           "医药生物"
         ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-95baf38076af92b1a175",
+        "title": "Wolfspeed美股盘前飙升逾34%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612173958231551.html",
+        "summary": "全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T14:17:06.000Z",
+        "date": "2026-12-17",
+        "time": "22:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173958231551.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.6,
+          "recency": 21.7,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-b40b0647fc9c251a7b09",
+        "title": "美联储古尔斯比：美联储的职责与股市无关",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612173958192716.html",
+        "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T13:51:03.000Z",
+        "date": "2026-12-17",
+        "time": "21:51",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612173958192716.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.3,
+          "recency": 20.9,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
         "rank": 15,
         "importance": "一般"
       },
       {
-        "id": "topic-98f172c4c4ebf79d6fa0",
-        "title": "国家发改委：12月15—16日全国用电负荷连创冬季历史新高",
+        "id": "topic-428cfe5ea1c50254a034",
+        "title": "欧洲央行加息25个基点 符合市场预期",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612173958137163.html",
-        "summary": "受超强厄尔尼诺带来的寒潮天气影响，12月15—16日全国用电负荷连创冬季历史新高，最高达14.64亿千瓦，较上个冬季极值提高3100万千瓦。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612173958153031.html",
+        "summary": "欧洲央行加息25个基点，存款机制利率升至2.75%，为2025年1月以来新高，符合市场预期；主要再融资利率和边际贷款利率同步上调25个基点，分别升至2.9%和3.15%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T12:51:42.000Z",
+        "publishedAt": "2026-12-17T13:15:34.000Z",
         "date": "2026-12-17",
-        "time": "20:51",
+        "time": "21:15",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958137163.html"
+            "url": "https://finance.eastmoney.com/a/202612173958153031.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.9,
+        "score": 49.2,
         "signals": {
           "coverage": 0,
-          "engagement": 29.6,
-          "recency": 20.3,
+          "engagement": 29.3,
+          "recency": 19.9,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
         "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-d29d52cf473ac01fb635",
+        "title": "卢特尼克称此前不知道特朗普买卖英伟达股票",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612173958287862.html",
+        "publishedAt": "2026-12-17T15:45:49.000Z",
+        "date": "2026-12-17",
+        "time": "23:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173958287862.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.5,
+          "recency": 24.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -579,18 +609,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.7,
+        "score": 49,
         "signals": {
           "coverage": 17.5,
           "engagement": 18.3,
-          "recency": 13.8,
+          "recency": 13.1,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-98f172c4c4ebf79d6fa0",
+        "title": "国家发改委：12月15—16日全国用电负荷连创冬季历史新高",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612173958137163.html",
+        "summary": "受超强厄尔尼诺带来的寒潮天气影响，12月15—16日全国用电负荷连创冬季历史新高，最高达14.64亿千瓦，较上个冬季极值提高3100万千瓦。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T12:51:42.000Z",
+        "date": "2026-12-17",
+        "time": "20:51",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612173958137163.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.7,
+          "recency": 19.2,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -611,84 +671,24 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.6,
+        "score": 48.8,
         "signals": {
           "coverage": 0,
-          "engagement": 28.4,
-          "recency": 21.2,
+          "engagement": 28.7,
+          "recency": 20.1,
           "emphasis": 0
         },
         "category": "政策",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-95baf38076af92b1a175",
-        "title": "Wolfspeed美股盘前飙升逾34%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612173958231551.html",
-        "summary": "全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T14:17:06.000Z",
-        "date": "2026-12-17",
-        "time": "22:17",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958231551.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.3,
-          "recency": 22.9,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-813cc899af09b4131b57",
-        "title": "应对美国海上封锁 伊朗谋求开辟贸易新通道",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612173958195889.html",
-        "summary": "伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T13:56:03.000Z",
-        "date": "2026-12-17",
-        "time": "21:56",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612173958195889.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27,
-          "recency": 22.2,
-          "emphasis": 0
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-17T15:21:35.433Z",
-    "collectedAt": "2026-12-17T15:21:35.433Z",
-    "latestPublishedAt": "2026-12-17T15:11:39.000Z",
-    "totalCandidates": 431,
-    "financeCandidates": 292,
+    "asOf": "2026-12-17T19:48:34.738Z",
+    "collectedAt": "2026-12-17T19:48:34.738Z",
+    "latestPublishedAt": "2026-12-17T15:59:38.000Z",
+    "totalCandidates": 444,
+    "financeCandidates": 304,
     "sources": [
       {
         "id": "cls",
@@ -696,8 +696,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -707,8 +707,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -718,7 +718,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -729,8 +729,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-17T15:21:35.433Z",
-        "lastSuccessAt": "2026-12-17T15:21:35.433Z",
+        "checkedAt": "2026-12-17T19:48:34.738Z",
+        "lastSuccessAt": "2026-12-17T19:48:34.738Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -748,7 +748,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-17",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-17T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-17",
@@ -4321,5 +4322,12 @@
       "status": "locked",
       "lockedAt": "2026-12-16T22:12:06.658Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-17T16:00:00.000Z",
+    "completedAt": "2026-12-17T19:48:37.955Z",
+    "newsCollectedAt": "2026-12-17T19:48:34.738Z",
+    "marketCollectedAt": "2026-12-17T15:21:35.472Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
