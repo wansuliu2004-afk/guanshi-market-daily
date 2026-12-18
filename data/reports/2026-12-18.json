@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-18",
   "cutoffAt": "2026-12-18T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-18T19:28:52.969Z",
   "createdAt": "2026-12-17T19:48:37.999Z",
-  "updatedAt": "2026-12-18T14:58:24.392Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-18T19:28:53.003Z",
+  "finalizedAt": "2026-12-18T19:28:53.003Z",
+  "status": "final",
   "news": {
     "date": "2026-12-18",
     "cutoffAt": "2026-12-18T16:00:00.000Z",
@@ -36,7 +36,7 @@
         "score": 68.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.7,
+          "engagement": 19.6,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -71,10 +71,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.9,
+        "score": 61,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.7,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -108,10 +108,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.5,
+        "score": 52.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -143,10 +143,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.6,
+        "score": 50,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.1,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -180,10 +180,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45,
+        "score": 44.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -250,10 +250,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44,
+        "score": 44.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.5,
+          "engagement": 23.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -322,10 +322,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 42.9,
+        "score": 42.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 13.4,
+          "engagement": 13.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -526,10 +526,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.9,
+        "score": 39,
         "signals": {
           "coverage": 0,
-          "engagement": 23.9,
+          "engagement": 24,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -559,10 +559,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.8,
+        "score": 38.9,
         "signals": {
           "coverage": 0,
-          "engagement": 23.8,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -570,6 +570,68 @@
         "category": "政策",
         "sectors": [],
         "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-397a9fab25e24630f823",
+        "title": "商务部称将落实中美关税休战安排进一步延期 外交部：没有更多信息补充",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612183958995821.html",
+        "summary": "12月18日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中国商务部发言人表示，将落实去年在吉隆坡与美方达成的关税休战安排的进一步延期。外交部对此是否有更多细节可以提供？能否确认目前1月10日的期限将予以延长？对此，郭嘉昆表示：“正如你所说，中方主管部门已经就此作出了表态…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-18T07:35:17.000Z",
+        "date": "2026-12-18",
+        "time": "15:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612183958995821.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-1f456f02cea1d020769d",
+        "title": "欧洲央行年内第三次加息！明年通胀预期从2.5%大幅上调至3.1%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612173958262556.html",
+        "summary": "北京时间周四晚间，欧洲央行公布年内最后一份利率决议，如期宣布加息25个基点，同时大幅上调明年的通胀预期，警告始于今年3月的能源冲击比此前预想得更加持久。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-17T21:35:37.000Z",
+        "date": "2026-12-18",
+        "time": "05:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612173958262556.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 37.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -594,10 +656,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.2,
+        "score": 37.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.7,
+          "engagement": 17.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -606,68 +668,6 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-397a9fab25e24630f823",
-        "title": "商务部称将落实中美关税休战安排进一步延期 外交部：没有更多信息补充",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612183958995821.html",
-        "summary": "12月18日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中国商务部发言人表示，将落实去年在吉隆坡与美方达成的关税休战安排的进一步延期。外交部对此是否有更多细节可以提供？能否确认目前1月10日的期限将予以延长？对此，郭嘉昆表示：“正如你所说，中方主管部门已经就此作出了表态…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-18T07:35:17.000Z",
-        "date": "2026-12-18",
-        "time": "15:35",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612183958995821.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 38.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1f456f02cea1d020769d",
-        "title": "欧洲央行年内第三次加息！明年通胀预期从2.5%大幅上调至3.1%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612173958262556.html",
-        "summary": "北京时间周四晚间，欧洲央行公布年内最后一份利率决议，如期宣布加息25个基点，同时大幅上调明年的通胀预期，警告始于今年3月的能源冲击比此前预想得更加持久。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-17T21:35:37.000Z",
-        "date": "2026-12-18",
-        "time": "05:35",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612173958262556.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 37.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
@@ -703,11 +703,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-18T14:58:04.950Z",
-    "collectedAt": "2026-12-18T14:58:04.950Z",
-    "latestPublishedAt": "2026-12-18T14:56:35.000Z",
-    "totalCandidates": 442,
-    "financeCandidates": 291,
+    "asOf": "2026-12-18T19:28:49.176Z",
+    "collectedAt": "2026-12-18T19:28:49.176Z",
+    "latestPublishedAt": "2026-12-18T15:59:58.000Z",
+    "totalCandidates": 456,
+    "financeCandidates": 301,
     "sources": [
       {
         "id": "cls",
@@ -715,9 +715,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-18T14:58:04.950Z",
-        "lastSuccessAt": "2026-12-18T14:58:04.950Z",
-        "count": 9,
+        "checkedAt": "2026-12-18T19:28:49.176Z",
+        "lastSuccessAt": "2026-12-18T19:28:49.176Z",
+        "count": 13,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -726,8 +726,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-18T14:58:04.950Z",
-        "lastSuccessAt": "2026-12-18T14:58:04.950Z",
+        "checkedAt": "2026-12-18T19:28:49.176Z",
+        "lastSuccessAt": "2026-12-18T19:28:49.176Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -737,7 +737,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-18T14:58:04.950Z",
+        "checkedAt": "2026-12-18T19:28:49.176Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -748,8 +748,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-18T14:58:04.950Z",
-        "lastSuccessAt": "2026-12-18T14:58:04.950Z",
+        "checkedAt": "2026-12-18T19:28:49.176Z",
+        "lastSuccessAt": "2026-12-18T19:28:49.176Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -765,8 +765,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-18T19:28:53.003Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-17T19:48:35.540Z"
