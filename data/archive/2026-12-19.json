@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
   "cutoffAt": "2026-12-19T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-18T19:28:52.873Z",
-  "lastSavedAt": "2026-12-19T13:12:26.203Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-19T17:36:58.393Z",
+  "sealedAt": "2026-12-19T17:36:49.935Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 72.7,
+        "score": 68.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 19.7,
+          "recency": 15.6,
           "emphasis": 6.5
         },
         "category": "政策",
@@ -41,6 +41,78 @@
           "人工智能"
         ],
         "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-2892c7e74421117dcb43",
+        "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566869",
+        "summary": "财联社12月19日电，2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。一是协助成员国就人工智能发展战略、政策法规等开展经验交流。二是支持成员国部署、训练主权大模型，…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T13:08:34.000Z",
+        "date": "2026-12-19",
+        "time": "21:08",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566869"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959778888.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 67.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.9,
+          "recency": 19.7,
+          "emphasis": 6.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-88da1bcc1cb5a5c76ecb",
+        "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566865",
+        "summary": "财联社12月19日电，据中国联通消息，12月18日至19日，中国联通召开2027年工作会议，总结2026年工作，部署2027年任务。会议明确，2027年将继续锚定四大赛道，升级中国联通企业发展图谱体系。扎实做好九个方面工作，其中包括，守“连接”，拓展全域泛在智能新空间，重点是强…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T13:41:12.000Z",
+        "date": "2026-12-19",
+        "time": "21:41",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566865"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959776077.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 64.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 26.4,
+          "recency": 20.6,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -65,258 +137,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 67.2,
+        "score": 64.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.3,
-          "recency": 24.3,
+          "engagement": 27.5,
+          "recency": 19.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-9a1934d2d23bbd719077",
-        "title": "美法官裁决要求联邦政府向更多进口商退还关税",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959752621.html",
-        "summary": "据新华社，美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T08:12:50.000Z",
-        "date": "2026-12-19",
-        "time": "16:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959752621.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566826"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 25.4,
-          "recency": 16.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-da528bdfb15ebf751c39",
-        "title": "河南：加快能源绿色低碳发展 目标到2030年全省新增用电量由新增清洁能源电量覆盖",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566781",
-        "summary": "财联社12月19日电，河南省人民政府印发美丽河南建设“十五五”规划，规划提出，加快能源绿色低碳发展。推进化石能源清洁高效利用和安全可靠有序替代，落实国家煤炭消费总量控制要求，合理控制煤电装机规模和发电量，重点削减非电行业用煤，基本完成平原地区农村居民清洁取暖改造、农用散煤清洁能…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T04:57:59.000Z",
-        "date": "2026-12-19",
-        "time": "12:57",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566781"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959729923.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 12.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-8a80cfed6867a1feb524",
-        "title": "广西：加快推动向海经济高质量发展",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566845",
-        "summary": "财联社12月19日电，12月18日，广西壮族自治区党委书记陈刚在百色市田东县主持召开全区向海经济高质量发展工作推进会（沿江片区）。自治区党委副书记、自治区主席韦韬出席推进会并讲话。陈刚强调，要立足现有基础，坚定不移推进制造业十大现代化支柱产业发展，加快推进“叶脉式”向海产业布局…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T09:35:35.000Z",
-        "date": "2026-12-19",
-        "time": "17:35",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566845"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959759219.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 58.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 22.7,
-          "recency": 18.5,
-          "emphasis": 0
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-dd3fd77de1a9a25bd9a7",
-        "title": "世界人工智能合作组织进入实体化运行新阶段",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959759131.html",
-        "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T09:12:23.000Z",
-        "date": "2026-12-19",
-        "time": "17:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959759131.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566844"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 57,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21.5,
-          "recency": 17.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-bf2c56c6a1a5e682a8bf",
-        "title": "江淮汽车：诚恳接受调查结论 立即启动召回工作",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566733",
-        "summary": "财联社12月19日电，江淮汽车12月19日发布声明：联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报已发布，我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。江淮汽车称，我们将以更严格的要求，持续为用户提供更加安全优质的产品和服务。江淮汽车称，我们对…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T01:33:22.000Z",
-        "date": "2026-12-19",
-        "time": "09:33",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566733"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959701347.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 56.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 9.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-27b3df6ca2905653febb",
-        "title": "国产首款20%浓度皮下注射人免疫球蛋白上市",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566797",
-        "summary": "财联社12月19日电，皮下注射人免疫球蛋白（天坛维安®）上市会在北京举行。该产品由国药天坛旗下成都蓉生药业有限责任公司研制生产，于今年6月获得国家药品监督管理局上市许可批准，适用于2岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是国内首款获批上市的20%浓度皮下注射人免疫球…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T05:57:41.000Z",
-        "date": "2026-12-19",
-        "time": "13:57",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566797"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959736992.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.7,
-          "recency": 13.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-d8180bc03d7567286752",
-        "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566693",
-        "summary": "1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能需要进一步上调，以保持经济平衡。 4、美国参议员沃伦表示，她明",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-18T22:10:13.000Z",
-        "date": "2026-12-19",
-        "time": "06:10",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566693"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612193959504648.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 55.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.7,
-          "recency": 7.1,
-          "emphasis": 6.5
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 9,
         "importance": "关注"
       },
       {
@@ -341,51 +173,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.1,
+        "score": 61.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.5,
-          "recency": 19.2,
+          "engagement": 29.3,
+          "recency": 15.2,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 10,
+        "rank": 5,
         "importance": "关注"
-      },
-      {
-        "id": "topic-e5e426d27471df02e909",
-        "title": "有意出售麦当劳中国部分股权？中信资本回应",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959735743.html",
-        "summary": "入股麦当劳中国逾九年，中信资本传出考虑出售部分股权的消息。12月18日，据外媒报道，中信资本正考虑出售麦当劳中国业务股权，并预期从出售所得中动用约5000万美元偿还债务。对于上述传闻，中信资本方面回应称，不对市场传闻置评。另有消息人士称，麦当劳中国的控股股东依然会是中信资本联合…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T05:36:30.000Z",
-        "date": "2026-12-19",
-        "time": "13:36",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959735743.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566792"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 54.6,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 23.8,
-          "recency": 13.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
       },
       {
         "id": "topic-a43da759047c69058991",
@@ -409,17 +207,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.3,
+        "score": 60.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.2,
-          "recency": 20.7,
+          "engagement": 26.3,
+          "recency": 16.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
-        "importance": "一般"
+        "rank": 6,
+        "importance": "关注"
       },
       {
         "id": "topic-37cdf3a8cd60516380aa",
@@ -443,18 +241,292 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.9,
+        "score": 59.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.4,
-          "recency": 21.1,
+          "engagement": 25.6,
+          "recency": 16.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-da528bdfb15ebf751c39",
+        "title": "河南：加快能源绿色低碳发展 目标到2030年全省新增用电量由新增清洁能源电量覆盖",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566781",
+        "summary": "财联社12月19日电，河南省人民政府印发美丽河南建设“十五五”规划，规划提出，加快能源绿色低碳发展。推进化石能源清洁高效利用和安全可靠有序替代，落实国家煤炭消费总量控制要求，合理控制煤电装机规模和发电量，重点削减非电行业用煤，基本完成平原地区农村居民清洁取暖改造、农用散煤清洁能…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T04:57:59.000Z",
+        "date": "2026-12-19",
+        "time": "12:57",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566781"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959729923.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 55.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 27.8,
+          "recency": 10,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-8a80cfed6867a1feb524",
+        "title": "广西：加快推动向海经济高质量发展",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566845",
+        "summary": "财联社12月19日电，12月18日，广西壮族自治区党委书记陈刚在百色市田东县主持召开全区向海经济高质量发展工作推进会（沿江片区）。自治区党委副书记、自治区主席韦韬出席推进会并讲话。陈刚强调，要立足现有基础，坚定不移推进制造业十大现代化支柱产业发展，加快推进“叶脉式”向海产业布局…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T09:35:35.000Z",
+        "date": "2026-12-19",
+        "time": "17:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566845"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959759219.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.3,
+          "recency": 14.7,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-bf2c56c6a1a5e682a8bf",
+        "title": "江淮汽车：诚恳接受调查结论 立即启动召回工作",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566733",
+        "summary": "财联社12月19日电，江淮汽车12月19日发布声明：联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报已发布，我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。江淮汽车称，我们将以更严格的要求，持续为用户提供更加安全优质的产品和服务。江淮汽车称，我们对…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T01:33:22.000Z",
+        "date": "2026-12-19",
+        "time": "09:33",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566733"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959701347.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29.2,
+          "recency": 7.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-d8180bc03d7567286752",
+        "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566693",
+        "summary": "1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能需要进一步上调，以保持经济平衡。 4、美国参议员沃伦表示，她明",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-18T22:10:13.000Z",
+        "date": "2026-12-19",
+        "time": "06:10",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566693"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612193959504648.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.6,
+          "recency": 5.7,
+          "emphasis": 6.5
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-9a1934d2d23bbd719077",
+        "title": "美法官裁决要求联邦政府向更多进口商退还关税",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959752621.html",
+        "summary": "据新华社，美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T08:12:50.000Z",
+        "date": "2026-12-19",
+        "time": "16:12",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959752621.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566826"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 53.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.7,
+          "recency": 13.1,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-27b3df6ca2905653febb",
+        "title": "国产首款20%浓度皮下注射人免疫球蛋白上市",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566797",
+        "summary": "财联社12月19日电，皮下注射人免疫球蛋白（天坛维安®）上市会在北京举行。该产品由国药天坛旗下成都蓉生药业有限责任公司研制生产，于今年6月获得国家药品监督管理局上市许可批准，适用于2岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是国内首款获批上市的20%浓度皮下注射人免疫球…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T05:57:41.000Z",
+        "date": "2026-12-19",
+        "time": "13:57",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566797"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959736992.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 52.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.6,
+          "recency": 10.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
         "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-dd3fd77de1a9a25bd9a7",
+        "title": "世界人工智能合作组织进入实体化运行新阶段",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959759131.html",
+        "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T09:12:23.000Z",
+        "date": "2026-12-19",
+        "time": "17:12",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959759131.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566844"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 50,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.3,
+          "recency": 14.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e5e426d27471df02e909",
+        "title": "有意出售麦当劳中国部分股权？中信资本回应",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959735743.html",
+        "summary": "入股麦当劳中国逾九年，中信资本传出考虑出售部分股权的消息。12月18日，据外媒报道，中信资本正考虑出售麦当劳中国业务股权，并预期从出售所得中动用约5000万美元偿还债务。对于上述传闻，中信资本方面回应称，不对市场传闻置评。另有消息人士称，麦当劳中国的控股股东依然会是中信资本联合…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T05:36:30.000Z",
+        "date": "2026-12-19",
+        "time": "13:36",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959735743.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566792"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20.5,
+          "recency": 10.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -479,16 +551,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.8,
+        "score": 47.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.1,
-          "recency": 13.2,
+          "engagement": 19.8,
+          "recency": 10.4,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -513,50 +585,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53,
+        "score": 47,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.3,
-          "recency": 13.2,
+          "engagement": 19,
+          "recency": 10.5,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-df4ace8252ff70dd49a6",
-        "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566702",
-        "summary": "财联社12月19日电，甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示，绿辣椒（Green Chile）管道目前计划投运日期为5月17日。此前目标时间为2月1日，这也是该项目继…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-18T23:31:41.000Z",
-        "date": "2026-12-19",
-        "time": "07:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566702"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959532117.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 50.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 24.6,
-          "recency": 8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -581,45 +619,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.9,
+        "score": 46.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.7,
-          "recency": 8.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-60b87401a5a16b036fcf",
-        "title": "亚马逊拟投资Vistra宾州核电项目",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566710",
-        "summary": "财联社12月19日电，亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。 文件显示，这批小型模块化反应堆总装机最高960兆瓦，采用X-Energy的Xe-100机组，厂址设在Vistra的比弗谷电站，地处匹…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T00:41:44.000Z",
-        "date": "2026-12-19",
-        "time": "08:41",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566710"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959695844.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 45.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 19.5,
-          "recency": 8.8,
+          "engagement": 22.3,
+          "recency": 6.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -628,80 +632,75 @@
         "importance": "一般"
       },
       {
-        "id": "topic-831ddba3946375888389",
-        "title": "住房消费政策“组合拳”持续发力",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959772396.html",
-        "summary": "今年以来，各地持续释放住房需求支持政策，从上调住房公积金贷款额度，到落地住房贷款贴息，再到稳步推进现房销售制度，一系列举措加速落地，持续激活住房消费潜力。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T11:58:24.000Z",
+        "id": "topic-df4ace8252ff70dd49a6",
+        "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566702",
+        "summary": "财联社12月19日电，甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示，绿辣椒（Green Chile）管道目前计划投运日期为5月17日。此前目标时间为2月1日，这也是该项目继…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-18T23:31:41.000Z",
         "date": "2026-12-19",
-        "time": "19:58",
+        "time": "07:31",
         "relatedSources": [
           {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566702"
+          },
+          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959772396.html"
+            "url": "https://finance.eastmoney.com/a/202612193959532117.html"
           }
         ],
-        "sourceCount": 1,
-        "score": 44.1,
+        "sourceCount": 2,
+        "score": 45.1,
         "signals": {
-          "coverage": 0,
-          "engagement": 21.5,
-          "recency": 22.6,
+          "coverage": 17.5,
+          "engagement": 21.2,
+          "recency": 6.3,
           "emphasis": 0
         },
-        "category": "政策",
-        "sectors": [
-          "房地产",
-          "食品饮料"
-        ],
+        "category": "行业",
+        "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-8aeafa3ae94d7fc836be",
-        "title": "中国汽车工业协会：吸取经验教训 做好消费者权益保障",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566718",
-        "summary": "财联社12月19日电，中国汽车工业协会相关负责人表示，汽车制动系统是行驶安全的重要保证，尊界事件社会反响巨大，说明今天的消费者对汽车的安全性能高度关注，建议企业积极解决问题、吸取经验教训、做好消费者权益保障。作为一个技术问题，汽车安全设计是有严谨的系统程序保障的，也有严格的仿真…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T01:14:35.000Z",
+        "id": "topic-48701720b81b38bfbd65",
+        "title": "2027年超长期特别国债：第四年续接“两重”“两新”",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bond.eastmoney.com/a/202612193959777311.html",
+        "summary": "2026年12月召开的中央经济工作会议在部署2027年经济工作时提出，加快推进“十五五”规划109项重大工程项目和“六张网”规划建设，优化用好新型政策性金融工具。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T15:50:51.000Z",
         "date": "2026-12-19",
-        "time": "09:14",
+        "time": "23:50",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566718"
-          },
-          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959699645.html"
+            "url": "https://bond.eastmoney.com/a/202612193959777311.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 44.1,
+        "sourceCount": 1,
+        "score": 45,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 17.3,
-          "recency": 9.2,
+          "coverage": 0,
+          "engagement": 20.3,
+          "recency": 24.7,
           "emphasis": 0
         },
-        "category": "行业",
-        "sectors": [
-          "食品饮料"
-        ],
+        "category": "宏观",
+        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-19T13:12:02.889Z",
-    "collectedAt": "2026-12-19T13:12:02.889Z",
-    "latestPublishedAt": "2026-12-19T13:08:34.000Z",
-    "totalCandidates": 395,
-    "financeCandidates": 220,
+    "asOf": "2026-12-19T17:36:49.938Z",
+    "collectedAt": "2026-12-19T17:36:49.938Z",
+    "latestPublishedAt": "2026-12-19T15:50:51.000Z",
+    "totalCandidates": 414,
+    "financeCandidates": 225,
     "sources": [
       {
         "id": "cls",
@@ -709,8 +708,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 20,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -720,8 +719,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -731,7 +730,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -742,8 +741,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -761,7 +760,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-19",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-19T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-19",
@@ -1796,5 +1796,12 @@
       "status": "waiting",
       "lockedAt": null
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-19T16:00:00.000Z",
+    "completedAt": "2026-12-19T17:36:58.393Z",
+    "newsCollectedAt": "2026-12-19T17:36:49.938Z",
+    "marketCollectedAt": "2026-12-19T13:12:03.056Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
