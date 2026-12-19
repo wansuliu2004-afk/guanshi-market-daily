@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-19",
   "cutoffAt": "2026-12-19T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-19T17:36:58.393Z",
   "createdAt": "2026-12-18T19:28:53.003Z",
-  "updatedAt": "2026-12-19T13:12:27.051Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-19T17:36:58.429Z",
+  "finalizedAt": "2026-12-19T17:36:58.429Z",
+  "status": "final",
   "news": {
     "date": "2026-12-19",
     "cutoffAt": "2026-12-19T16:00:00.000Z",
@@ -70,10 +70,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 69.3,
+        "score": 69.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20.6,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -81,6 +81,43 @@
         "category": "海外",
         "sectors": [],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-2892c7e74421117dcb43",
+        "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566869",
+        "summary": "财联社12月19日电，2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。一是协助成员国就人工智能发展战略、政策法规等开展经验交流。二是支持成员国部署、训练主权大模型，…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T13:08:34.000Z",
+        "date": "2026-12-19",
+        "time": "21:08",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566869"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959778888.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 61.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.9,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -105,18 +142,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.3,
+        "score": 56.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 7.5,
+          "engagement": 7.4,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-9a1934d2d23bbd719077",
@@ -140,17 +177,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.7,
+        "score": 51.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.2,
+          "engagement": 18.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "行业",
         "sectors": [],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -175,17 +212,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.4,
+        "score": 48.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.9,
+          "engagement": 18.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -210,10 +247,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 46.1,
+        "score": 48,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.1,
+          "engagement": 23,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -222,28 +259,102 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
-        "id": "topic-da528bdfb15ebf751c39",
-        "title": "河南：加快能源绿色低碳发展 目标到2030年全省新增用电量由新增清洁能源电量覆盖",
+        "id": "topic-88da1bcc1cb5a5c76ecb",
+        "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566781",
-        "summary": "财联社12月19日电，河南省人民政府印发美丽河南建设“十五五”规划，规划提出，加快能源绿色低碳发展。推进化石能源清洁高效利用和安全可靠有序替代，落实国家煤炭消费总量控制要求，合理控制煤电装机规模和发电量，重点削减非电行业用煤，基本完成平原地区农村居民清洁取暖改造、农用散煤清洁能…",
+        "sourceUrl": "https://www.cls.cn/detail/2566865",
+        "summary": "财联社12月19日电，据中国联通消息，12月18日至19日，中国联通召开2027年工作会议，总结2026年工作，部署2027年任务。会议明确，2027年将继续锚定四大赛道，升级中国联通企业发展图谱体系。扎实做好九个方面工作，其中包括，守“连接”，拓展全域泛在智能新空间，重点是强…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-19T04:57:59.000Z",
+        "publishedAt": "2026-12-19T13:41:12.000Z",
         "date": "2026-12-19",
-        "time": "12:57",
+        "time": "21:41",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566781"
+            "url": "https://www.cls.cn/detail/2566865"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959729923.html"
+            "url": "https://finance.eastmoney.com/a/202612193959776077.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-37cdf3a8cd60516380aa",
+        "title": "王毅出席世界人工智能合作组织理事会全体会议",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566854",
+        "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。 王毅表示，今年7月，习近平主席出席2026世界人工智能大会暨人工智能全球治理高级别会议，站在推动人类文明进步、增进各国共同福祉的高度，全面系统阐述中方在人工智能问题上的…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T11:08:41.000Z",
+        "date": "2026-12-19",
+        "time": "19:08",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566854"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959767334.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-c183eb30b0887a07a69b",
+        "title": "法国一军工企业工厂发生火灾 已致3人受伤",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959762147.html",
+        "summary": "当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T10:00:41.000Z",
+        "date": "2026-12-19",
+        "time": "18:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959762147.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566848"
           }
         ],
         "sourceCount": 2,
@@ -257,7 +368,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -292,82 +403,78 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
-        "id": "topic-dd3fd77de1a9a25bd9a7",
-        "title": "世界人工智能合作组织进入实体化运行新阶段",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959759131.html",
-        "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T09:12:23.000Z",
-        "date": "2026-12-19",
-        "time": "17:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959759131.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566844"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 42.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 17.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-ba88a871cc5cf562f426",
-        "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
+        "id": "topic-da528bdfb15ebf751c39",
+        "title": "河南：加快能源绿色低碳发展 目标到2030年全省新增用电量由新增清洁能源电量覆盖",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566805",
-        "summary": "财联社12月19日电，央行发布公告，为促进中国与葡语国家贸易投资便利化，进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用，中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。",
+        "sourceUrl": "https://www.cls.cn/detail/2566781",
+        "summary": "财联社12月19日电，河南省人民政府印发美丽河南建设“十五五”规划，规划提出，加快能源绿色低碳发展。推进化石能源清洁高效利用和安全可靠有序替代，落实国家煤炭消费总量控制要求，合理控制煤电装机规模和发电量，重点削减非电行业用煤，基本完成平原地区农村居民清洁取暖改造、农用散煤清洁能…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-19T07:01:44.000Z",
+        "publishedAt": "2026-12-19T04:57:59.000Z",
         "date": "2026-12-19",
-        "time": "15:01",
+        "time": "12:57",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566805"
+            "url": "https://www.cls.cn/detail/2566781"
           },
           {
             "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612193959743363.html"
+            "url": "https://finance.eastmoney.com/a/202612193959729923.html"
           }
         ],
         "sourceCount": 2,
-        "score": 41.5,
+        "score": 43.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 9,
+          "engagement": 23.2,
           "recency": 0,
           "emphasis": 0,
-          "impact": 15
+          "impact": 3
         },
-        "category": "政策",
-        "sectors": [
-          "银行"
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a43da759047c69058991",
+        "title": "中国航发召开2026年航空发动机现代化产业体系建设大会",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2566853",
+        "summary": "财联社12月19日电，据中国航发消息，12月18日，中国航发召开2026年航空发动机现代化产业体系建设大会。会议强调，要牢牢把握“1+5+N”现代化产业体系的重点任务，以新目标新任务牵引突围破局。商用动力产业要坚持以客户为中心，构建一体化产业链体系；民用燃机产业要站在服务国家战…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-19T10:55:33.000Z",
+        "date": "2026-12-19",
+        "time": "18:55",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566853"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959767189.html"
+          }
         ],
-        "rank": 10,
-        "importance": "关注"
+        "sourceCount": 2,
+        "score": 42.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-27b3df6ca2905653febb",
@@ -391,41 +498,6 @@
           }
         ],
         "sourceCount": 2,
-        "score": 41.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 20.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-df4ace8252ff70dd49a6",
-        "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566702",
-        "summary": "财联社12月19日电，甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示，绿辣椒（Green Chile）管道目前计划投运日期为5月17日。此前目标时间为2月1日，这也是该项目继…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-18T23:31:41.000Z",
-        "date": "2026-12-19",
-        "time": "07:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566702"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959532117.html"
-          }
-        ],
-        "sourceCount": 2,
         "score": 41,
         "signals": {
           "coverage": 17.5,
@@ -436,77 +508,81 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
+        "rank": 14,
         "importance": "一般"
       },
       {
-        "id": "topic-e5e426d27471df02e909",
-        "title": "有意出售麦当劳中国部分股权？中信资本回应",
+        "id": "topic-dd3fd77de1a9a25bd9a7",
+        "title": "世界人工智能合作组织进入实体化运行新阶段",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959735743.html",
-        "summary": "入股麦当劳中国逾九年，中信资本传出考虑出售部分股权的消息。12月18日，据外媒报道，中信资本正考虑出售麦当劳中国业务股权，并预期从出售所得中动用约5000万美元偿还债务。对于上述传闻，中信资本方面回应称，不对市场传闻置评。另有消息人士称，麦当劳中国的控股股东依然会是中信资本联合…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959759131.html",
+        "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T05:36:30.000Z",
+        "publishedAt": "2026-12-19T09:12:23.000Z",
         "date": "2026-12-19",
-        "time": "13:36",
+        "time": "17:12",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959735743.html"
+            "url": "https://finance.eastmoney.com/a/202612193959759131.html"
           },
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566792"
+            "url": "https://www.cls.cn/detail/2566844"
           }
         ],
         "sourceCount": 2,
-        "score": 40.4,
+        "score": 40.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.9,
+          "engagement": 15.2,
           "recency": 0,
           "emphasis": 0,
-          "impact": 3
+          "impact": 7.5
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 13,
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 15,
         "importance": "一般"
       },
       {
-        "id": "topic-784fab76620b509a0e6a",
-        "title": "东风子公司注册资本增超5000% 奕境：系集团对品牌中长期发展规划的部署安排",
+        "id": "topic-ba88a871cc5cf562f426",
+        "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566793",
-        "summary": "针对东风乘用车科技(成都)注册资本调整，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整，是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排。天眼查显示，东风乘用车科技(成都)有限公司近日发生工商变更，注册资本由1亿元人民币增至约55.2亿元人…",
+        "sourceUrl": "https://www.cls.cn/detail/2566805",
+        "summary": "财联社12月19日电，央行发布公告，为促进中国与葡语国家贸易投资便利化，进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用，中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-19T05:31:11.000Z",
+        "publishedAt": "2026-12-19T07:01:44.000Z",
         "date": "2026-12-19",
-        "time": "13:31",
+        "time": "15:01",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566793"
+            "url": "https://www.cls.cn/detail/2566805"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959734718.html"
+            "url": "https://forex.eastmoney.com/a/202612193959743363.html"
           }
         ],
         "sourceCount": 2,
-        "score": 39.7,
+        "score": 39.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.2,
+          "engagement": 7.4,
           "recency": 0,
           "emphasis": 0,
-          "impact": 3
+          "impact": 15
         },
-        "category": "公司",
-        "sectors": [],
-        "rank": 14,
+        "category": "政策",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -531,41 +607,6 @@
           }
         ],
         "sourceCount": 2,
-        "score": 39.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7522247814a5cf3ec06a",
-        "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566794",
-        "summary": "财联社12月19日电，纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dom…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T05:33:12.000Z",
-        "date": "2026-12-19",
-        "time": "13:33",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566794"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959734987.html"
-          }
-        ],
-        "sourceCount": 2,
         "score": 39.1,
         "signals": {
           "coverage": 17.5,
@@ -574,77 +615,79 @@
           "emphasis": 0,
           "impact": 3
         },
-        "category": "公司",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-37cdf3a8cd60516380aa",
-        "title": "王毅出席世界人工智能合作组织理事会全体会议",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566854",
-        "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。 王毅表示，今年7月，习近平主席出席2026世界人工智能大会暨人工智能全球治理高级别会议，站在推动人类文明进步、增进各国共同福祉的高度，全面系统阐述中方在人工智能问题上的…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T11:08:41.000Z",
-        "date": "2026-12-19",
-        "time": "19:08",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566854"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959767334.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 37.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 12.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
         "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
+        "sectors": [],
         "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-29e307d3c68dcd63771f",
-        "title": "美国众议院民主党领袖公布新一届国会议程：包括结束对伊朗战事以及废除美政府实施的关税措施等",
+        "id": "topic-df4ace8252ff70dd49a6",
+        "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566678",
-        "summary": "【美国众议院民主党领袖公布新一届国会议程】财联社12月19日电，记者当地时间12月18日获悉，美国国会众议院民主党领袖杰弗里斯公布了新一届国会开始运作后首个100小时的议程，包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施等。杰弗里斯预计将于2…",
+        "sourceUrl": "https://www.cls.cn/detail/2566702",
+        "summary": "财联社12月19日电，甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示，绿辣椒（Green Chile）管道目前计划投运日期为5月17日。此前目标时间为2月1日，这也是该项目继…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-18T21:06:51.000Z",
+        "publishedAt": "2026-12-18T23:31:41.000Z",
         "date": "2026-12-19",
-        "time": "05:06",
+        "time": "07:31",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566678"
+            "url": "https://www.cls.cn/detail/2566702"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959532117.html"
           }
         ],
-        "sourceCount": 1,
-        "score": 37.7,
+        "sourceCount": 2,
+        "score": 38.2,
         "signals": {
-          "coverage": 0,
-          "engagement": 6.4,
+          "coverage": 17.5,
+          "engagement": 17.7,
           "recency": 0,
-          "emphasis": 16.3,
-          "impact": 15
+          "emphasis": 0,
+          "impact": 3
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
         "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e5e426d27471df02e909",
+        "title": "有意出售麦当劳中国部分股权？中信资本回应",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959735743.html",
+        "summary": "入股麦当劳中国逾九年，中信资本传出考虑出售部分股权的消息。12月18日，据外媒报道，中信资本正考虑出售麦当劳中国业务股权，并预期从出售所得中动用约5000万美元偿还债务。对于上述传闻，中信资本方面回应称，不对市场传闻置评。另有消息人士称，麦当劳中国的控股股东依然会是中信资本联合…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T05:36:30.000Z",
+        "date": "2026-12-19",
+        "time": "13:36",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959735743.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566792"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 37.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -665,60 +708,25 @@
           }
         ],
         "sourceCount": 1,
-        "score": 37.4,
+        "score": 37.3,
         "signals": {
           "coverage": 0,
-          "engagement": 22.4,
+          "engagement": 22.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-60b87401a5a16b036fcf",
-        "title": "亚马逊拟投资Vistra宾州核电项目",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566710",
-        "summary": "财联社12月19日电，亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。 文件显示，这批小型模块化反应堆总装机最高960兆瓦，采用X-Energy的Xe-100机组，厂址设在Vistra的比弗谷电站，地处匹…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-19T00:41:44.000Z",
-        "date": "2026-12-19",
-        "time": "08:41",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566710"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959695844.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 36.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-19T13:12:02.889Z",
-    "collectedAt": "2026-12-19T13:12:02.889Z",
-    "latestPublishedAt": "2026-12-19T13:08:34.000Z",
-    "totalCandidates": 395,
-    "financeCandidates": 220,
+    "asOf": "2026-12-19T17:36:49.938Z",
+    "collectedAt": "2026-12-19T17:36:49.938Z",
+    "latestPublishedAt": "2026-12-19T15:50:51.000Z",
+    "totalCandidates": 414,
+    "financeCandidates": 225,
     "sources": [
       {
         "id": "cls",
@@ -726,8 +734,8 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 20,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -737,8 +745,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -748,7 +756,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -759,8 +767,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-19T13:12:02.889Z",
-        "lastSuccessAt": "2026-12-19T13:12:02.889Z",
+        "checkedAt": "2026-12-19T17:36:49.938Z",
+        "lastSuccessAt": "2026-12-19T17:36:49.938Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -776,8 +784,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-19T17:36:58.429Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-18T19:28:50.231Z"
