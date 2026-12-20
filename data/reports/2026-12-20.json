@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-20",
   "cutoffAt": "2026-12-20T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-20T17:57:34.022Z",
   "createdAt": "2026-12-19T17:36:58.429Z",
-  "updatedAt": "2026-12-20T13:46:44.228Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-20T17:57:34.054Z",
+  "finalizedAt": "2026-12-20T17:57:34.054Z",
+  "status": "final",
   "news": {
     "date": "2026-12-20",
     "cutoffAt": "2026-12-20T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.6,
+        "score": 60.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.8,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -68,10 +68,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.2,
+        "score": 57.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.4,
+          "engagement": 20.7,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -80,6 +80,78 @@
         "sectors": [],
         "rank": 2,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-3adbc6b44360290b9c49",
+        "title": "下周资本市场大事提醒：中国LPR、工业利润发布 美股节前迎通胀考验",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567084",
+        "summary": "1、12月21日，1年、5年期贷款市场报价利率(LPR)将公布。2、12月27日将公布1至11月规模以上工业企业利润。3、根据“十个工作日”原则，本轮油价调整窗口为12月24日24时。据金联创测算，截至12月18日第六个工作日，参考原油品种均价为82.61美元/桶，变化率为-6…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-20T13:53:45.000Z",
+        "date": "2026-12-20",
+        "time": "21:53",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567084"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959906194.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 56.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-2b918d3baaa333e0954e",
+        "title": "商务部：2027年要把实施扩大内需战略和就业优先战略摆在突出位置 推动消费扩容提质",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567088",
+        "summary": "商务部党组扩大会议在京召开。会议强调，做好2027年商务工作责任重大。要坚定不移加强党对商务工作的全面领导，全面贯彻明年经济工作的总体要求和政策取向，不折不扣抓好落实。要把实施扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-20T14:16:20.000Z",
+        "date": "2026-12-20",
+        "time": "22:16",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567088"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959910332.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.9,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-de4d18beef1eea569eb2",
@@ -103,18 +175,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48,
+        "score": 48.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.5,
+          "engagement": 19.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "政策",
         "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-2ec509f244d6b4aba12c",
@@ -138,10 +210,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.9,
+        "score": 48.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.9,
+          "engagement": 23.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -150,7 +222,42 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 4,
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-de27de195c070288258b",
+        "title": "伊朗总统：伊朗正规划替代路线以维持石油出口",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567086",
+        "summary": "财联社12月20日电，伊朗总统佩泽希齐扬表示，尽管面临美国的封锁与制裁，政府目前正致力于规划替代路线，以维持国家的石油出口。他强调，加强国内石油加工能力以及保持全国团结，是克服当前挑战的关键。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-20T13:59:32.000Z",
+        "date": "2026-12-20",
+        "time": "21:59",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567086"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959907765.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -175,17 +282,54 @@
           }
         ],
         "sourceCount": 2,
-        "score": 42.7,
+        "score": 43.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.2,
+          "engagement": 22.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 5,
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-557b9d5945cd71911acd",
+        "title": "担忧AI安全 谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612203959881542.html",
+        "summary": "今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-20T11:25:35.000Z",
+        "date": "2026-12-20",
+        "time": "19:25",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959881542.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567061"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -220,44 +364,7 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-557b9d5945cd71911acd",
-        "title": "担忧AI安全 谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612203959881542.html",
-        "summary": "今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-20T11:25:35.000Z",
-        "date": "2026-12-20",
-        "time": "19:25",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959881542.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2567061"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 41.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 7,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -282,18 +389,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 39.5,
+        "score": 39.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19,
+          "engagement": 19.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-0e66c6998c7a29aa9f3a",
@@ -313,18 +420,53 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.3,
+        "score": 39.4,
         "signals": {
           "coverage": 0,
-          "engagement": 24.3,
+          "engagement": 24.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-872822052b5cf49da30c",
+        "title": "艾布鲁：向参股公司中昊芯英发函主张投资回购权利",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567087",
+        "summary": "财联社12月20日电，艾布鲁(301259.SZ)公告称，公司控股子公司星罗中昊持有中昊芯英9.0978%股份，因中昊芯英未在约定期限内完成合格IPO或整体出售，公司已发函要求其履行回购义务，并提请召集股东会审议定向减资及查阅会计账簿等事项。此外，受中昊芯英被证监会行政处罚影响…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-20T14:12:58.000Z",
+        "date": "2026-12-20",
+        "time": "22:12",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567087"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959910171.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 39.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-074e71d13a70603e87f4",
@@ -344,10 +486,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 38.3,
+        "score": 38.5,
         "signals": {
           "coverage": 0,
-          "engagement": 23.3,
+          "engagement": 23.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -356,8 +498,76 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3313a91a9533c724b578",
+        "title": "东吴证券：内需板块将成为2027年重要的胜负手",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567093",
+        "summary": "财联社12月20日电，东吴证券表示，2027年，A股市场的超额收益或依然来自对大类风格的把握。全年来看，成长风格表现可能受到流动性周期和业绩增速下行的压制，而具备“三低”（估值低、预期低、仓位低）特征的内需板块将成为重要的胜负手。此外，成长方向结构性机会可能来自AI应用和国产算…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-20T14:38:48.000Z",
+        "date": "2026-12-20",
+        "time": "22:38",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567093"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612203959913193.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 36.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-238d712b98631a6e108d",
+        "title": "美民主党拟在新一届国会优先推动AI监管立法",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612193959764762.html",
+        "summary": "美国国会参议院民主党领袖查克·舒默18日表示，为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-19T16:19:33.000Z",
+        "date": "2026-12-20",
+        "time": "00:19",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612193959764762.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 35.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "政策",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 16,
+        "importance": "一般"
       },
       {
         "id": "topic-28d51e214d5dc930937c",
@@ -381,17 +591,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 35.7,
+        "score": 35.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.2,
+          "engagement": 14.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 11,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -416,85 +626,54 @@
           }
         ],
         "sourceCount": 2,
-        "score": 35.7,
+        "score": 35.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.2,
+          "engagement": 14.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
+        "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-1c0dd85058095ef699b8",
-        "title": "湖北：前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业",
+        "id": "topic-a36a27c9ec581ea3abb3",
+        "title": "电影《复仇者联盟5》票房突破8亿",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612203959876323.html",
-        "summary": "湖北省委经济工作会议在武汉召开。会议强调，要统筹产业布局和行业发展，优化提升汽车、钢铁、化工、建筑等传统产业，培育壮大光电子信息、时空地理信息、绿色智能船舶、大健康等新兴产业，前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业，加快培育银发经济、体验消费、文旅康养、家政服…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612203959910541.html",
+        "summary": "据网络平台实时数据，截至12月20日22时14分，影片《复仇者联盟5》票房突破8亿。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-20T11:08:09.000Z",
+        "publishedAt": "2026-12-20T14:20:29.000Z",
         "date": "2026-12-20",
-        "time": "19:08",
+        "time": "22:20",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959876323.html"
+            "url": "https://finance.eastmoney.com/a/202612203959910541.html"
           },
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2567058"
+            "url": "https://www.cls.cn/detail/2567090"
           }
         ],
         "sourceCount": 2,
-        "score": 35.3,
+        "score": 34.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 14.8,
+          "engagement": 14.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-238d712b98631a6e108d",
-        "title": "美民主党拟在新一届国会优先推动AI监管立法",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612193959764762.html",
-        "summary": "美国国会参议院民主党领袖查克·舒默18日表示，为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-19T16:19:33.000Z",
-        "date": "2026-12-20",
-        "time": "00:19",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612193959764762.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 35.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "政策",
         "sectors": [
-          "人工智能"
+          "传媒"
         ],
-        "rank": 14,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -515,204 +694,25 @@
           }
         ],
         "sourceCount": 1,
-        "score": 34.1,
+        "score": 34.2,
         "signals": {
           "coverage": 0,
-          "engagement": 22.1,
+          "engagement": 22.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "政策",
         "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7af197a6afd97a0e5be6",
-        "title": "中网投董事长吴海：耐心资本助力科技创新要注意警惕口径时滞、一哄而上、场景未验证等风险",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2567063",
-        "summary": "中国互联网投资基金董事长吴海今日在国民财富发展研究合作平台“创新生态”大会上表示，耐心资本助力科技创新，要注意阶段匹配，按0到1、1到10、10到N的不同阶段匹配资本节奏，投早、投小、投硬科技；另外，要敬畏节奏，以可验证订单、可控口径风险、可持续运营机制为判断依据，警惕口径时滞…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-20T12:02:22.000Z",
-        "date": "2026-12-20",
-        "time": "20:02",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2567063"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959890084.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 31.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 10.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0fd356f3af0346a0ad76",
-        "title": "机构：中国AI核心产业规模将达2.1万亿元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612203959807713.html",
-        "summary": "2027年，中国人工智能核心产业规模将达2.1万亿元——这是12月18日赛迪顾问在北京举办的“2027年IT趋势”发布会上给出的研判。赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027年人工智能核心产业规模高速扩张，增长动力转向价值兑现，国产算力、行业数据与场景应用…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-20T01:38:26.000Z",
-        "date": "2026-12-20",
-        "time": "09:38",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959807713.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566913"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 29.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 9.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0ed0b3202ea631e80646",
-        "title": "智利勒令英美资源集团旗下铜矿停产10天",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566914",
-        "summary": "财联社12月20日电，英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。智利环境监管机构SMA周六表示，位于圣地亚哥附近山区的Los Bronces铜矿最新发生的泄漏事故导致含有大量金属的酸性浸出液流入马…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-20T01:39:40.000Z",
-        "date": "2026-12-20",
-        "time": "09:39",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566914"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959809028.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 29.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 9.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [
-          "有色金属"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-ec5e2f998353c41b7dd4",
-        "title": "2026年第三次一市三省科技部门推进上海（长三角）国际科技创新中心建设工作会议在合肥召开",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2566995",
-        "summary": "财联社12月20日电，据上海市科委消息，12月19日，2026年第三次一市三省科技部门推进上海（长三角）国际科技创新中心建设工作会议在合肥召开。科技部相关司负责同志，上海市科委相关负责同志，江苏省、浙江省、安徽省科技厅主要负责同志参加会议。会议强调，一市三省科技部门将以此次会议…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-20T07:14:40.000Z",
-        "date": "2026-12-20",
-        "time": "15:14",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2566995"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959836682.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 29.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 9.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-ad07ced969fe0f7fc2b2",
-        "title": "新质生产力等重点领域投资较快增长",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612203959887760.html",
-        "summary": "今年前11个月，新质生产力等重点领域投资较快增长，带动投资结构不断优化，现代化产业体系加快建设。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-20T11:45:14.000Z",
-        "date": "2026-12-20",
-        "time": "19:45",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612203959887760.html"
-          },
-          {
-            "name": "央视新闻联播",
-            "url": "https://tv.cctv.com/2026/12/20/VIDE33QQCOekWE99dSgSQLHl261220.shtml"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 29.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 9.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-20T13:46:34.440Z",
-    "collectedAt": "2026-12-20T13:46:34.440Z",
-    "latestPublishedAt": "2026-12-20T13:37:41.000Z",
-    "totalCandidates": 257,
-    "financeCandidates": 134,
+    "asOf": "2026-12-20T17:57:29.444Z",
+    "collectedAt": "2026-12-20T17:57:29.444Z",
+    "latestPublishedAt": "2026-12-20T15:50:26.000Z",
+    "totalCandidates": 292,
+    "financeCandidates": 154,
     "sources": [
       {
         "id": "cls",
@@ -720,9 +720,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-20T13:46:34.440Z",
-        "lastSuccessAt": "2026-12-20T13:46:34.440Z",
-        "count": 20,
+        "checkedAt": "2026-12-20T17:57:29.444Z",
+        "lastSuccessAt": "2026-12-20T17:57:29.444Z",
+        "count": 18,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -731,8 +731,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-20T13:46:34.440Z",
-        "lastSuccessAt": "2026-12-20T13:46:34.440Z",
+        "checkedAt": "2026-12-20T17:57:29.444Z",
+        "lastSuccessAt": "2026-12-20T17:57:29.444Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -742,7 +742,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-20T13:46:34.440Z",
+        "checkedAt": "2026-12-20T17:57:29.444Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -753,8 +753,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-20T13:46:34.440Z",
-        "lastSuccessAt": "2026-12-20T13:46:34.440Z",
+        "checkedAt": "2026-12-20T17:57:29.444Z",
+        "lastSuccessAt": "2026-12-20T17:57:29.444Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -770,8 +770,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-20T17:57:34.054Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-19T17:36:51.246Z"
