@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
   "cutoffAt": "2026-12-21T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-20T17:57:33.989Z",
-  "lastSavedAt": "2026-12-21T13:44:56.617Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-21T21:51:31.022Z",
+  "sealedAt": "2026-12-21T21:51:25.830Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 77.6,
+        "score": 73.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29.2,
-          "recency": 24.3,
+          "engagement": 29.3,
+          "recency": 20.2,
           "emphasis": 6.5
         },
         "category": "政策",
@@ -65,11 +65,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 70.8,
+        "score": 66.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.1,
-          "recency": 23.7,
+          "engagement": 23.2,
+          "recency": 19.6,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -99,11 +99,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.8,
+        "score": 56.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 12.3,
+          "recency": 10.2,
           "emphasis": 0
         },
         "category": "行业",
@@ -133,11 +133,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.5,
+        "score": 54.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.7,
-          "recency": 23.3,
+          "engagement": 18.1,
+          "recency": 19.3,
           "emphasis": 0
         },
         "category": "公司",
@@ -145,6 +145,38 @@
           "消费电子"
         ],
         "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-48781a3a5ee7221540e2",
+        "title": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960563228.html",
+        "summary": "Anthropic美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。行业大佬接连批评其AI研究限制政策。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T15:07:17.000Z",
+        "date": "2026-12-21",
+        "time": "23:07",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960563228.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 52.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29,
+          "recency": 23.2,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -169,11 +201,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.1,
+        "score": 51.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.9,
-          "recency": 7.7,
+          "recency": 6.4,
           "emphasis": 0
         },
         "category": "行业",
@@ -181,67 +213,65 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-93872a27892462437fa0",
-        "title": "国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置 加力稳就业、稳企业、稳市场、稳预期",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960415917.html",
-        "summary": "国家发展改革委主任郑栅洁主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T12:19:11.000Z",
-        "date": "2026-12-21",
-        "time": "20:19",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960415917.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 52.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.9,
-          "recency": 22.2,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
         "rank": 6,
         "importance": "关注"
       },
       {
-        "id": "topic-790df14e4012d1c251a0",
-        "title": "二六三：不存在“网络安全”相关在手订单 未开展“量子科技”及“抗量子密码”相关业务",
+        "id": "topic-e81814e8d7412e19fec3",
+        "title": "美股大型云厂商集体走强 谷歌涨近5% Meta、微软涨近3%",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960420674.html",
-        "summary": "二六三(002467.SZ)发布异动公告，经自查，截至本公告披露日，公司主营业务为全球化网络业务与数智化通信业务，未开展网络安全产品或网络安全服务业务，不存在“网络安全”相关在手订单，亦未形成相应营业收入。公司在企业邮箱等产品中具备的反钓鱼、反垃圾邮件、URL安全识别以及与DL…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960574584.html",
+        "summary": "美股大型云计算厂商股价普遍走强，截至发稿，谷歌A类股涨4.62%，谷歌C类股涨4.60%，Meta涨2.93%，微软涨2.83%，亚马逊涨1.54%。此前连续三个交易日美股市场明显反弹，科技股延续强势表现。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T12:22:23.000Z",
+        "publishedAt": "2026-12-21T15:31:33.000Z",
         "date": "2026-12-21",
-        "time": "20:22",
+        "time": "23:31",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960420674.html"
+            "url": "https://finance.eastmoney.com/a/202612213960574584.html"
           }
         ],
         "sourceCount": 1,
-        "score": 51.8,
+        "score": 50.8,
         "signals": {
           "coverage": 0,
-          "engagement": 29.5,
-          "recency": 22.3,
+          "engagement": 26.8,
+          "recency": 24,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-09db4ae580c80fbf0141",
+        "title": "墨西哥主要股指跌幅扩大至1%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960568268.html",
+        "publishedAt": "2026-12-21T15:13:46.000Z",
+        "date": "2026-12-21",
+        "time": "23:13",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960568268.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.1,
+          "recency": 23.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -266,76 +296,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.2,
+        "score": 49.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 25.9,
-          "recency": 7.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-b36e8e882de368e61c6d",
-        "title": "农业农村部：要毫不放松抓好粮食生产 协调做好化肥等农资保供稳价",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960446562.html",
-        "summary": "12月21日，农业农村部党组召开会议，会议强调要毫不放松抓好粮食生产，谋细抓实冬春田管和防灾减灾，协调做好化肥等农资保供稳价，切实保证高标准农田建设质量，落实明年粮食大豆油料播种面积。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T12:53:45.000Z",
-        "date": "2026-12-21",
-        "time": "20:53",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960446562.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.5,
-          "recency": 23.3,
+          "recency": 6.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-795465a6f3a7b8dc73a3",
-        "title": "ST易购：拟1.5亿元至2.5亿元回购公司股份",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960441327.html",
-        "summary": "ST易购(002024.SZ)公告称，拟使用自有资金以集中竞价方式回购公司股份，回购资金总额不低于1.5亿元且不超过2.5亿元，回购价格不超过1.56元/股。按回购金额上下限测算，预计回购股份数量约9615万股至16026万股，约占公司总股本的1.04%至1.73%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T12:50:48.000Z",
-        "date": "2026-12-21",
-        "time": "20:50",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960441327.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.6,
-          "recency": 23.2,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 10,
         "importance": "关注"
       },
       {
@@ -360,18 +330,272 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50,
+        "score": 48.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.8,
-          "recency": 7.6,
+          "recency": 6.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-93872a27892462437fa0",
+        "title": "国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置 加力稳就业、稳企业、稳市场、稳预期",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960415917.html",
+        "summary": "国家发展改革委主任郑栅洁主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T12:19:11.000Z",
+        "date": "2026-12-21",
+        "time": "20:19",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960415917.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.9,
+          "recency": 18.4,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [],
         "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-790df14e4012d1c251a0",
+        "title": "二六三：不存在“网络安全”相关在手订单 未开展“量子科技”及“抗量子密码”相关业务",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960420674.html",
+        "summary": "二六三(002467.SZ)发布异动公告，经自查，截至本公告披露日，公司主营业务为全球化网络业务与数智化通信业务，未开展网络安全产品或网络安全服务业务，不存在“网络安全”相关在手订单，亦未形成相应营业收入。公司在企业邮箱等产品中具备的反钓鱼、反垃圾邮件、URL安全识别以及与DL…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T12:22:23.000Z",
+        "date": "2026-12-21",
+        "time": "20:22",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960420674.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.5,
+          "recency": 18.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-cb0d3fbaac4b34b1759b",
+        "title": "瑞银：若AI投资突然放缓或商业化变现疑虑 可能拖累科技股",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960575770.html",
+        "summary": "瑞银在最新报告中表示，如果人工智能投资突然放缓，或市场对AI商业化变现能力产生更多疑虑，科技股可能面临压力。瑞银同时指出，若经济增长强劲、企业盈利表现良好且市场对AI的担忧缓解，股市可能出现超出预期的上涨。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T15:39:06.000Z",
+        "date": "2026-12-21",
+        "time": "23:39",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960575770.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.2,
+          "recency": 24.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-973b43fba8a1678df799",
+        "title": "世界黄金协会：中国市场黄金ETF五个月来首次现月度流出",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960558378.html",
+        "summary": "12月21日，世界黄金协会数据显示，中国市场黄金ETF五个月来首次现月度流出。2026年11月，中国市场黄金ETF流出8.5吨，结束了此前连续四个月的流入态势。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T14:57:23.000Z",
+        "date": "2026-12-21",
+        "time": "22:57",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960558378.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.1,
+          "recency": 22.9,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-b36e8e882de368e61c6d",
+        "title": "农业农村部：要毫不放松抓好粮食生产 协调做好化肥等农资保供稳价",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960446562.html",
+        "summary": "12月21日，农业农村部党组召开会议，会议强调要毫不放松抓好粮食生产，谋细抓实冬春田管和防灾减灾，协调做好化肥等农资保供稳价，切实保证高标准农田建设质量，落实明年粮食大豆油料播种面积。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T12:53:45.000Z",
+        "date": "2026-12-21",
+        "time": "20:53",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960446562.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.6,
+          "recency": 19.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-795465a6f3a7b8dc73a3",
+        "title": "ST易购：拟1.5亿元至2.5亿元回购公司股份",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960441327.html",
+        "summary": "ST易购(002024.SZ)公告称，拟使用自有资金以集中竞价方式回购公司股份，回购资金总额不低于1.5亿元且不超过2.5亿元，回购价格不超过1.56元/股。按回购金额上下限测算，预计回购股份数量约9615万股至16026万股，约占公司总股本的1.04%至1.73%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T12:50:48.000Z",
+        "date": "2026-12-21",
+        "time": "20:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960441327.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.7,
+          "recency": 19.2,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-c5ec4b0b4e78ac9521e9",
+        "title": "信达生物：拟15亿元现金全资收购浦合医药",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567183",
+        "summary": "财联社12月21日电，信达生物公告，公司将全资收购苏州浦合医药科技有限公司，交易对价包含15亿元现金付款及未来与对外授权收入相关的潜在有条件付款。本次交易完成后，浦合医药将成为公司全资附属公司，公司将获得涵盖RAS资产组合、合成致死通路主要靶点PRMT5和MAT2A、STAT6…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-20T23:53:37.000Z",
+        "date": "2026-12-21",
+        "time": "07:53",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567183"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213959968289.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.8,
+          "recency": 6.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "医药生物"
+        ],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-2df4939c219b5ee60dea",
+        "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2567124",
+        "summary": "当地时间20日晚间，也门胡塞武装发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-20T18:37:49.000Z",
+        "date": "2026-12-21",
+        "time": "02:37",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567124"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213959937971.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.6,
+          "recency": 4.2,
+          "emphasis": 6.5
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -392,16 +616,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.9,
+        "score": 46.2,
         "signals": {
           "coverage": 0,
           "engagement": 27.8,
-          "recency": 22.2,
+          "recency": 18.4,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 12,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -422,240 +646,24 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.6,
+        "score": 46,
         "signals": {
           "coverage": 0,
           "engagement": 28.9,
-          "recency": 20.7,
+          "recency": 17.1,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-58299d58a56355a7f226",
-        "title": "洲际交易所：2026年布伦特原油期权成交量创历史新高",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2568145",
-        "summary": "财联社12月21日电，洲际交易所（ICE）宣布，截至2026年12月18日，ICE布伦特原油期权年内累计成交量达到9580万份，同比增长60%，创历史年度新高。未平仓合约量同比增长40%，超过400万份。其中，带每日到期日的布伦特原油周度期权成交量超过100万份，创历史纪录，日…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-21T13:03:25.000Z",
-        "date": "2026-12-21",
-        "time": "21:03",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2568145"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960464454.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 49.4,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 8.3,
-          "recency": 23.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-64ab4b3c2fe45e5f4c12",
-        "title": "中国-中亚外长联合声明：推动在光伏、风电、水电、电网、储能等方面实施一批新项目",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960392569.html",
-        "summary": "外交部网站12月21日发布中国-中亚外长第七次会晤联合声明。其中提到，拓展能源领域合作，依托中国－中亚能源发展伙伴关系，巩固油气等传统能源合作优势，保障中国中亚油气管线稳定运行，延续清洁能源合作良好发展势头，推动在光伏、风电、水电、电网、储能等方面实施一批新项目，加强绿色技术和…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T11:44:38.000Z",
-        "date": "2026-12-21",
-        "time": "19:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960392569.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.3,
-          "recency": 21.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5919c42a1ee91c8e2ba3",
-        "title": "佰维存储：科创50ETF华夏持股比例增至5%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960345631.html",
-        "summary": "佰维存储(688525.SH)公告称，华夏基金管理有限公司代表科创50ETF华夏于2026年12月18日通过集中竞价方式增持公司股票56.04万股，增持后持股比例由4.88%上升至5.00%。本次权益变动系ETF基金投资运作所致，不谋求公司控股权。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T11:05:29.000Z",
-        "date": "2026-12-21",
-        "time": "19:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960345631.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.3,
-          "recency": 20,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5ac1c12cefc65a33a9f6",
-        "title": "天铁科技：实控人许吉锭因操纵证券市场罪获有期徒刑三年缓刑四年",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960422978.html",
-        "summary": "天铁科技(300587.SZ)公告称，公司控股股东、实际控制人许吉锭收到刑事判决书，其因操纵证券市场罪被判处有期徒刑三年，缓刑四年，并处罚金290万元。许吉锭目前未在公司担任董事或高管职务，公司日常经营正常，该事项不会对生产经营产生重大不利影响。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T12:27:43.000Z",
-        "date": "2026-12-21",
-        "time": "20:27",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960422978.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.8,
-          "recency": 22.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-5756f47a155d8e00dcd8",
-        "title": "金科股份：取消2026年第三次临时股东会",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960361265.html",
-        "summary": "金科股份(000656.SZ)公告称，公司董事会审议通过《关于取消2026年第三次临时股东会的议案》。因独立董事候选人唐曼萍自愿放弃候选人资格，公司决定取消原定于12月24日召开的2026年第三次临时股东会。本次会议应到董事9人，实到7人，表决结果为7票同意、0票反对、0票弃权。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T11:20:24.000Z",
-        "date": "2026-12-21",
-        "time": "19:20",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960361265.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.8,
-          "recency": 20.5,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bce5ce864e5653221009",
-        "title": "景旺电子：拟发行不超45.19亿元可转债 用于高密度线路板扩建等项目",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://bond.eastmoney.com/a/202612213960391362.html",
-        "summary": "12月21日，景旺电子(603228.SH)公告称，公司董事会审议通过向不特定对象发行A股可转换公司债券相关议案，拟发行可转债募集资金总额不超过45.19亿元，扣除发行费用后用于景旺电子科技(珠海)有限公司高密度线路板扩建项目及补充流动资金、偿还银行贷款。该事项尚需提交股东会审…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T11:44:26.000Z",
-        "date": "2026-12-21",
-        "time": "19:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://bond.eastmoney.com/a/202612213960391362.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28,
-          "recency": 21.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-53c1169863607e43000a",
-        "title": "电科网安：公司抗量子密码领域新业务均尚在布局、培育期",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960349049.html",
-        "summary": "电科网安(002268)12月21日披露股票交易异常波动公告，国内抗量子算法标准尚未正式发布，公司抗量子密码领域的新业务均尚在布局、培育期，目前尚未产生业务收入。近期，公司股票价格累计涨幅较大，超过深证A指、深证成指等相关指数涨幅，可能存在短期上涨过快引发的下跌风险。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T11:07:00.000Z",
-        "date": "2026-12-21",
-        "time": "19:07",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960349049.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.7,
-          "recency": 20.1,
-          "emphasis": 0
-        },
-        "category": "公司",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-21T13:44:42.871Z",
-    "collectedAt": "2026-12-21T13:44:42.871Z",
-    "latestPublishedAt": "2026-12-21T13:43:07.000Z",
-    "totalCandidates": 374,
-    "financeCandidates": 256,
+    "asOf": "2026-12-21T21:51:25.855Z",
+    "collectedAt": "2026-12-21T21:51:25.855Z",
+    "latestPublishedAt": "2026-12-21T15:55:45.000Z",
+    "totalCandidates": 416,
+    "financeCandidates": 280,
     "sources": [
       {
         "id": "cls",
@@ -663,9 +671,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
-        "count": 11,
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
+        "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -674,8 +682,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -685,7 +693,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -695,11 +703,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "empty",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
-        "count": 0,
-        "message": "暂无带独立标题的可用条目"
+        "status": "ok",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
+        "count": 1,
+        "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
     "ranking": {
@@ -715,7 +723,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-21",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-21T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-21",
@@ -4359,5 +4368,12 @@
       "status": "locked",
       "lockedAt": "2026-12-20T17:57:33.768Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-21T16:00:00.000Z",
+    "completedAt": "2026-12-21T21:51:31.022Z",
+    "newsCollectedAt": "2026-12-21T21:51:25.855Z",
+    "marketCollectedAt": "2026-12-21T13:44:42.909Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

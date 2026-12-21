@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-21",
   "cutoffAt": "2026-12-21T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-21T21:51:31.022Z",
   "createdAt": "2026-12-20T17:57:34.054Z",
-  "updatedAt": "2026-12-21T13:44:57.356Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-21T21:51:31.049Z",
+  "finalizedAt": "2026-12-21T21:51:31.049Z",
+  "status": "final",
   "news": {
     "date": "2026-12-21",
     "cutoffAt": "2026-12-21T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 73.1,
+        "score": 73.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.3,
+          "engagement": 24.4,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -388,10 +388,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.6,
+        "score": 38.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.1,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -534,6 +534,43 @@
         "importance": "一般"
       },
       {
+        "id": "topic-4ccb1c91fefe3dbfebac",
+        "title": "爱施德：拟向苹果公司申请60亿元赊销额度并提供交叉担保",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568129",
+        "summary": "财联社12月21日电，爱施德(002416.SZ)公告称，公司及全资子公司酷动数码、北京酷联、乐意营销、酷果星创、乐爱时代，控股子公司酷优数科拟向供应商苹果公司申请赊销额度60亿元，公司及各子公司将为上述事项提供交叉担保，担保总额60亿元。被担保方同时以连带责任保证担保方式向公…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T12:54:26.000Z",
+        "date": "2026-12-21",
+        "time": "20:54",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568129"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960445689.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 35.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [
+          "消费电子"
+        ],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
         "id": "topic-188b511b17d046689fbf",
         "title": "人民日报望海楼：“四看”中国经济有底气",
         "source": "东方财富",
@@ -561,43 +598,6 @@
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-4ccb1c91fefe3dbfebac",
-        "title": "爱施德：拟向苹果公司申请60亿元赊销额度并提供交叉担保",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2568129",
-        "summary": "财联社12月21日电，爱施德(002416.SZ)公告称，公司及全资子公司酷动数码、北京酷联、乐意营销、酷果星创、乐爱时代，控股子公司酷优数科拟向供应商苹果公司申请赊销额度60亿元，公司及各子公司将为上述事项提供交叉担保，担保总额60亿元。被担保方同时以连带责任保证担保方式向公…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-21T12:54:26.000Z",
-        "date": "2026-12-21",
-        "time": "20:54",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2568129"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960445689.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 35.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 14.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "公司",
-        "sectors": [
-          "消费电子"
-        ],
         "rank": 17,
         "importance": "一般"
       },
@@ -668,32 +668,32 @@
         "importance": "一般"
       },
       {
-        "id": "topic-0d1521f9db0632066a8f",
-        "title": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单)",
+        "id": "topic-48781a3a5ee7221540e2",
+        "title": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213959953253.html",
-        "summary": "AI大幅增强网络攻击能力，一波黑客攻击正冲击金融等行业。机构认为，AI既放大攻击也创造防御，网络安全需求加速扩容。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960563228.html",
+        "summary": "Anthropic美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。行业大佬接连批评其AI研究限制政策。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-20T23:00:42.000Z",
+        "publishedAt": "2026-12-21T15:07:17.000Z",
         "date": "2026-12-21",
-        "time": "07:00",
+        "time": "23:07",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213959953253.html"
+            "url": "https://finance.eastmoney.com/a/202612213960563228.html"
           }
         ],
         "sourceCount": 1,
-        "score": 31.2,
+        "score": 31.7,
         "signals": {
           "coverage": 0,
-          "engagement": 23.7,
+          "engagement": 24.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
-        "category": "行业",
+        "category": "政策",
         "sectors": [
           "人工智能"
         ],
@@ -701,11 +701,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-21T13:44:42.871Z",
-    "collectedAt": "2026-12-21T13:44:42.871Z",
-    "latestPublishedAt": "2026-12-21T13:43:07.000Z",
-    "totalCandidates": 374,
-    "financeCandidates": 256,
+    "asOf": "2026-12-21T21:51:25.855Z",
+    "collectedAt": "2026-12-21T21:51:25.855Z",
+    "latestPublishedAt": "2026-12-21T15:55:45.000Z",
+    "totalCandidates": 416,
+    "financeCandidates": 280,
     "sources": [
       {
         "id": "cls",
@@ -713,9 +713,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
-        "count": 11,
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
+        "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -724,8 +724,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -735,7 +735,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -745,11 +745,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "empty",
-        "checkedAt": "2026-12-21T13:44:42.871Z",
-        "lastSuccessAt": "2026-12-21T13:44:42.871Z",
-        "count": 0,
-        "message": "暂无带独立标题的可用条目"
+        "status": "ok",
+        "checkedAt": "2026-12-21T21:51:25.855Z",
+        "lastSuccessAt": "2026-12-21T21:51:25.855Z",
+        "count": 1,
+        "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
     "ranking": {
@@ -763,14 +763,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-21T21:51:31.049Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-20T17:57:30.650Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2026-12-21",
     "collectedAt": "2026-12-21T13:44:42.909Z",
@@ -1442,6 +1442,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }

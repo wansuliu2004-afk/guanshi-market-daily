@@ -1,0 +1,1431 @@
+{
+  "version": 4,
+  "date": "2026-12-22",
+  "cutoffAt": "2026-12-22T16:00:00.000Z",
+  "dayEndCompletedAt": null,
+  "createdAt": "2026-12-21T21:51:31.049Z",
+  "updatedAt": "2026-12-22T09:40:20.123Z",
+  "finalizedAt": null,
+  "status": "developing",
+  "news": {
+    "date": "2026-12-22",
+    "cutoffAt": "2026-12-22T16:00:00.000Z",
+    "items": [
+      {
+        "id": "topic-eaa7256829602ce17234",
+        "title": "美股三大指数集体收涨 热门科技股多数上涨",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568311",
+        "summary": "美股三大指数集体收涨，道指涨0.45%，纳指涨0.52%，标普500指数涨0.65%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T21:00:42.000Z",
+        "date": "2026-12-22",
+        "time": "05:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568311"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223960605089.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 56.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.7,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-38e4f3c285e1ad14100e",
+        "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568298",
+        "summary": "财联社12月22日电，一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T19:09:35.000Z",
+        "date": "2026-12-22",
+        "time": "03:09",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568298"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223960596973.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 43.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-7ad585e702965fb4584f",
+        "title": "瑞银：铜价回调掩盖供应困境 明年年中有望上涨近三成",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569127",
+        "summary": "财联社12月22日电，瑞银研报指出，当前铜价尚未充分反映铜矿供应持续受限的现实，维持2027年6月底铜价达到每吨15500美元的预测，较报告发布时的现货价格高出近30%。瑞银预计，2027年全球铜需求增长2.6%，而精炼铜供应仅增长2%，供应缺口将从今年的21.9万吨扩大至37…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:18:54.000Z",
+        "date": "2026-12-22",
+        "time": "17:18",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569127"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://futures.eastmoney.com/a/202612223961315871.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 40.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-ab212666d823490258d5",
+        "title": "比特币势创2022年加密货币寒冬以来最差季度表现",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612223961317839.html",
+        "summary": "比特币势将录得2022年加密货币寒冬以来最糟糕的季度表现。如今，市场对比特币长期安全性的担忧引发猛烈抛售，其价格随后在较低区间企稳。周二伦敦早盘交易中，这一最大加密货币的价格微弹，徘徊在45,500美元左右，本季度累计跌幅约46%，迈向自2022年第二季度以来的最大季度跌幅。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T09:22:44.000Z",
+        "date": "2026-12-22",
+        "time": "17:22",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612223961317839.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569134"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 38.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 18.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3527fc8f69dc68b5c4f0",
+        "title": "香港证监会、港交所纷纷发声 事关网络安全",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612213960511986.html",
+        "summary": "12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构，网络安全事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T16:18:24.000Z",
+        "date": "2026-12-22",
+        "time": "00:18",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612213960511986.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-03cab15b90857f001ac4",
+        "title": "瑞银：五大科技巨头明年发债规模料超3300亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569128",
+        "summary": "财联社12月22日电，瑞银21日发布研报指出，随着AI基础设施投资持续扩张，全球五大超大规模云计算企业2027年的发债规模预计不低于今年的3320亿美元，其中美元债券占比预计仍将达到70%左右。瑞银认为，持续的债券供应压力及市场对AI投资回报的担忧，可能使科技企业信用利差维持在…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:18:55.000Z",
+        "date": "2026-12-22",
+        "time": "17:18",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569128"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bond.eastmoney.com/a/202612223961316592.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 37.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-882acfdf66d80f02652a",
+        "title": "中超控股：子公司合计中标10.31亿元项目",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569143",
+        "summary": "财联社12月22日电，中超控股(002471.SZ)公告称，公司全资子公司中超电缆、明珠电缆、远方电缆及控股子公司科耐特近日中标国家电网等多个项目，中标金额合计10.31亿元，占公司2025年度经审计营收的19.89%。上述项目涉及电力电缆、控制电缆、架空绝缘导线等产品，实施不…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:23:11.000Z",
+        "date": "2026-12-22",
+        "time": "17:23",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569143"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961319959.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 35.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-696b76c0c1ff4c31aa02",
+        "title": "菲律宾发布“电动汽车激励战略”指南",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569157",
+        "summary": "财联社12月22日电，菲贸工部当日发布“电动汽车激励战略”（EVIS）指南，要求参与该计划的制造商承诺投入50亿比索以上；电动汽车年产量需达10000辆以上；零部件本地化率初期设定为15%，并逐步提升至35%。该计划主要提供固定投资支持（FIS）和产量激励（PVI）两种形式的财…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:31:17.000Z",
+        "date": "2026-12-22",
+        "time": "17:31",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569157"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961319197.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 33.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 13.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-70886164484d62432530",
+        "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568297",
+        "summary": "财联社12月22日电，杰富瑞裁减利率和机构债券交易部门员工。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T19:06:04.000Z",
+        "date": "2026-12-22",
+        "time": "03:06",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568297"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 33.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 21.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-435a595ee1406f008991",
+        "title": "今飞凯达：向特定对象发行股票获证监会同意注册批复",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961274923.html",
+        "summary": "今飞凯达(002863.SZ)公告称，公司近日收到证监会出具的《关于同意浙江今飞凯达轮毂股份有限公司向特定对象发行股票注册的批复》，同意公司向特定对象发行股票的注册申请。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T08:21:10.000Z",
+        "date": "2026-12-22",
+        "time": "16:21",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961274923.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 32.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b01261d79ed4a4d9202f",
+        "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568310",
+        "summary": "财联社12月22日电，OpenAI消息，将在Daybreak中推出两款模型，GPT-6.2 Cyber和Cyber-Critical。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T20:43:51.000Z",
+        "date": "2026-12-22",
+        "time": "04:43",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568310"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223960602574.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 32.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 11.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3b9a7b0fcf3d00f8791c",
+        "title": "印度一口气拿下三大贸易协议 莫迪要拼出口了？",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960475593.html",
+        "summary": "谈了近20年，总人口接近20亿的欧盟和印度，终于签了自贸协定。复旦大学国际问题研究院副院长、南亚研究中心副主任林民旺向记者表示，美国总统特朗普的贸易政策对于印欧来说是最直接的外部变量，起到了“最后一脚”的作用，成为自贸协定重要的外部推动力。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T01:11:39.000Z",
+        "date": "2026-12-22",
+        "time": "09:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960475593.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 19.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-75b14c3eff188e559441",
+        "title": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961098084.html",
+        "summary": "近期多只主流红利指数完成集中调样，部分指数下调银行板块权重，多家国有大行被调出样本，引发市场对红利板块后续走势的讨论。业内人士解读称，本次调整是依照指数编制规则开展的常规调仓，部分银行股因涨幅过高而股息率被拉低，因而被调出指数样本。同时，调样后，多个红利指数的行业均衡性进一步提…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T01:56:02.000Z",
+        "date": "2026-12-22",
+        "time": "09:56",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961098084.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-93969e5dc03c6d2bede8",
+        "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961236767.html",
+        "summary": "12月22日路透社报道，英特尔（INTC.US）已获得字节跳动、阿里巴巴（BABA.US）和腾讯等中国科技企业对其新款AI芯片CrescentIsland的采购承诺，数量合计超过200万颗，潜在价值约160亿至220亿美元，但目前尚未形成正式订单。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T07:44:41.000Z",
+        "date": "2026-12-22",
+        "time": "15:44",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961236767.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-be27e078565718daa870",
+        "title": "美众议院通过涉芯片出口管制法案 欧盟官员发声称“遗憾”",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961123020.html",
+        "summary": "据法新社等媒体报道，美国众议院当地时间周一（21日）投票通过了包括《硬件技术管制多边协调法案》（MATCH法案）在内的3项芯片出口管制法案，此前相关法案在参议院通过。对于美国国会此次通过所谓MATCH法案，欧盟官员、荷兰首相表态反对。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T02:38:58.000Z",
+        "date": "2026-12-22",
+        "time": "10:38",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961123020.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 30.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7f0dc37233b365fb34ea",
+        "title": "华为算力概念震荡下挫 华胜天成逼近跌停",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961120293.html",
+        "summary": "华为算力概念盘中震荡下挫，华胜天成逼近跌停，浙大网新、卡莱特、常山北明、四川长虹、拓维信息等跌幅靠前。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T02:33:47.000Z",
+        "date": "2026-12-22",
+        "time": "10:33",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961120293.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 30.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a4951de9573069da48bb",
+        "title": "邵阳液压：发行股份购买资产并募集配套资金获证监会批复",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961289876.html",
+        "summary": "邵阳液压(301079.SZ)公告称，公司收到证监会批复，同意公司发行股份及支付现金购买新承航锐100%股份并募集配套资金不超过4.23亿元的注册申请。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T08:41:35.000Z",
+        "date": "2026-12-22",
+        "time": "16:41",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961289876.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 29.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 14.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-427fe3c0b0f4a42742d9",
+        "title": "“努力稳住房地产市场” 和你我关系几何？",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961099366.html",
+        "summary": "中央经济工作会议提出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。中央财办近期也提出，要在坚定不移控增量、分类施策去库存的同时，持续释放新市民购房、改善性购房、代际分居购房、旅居购房等各类住房需求潜力。围绕房地产市场，近期的系列动态和你我关系几何？明年的中国楼市有…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T01:57:20.000Z",
+        "date": "2026-12-22",
+        "time": "09:57",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961099366.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 28,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "房地产"
+        ],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ce92105ccf181b2d5375",
+        "title": "Kimi K3.2 Flash发布 适配昇腾、平头哥等国产芯片",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961117632.html",
+        "summary": "今日，月之暗面发布Kimi K3.2 Flash。据介绍，这是其第一款Flash模型。 拥有100万tokens上下文，原生支持图片和视频输入。今日起，Kimi K3.2 Flash将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com和Kimi app，预…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T02:26:38.000Z",
+        "date": "2026-12-22",
+        "time": "10:26",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961117632.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 28,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7a77f646a3bd54e3b634",
+        "title": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961236312.html",
+        "summary": "外交部发言人郭嘉昆主持12月22日例行记者会。会上有外媒记者提问称：据美国商务部长卢特尼克称，美国商务部正在敲定一项规则，该规则将阻止中国公司远程访问位于美国数据中心的人工智能计算能力。中方对此有何评论？郭嘉昆对此表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T07:46:01.000Z",
+        "date": "2026-12-22",
+        "time": "15:46",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961236312.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 27.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 20,
+        "importance": "一般"
+      }
+    ],
+    "asOf": "2026-12-22T09:40:10.214Z",
+    "collectedAt": "2026-12-22T09:40:10.214Z",
+    "latestPublishedAt": "2026-12-22T09:39:15.000Z",
+    "totalCandidates": 287,
+    "financeCandidates": 180,
+    "sources": [
+      {
+        "id": "cls",
+        "name": "财联社",
+        "home": "https://www.cls.cn/telegraph",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
+        "count": 13,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "eastmoney",
+        "name": "东方财富",
+        "home": "https://kuaixun.eastmoney.com/",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
+        "count": 100,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "wallstreet",
+        "name": "华尔街见闻",
+        "home": "https://wallstreetcn.com/live/global",
+        "kind": "快讯",
+        "status": "error",
+        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "lastSuccessAt": "2026-11-24T04:41:08.064Z",
+        "count": 0,
+        "message": "fetch failed"
+      },
+      {
+        "id": "cctv",
+        "name": "央视新闻联播",
+        "home": "https://tv.cctv.com/lm/xwlb/",
+        "kind": "权威发布",
+        "status": "ok",
+        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
+        "count": 1,
+        "message": "提取标题、可用来源摘要及原文链接"
+      }
+    ],
+    "ranking": {
+      "name": "全日重要度",
+      "description": "从所选北京时间日期内全部已采集的财经标题筛选前 20：跨站覆盖 35%、源内互动分位 25%、来源重点标记 25%、宏观政策及行业影响关键词 15%。不做时效衰减，早间重要消息与晚间消息使用相同口径；跨站近似去重后保留出处。算法筛选并非人工定论，也不代表全网完整覆盖。缺少的互动信号计 0。",
+      "weights": {
+        "coverage": 35,
+        "engagement": 25,
+        "emphasis": 25,
+        "impact": 15,
+        "recency": 0
+      }
+    },
+    "status": "developing",
+    "finalizedAt": null,
+    "mode": "daily",
+    "legacy": false,
+    "coverageStart": "2026-12-21T21:51:26.783Z"
+  },
+  "close": null,
+  "closeStatus": "awaiting-close",
+  "marketOverview": {
+    "date": "2026-12-22",
+    "collectedAt": "2026-12-22T09:40:10.276Z",
+    "markets": [
+      {
+        "id": "sh",
+        "name": "上证指数",
+        "code": "000001.SH",
+        "category": "A股",
+        "value": "3,603.06",
+        "rawValue": 3603.06,
+        "previousClose": 3624.26,
+        "change": -0.58,
+        "time": "16:14:27",
+        "asOf": "2026-12-22T08:14:27.000Z",
+        "sourceLocalTime": "20261222161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          3620.39,
+          3623.17,
+          3626.41,
+          3626.36,
+          3622.4,
+          3621.19,
+          3619.08,
+          3619.76,
+          3614.32,
+          3616.03,
+          3615.41,
+          3617.3,
+          3612.18,
+          3611.86,
+          3604.3,
+          3607.21,
+          3595.26,
+          3597.92,
+          3604.69,
+          3608.6,
+          3606.62,
+          3606.03,
+          3606.1,
+          3605.88,
+          3605.19,
+          3606.31,
+          3604.99,
+          3601.54,
+          3603.89,
+          3600.2,
+          3603.06
+        ],
+        "turnoverYuan": 644187410000,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000001"
+      },
+      {
+        "id": "sz",
+        "name": "深证成指",
+        "code": "399001.SZ",
+        "category": "A股",
+        "value": "10,621.37",
+        "rawValue": 10621.37,
+        "previousClose": 10833.03,
+        "change": -1.95,
+        "time": "16:14:45",
+        "asOf": "2026-12-22T08:14:45.000Z",
+        "sourceLocalTime": "20261222161445",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          10810.58,
+          10827.11,
+          10871.28,
+          10852.68,
+          10822.1,
+          10805.04,
+          10806.38,
+          10809.61,
+          10776.65,
+          10769.57,
+          10766.98,
+          10763.79,
+          10729.07,
+          10719.69,
+          10688.07,
+          10702.73,
+          10644.47,
+          10645.31,
+          10681.45,
+          10683.52,
+          10686.14,
+          10675.47,
+          10667.31,
+          10683.44,
+          10658.55,
+          10666.89,
+          10664.07,
+          10651.81,
+          10649.27,
+          10627.64,
+          10625.1
+        ],
+        "turnoverYuan": 789826340000,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399001"
+      },
+      {
+        "id": "cy",
+        "name": "创业板指",
+        "code": "399006.SZ",
+        "category": "A股",
+        "value": "2,284.84",
+        "rawValue": 2284.84,
+        "previousClose": 2365.32,
+        "change": -3.4,
+        "time": "16:14:00",
+        "asOf": "2026-12-22T08:14:00.000Z",
+        "sourceLocalTime": "20261222161400",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          2360.03,
+          2367.1,
+          2380.04,
+          2371.99,
+          2362.86,
+          2358.82,
+          2357.94,
+          2358.17,
+          2347.6,
+          2343.69,
+          2342.47,
+          2339.51,
+          2328.08,
+          2324.29,
+          2315.89,
+          2320.79,
+          2304.07,
+          2301.71,
+          2311.01,
+          2309.81,
+          2310.01,
+          2305.48,
+          2302.64,
+          2309.15,
+          2300.92,
+          2301.78,
+          2301.23,
+          2297.28,
+          2294.14,
+          2287.85,
+          2285.89
+        ],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399006"
+      },
+      {
+        "id": "kc",
+        "name": "科创 50",
+        "code": "000688.SH",
+        "category": "A股",
+        "value": "1,280.35",
+        "rawValue": 1280.35,
+        "previousClose": 1329.98,
+        "change": -3.73,
+        "time": "16:14:09",
+        "asOf": "2026-12-22T08:14:09.000Z",
+        "sourceLocalTime": "20261222161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [
+          1324.73,
+          1331.94,
+          1332.74,
+          1328.75,
+          1323.06,
+          1320.05,
+          1319.31,
+          1322.15,
+          1317.38,
+          1315.09,
+          1315.51,
+          1318.66,
+          1312.51,
+          1310.93,
+          1303.88,
+          1305.61,
+          1293.82,
+          1294.63,
+          1310.26,
+          1305.54,
+          1301.04,
+          1298.37,
+          1296.79,
+          1302.58,
+          1296.1,
+          1296.11,
+          1294.12,
+          1287.28,
+          1284.72,
+          1278.21,
+          1280.29
+        ],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000688"
+      },
+      {
+        "id": "hk",
+        "name": "恒生指数",
+        "code": "HSI · 延迟",
+        "category": "全球",
+        "value": "22,230.68",
+        "rawValue": 22230.68,
+        "previousClose": 22214.8,
+        "change": 0.07,
+        "time": "17:24:07",
+        "asOf": "2026-12-22T09:24:07.000Z",
+        "sourceLocalTime": "2026/12/22 17:24:07",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSI"
+      },
+      {
+        "id": "sp",
+        "name": "标普 500",
+        "code": "SPX",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 7349.16,
+        "value": "7,349.16",
+        "change": 0.66,
+        "previousClose": 7301.33,
+        "quoteDate": "2026-12-21",
+        "tradeDate": "2026-12-21",
+        "exchangeQuoteDate": "2026-12-21",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-21 收盘 · 日K",
+        "collectedAt": "2026-12-22T02:54:56.883Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.INX",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-21",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "nas",
+        "name": "纳斯达克",
+        "code": "IXIC",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 25017.28,
+        "value": "25,017.28",
+        "change": 0.52,
+        "previousClose": 24888.18,
+        "quoteDate": "2026-12-21",
+        "tradeDate": "2026-12-21",
+        "exchangeQuoteDate": "2026-12-21",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-21 收盘 · 日K",
+        "collectedAt": "2026-12-22T02:54:56.883Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.IXIC",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-21",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "hs300",
+        "name": "沪深 300",
+        "code": "000300.SH",
+        "category": "A股",
+        "value": "3,956.55",
+        "rawValue": 3956.55,
+        "previousClose": 3987.46,
+        "change": -0.78,
+        "time": "16:14:09",
+        "asOf": "2026-12-22T08:14:09.000Z",
+        "sourceLocalTime": "20261222161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000300"
+      },
+      {
+        "id": "sz50",
+        "name": "上证 50",
+        "code": "000016.SH",
+        "category": "A股",
+        "value": "2,765.18",
+        "rawValue": 2765.18,
+        "previousClose": 2766.18,
+        "change": -0.04,
+        "time": "16:14:27",
+        "asOf": "2026-12-22T08:14:27.000Z",
+        "sourceLocalTime": "20261222161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000016"
+      },
+      {
+        "id": "zz500",
+        "name": "中证 500",
+        "code": "000905.SH",
+        "category": "A股",
+        "value": "6,485.18",
+        "rawValue": 6485.18,
+        "previousClose": 6571.8,
+        "change": -1.32,
+        "time": "16:14:09",
+        "asOf": "2026-12-22T08:14:09.000Z",
+        "sourceLocalTime": "20261222161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000905"
+      },
+      {
+        "id": "zz1000",
+        "name": "中证 1000",
+        "code": "000852.SH",
+        "category": "A股",
+        "value": "6,132.67",
+        "rawValue": 6132.67,
+        "previousClose": 6259,
+        "change": -2.02,
+        "time": "16:14:27",
+        "asOf": "2026-12-22T08:14:27.000Z",
+        "sourceLocalTime": "20261222161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000852"
+      },
+      {
+        "id": "bj50",
+        "name": "北证 50",
+        "code": "899050.BJ",
+        "category": "A股",
+        "value": "804.67",
+        "rawValue": 804.67,
+        "previousClose": 829.65,
+        "change": -3.01,
+        "time": "15:34:02",
+        "asOf": "2026-12-22T07:34:02.000Z",
+        "sourceLocalTime": "20261222153402",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "当日收盘报价",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/bj899050"
+      },
+      {
+        "id": "hktech",
+        "name": "恒生科技",
+        "code": "HSTECH · 延迟",
+        "category": "全球",
+        "value": "3,545.74",
+        "rawValue": 3545.74,
+        "previousClose": 3642.78,
+        "change": -2.66,
+        "time": "16:08:28",
+        "asOf": "2026-12-22T08:08:28.000Z",
+        "sourceLocalTime": "2026/12/22 16:08:28",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSTECH"
+      },
+      {
+        "id": "dji",
+        "name": "道琼斯",
+        "code": "DJI",
+        "category": "全球",
+        "group": "美股",
+        "rawValue": 49799.83,
+        "value": "49,799.83",
+        "change": 0.45,
+        "previousClose": 49574.63,
+        "quoteDate": "2026-12-21",
+        "tradeDate": "2026-12-21",
+        "exchangeQuoteDate": "2026-12-21",
+        "exchangeTimezone": "America/New_York",
+        "frequency": "daily-close",
+        "overnight": true,
+        "status": "overnight-close",
+        "asOf": null,
+        "time": "12-21 收盘 · 日K",
+        "collectedAt": "2026-12-22T02:54:56.883Z",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.DJI",
+        "trend": [],
+        "confirmation": "来源已完成交易日日K收盘字段；并非交易所实时直连",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-21",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘"
+      },
+      {
+        "id": "oil",
+        "name": "布伦特原油",
+        "code": "USD / 桶 · 期货",
+        "category": "商品汇率",
+        "value": "89.53",
+        "rawValue": 89.53,
+        "change": 1.06,
+        "time": "17:40:02",
+        "asOf": "2026-12-22T09:40:02.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_OIL"
+      },
+      {
+        "id": "gold",
+        "name": "纽约黄金",
+        "code": "USD / 盎司 · 期货",
+        "category": "商品汇率",
+        "value": "3,603.83",
+        "rawValue": 3603.83,
+        "change": -0.88,
+        "time": "17:40:08",
+        "asOf": "2026-12-22T09:40:08.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_GC"
+      },
+      {
+        "id": "copper",
+        "name": "LME 铜",
+        "code": "USD / 吨",
+        "category": "商品汇率",
+        "value": "11,940.38",
+        "rawValue": 11940.38,
+        "change": -0.51,
+        "time": "17:40:03",
+        "asOf": "2026-12-22T09:40:03.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_CAD"
+      },
+      {
+        "id": "nk",
+        "name": "日经 225",
+        "code": "N225",
+        "category": "全球",
+        "value": "61,013.60",
+        "change": -0.69,
+        "time": "14:30:00",
+        "asOf": "2026-12-22T06:30:00.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "亚太",
+        "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+      },
+      {
+        "id": "fx",
+        "name": "美元 / 离岸人民币",
+        "code": "USD / CNH",
+        "category": "商品汇率",
+        "value": "6.7099",
+        "change": 0.01,
+        "time": "17:40:12",
+        "asOf": "2026-12-22T09:40:12.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-22",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-22",
+        "group": "汇率",
+        "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+      },
+      {
+        "id": "bond",
+        "name": "中国 10Y 国债",
+        "code": "到期收益率 · 日度",
+        "category": "商品汇率",
+        "value": "1.5150%",
+        "rawValue": 1.515,
+        "change": 0.0096,
+        "time": "12-21 · 日度",
+        "asOf": null,
+        "quoteDate": "2026-12-21",
+        "frequency": "daily",
+        "source": "东方财富",
+        "status": "daily",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "日度 · 2026-12-21",
+        "group": "利率",
+        "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+      }
+    ],
+    "sources": [
+      {
+        "id": "quotes",
+        "name": "腾讯财经",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "trends",
+        "name": "腾讯财经分钟线",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "extra",
+        "name": "东方财富跨市场",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "intraday",
+        "name": "东方财富分时",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "candles",
+        "name": "东方财富日 K",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "fetch failed"
+      },
+      {
+        "id": "sectors",
+        "name": "东方财富板块",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "up",
+        "name": "东方财富涨停池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "down",
+        "name": "东方财富跌停池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "broken",
+        "name": "东方财富炸板池",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "bond",
+        "name": "东方财富国债收益率",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T09:40:10.276Z"
+      },
+      {
+        "id": "breadth",
+        "name": "东方财富全 A 股情绪",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "HTTP 502"
+      },
+      {
+        "id": "overnight",
+        "name": "腾讯财经 · 隔夜日 K 收盘",
+        "status": "ok",
+        "lastSuccessAt": "2026-12-22T02:54:56.883Z"
+      }
+    ],
+    "overnight": {
+      "policy": "previous-us-session-close",
+      "aShareDate": "2026-12-22",
+      "usTradeDate": "2026-12-21",
+      "status": "locked",
+      "lockedAt": "2026-12-22T02:54:56.883Z"
+    },
+    "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
+  },
+  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
+}
