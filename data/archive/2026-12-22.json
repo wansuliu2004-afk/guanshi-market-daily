@@ -1,12 +1,82 @@
 {
   "date": "2026-12-22",
   "cutoffAt": "2026-12-22T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-21T21:51:30.925Z",
-  "lastSavedAt": "2026-12-22T09:40:19.044Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-22T17:14:16.625Z",
+  "sealedAt": "2026-12-22T17:14:11.912Z",
   "news": {
     "items": [
+      {
+        "id": "topic-f913b49ba073c4cc5dc5",
+        "title": "旭辉控股收到汇丰提出的清盘呈请",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569483",
+        "summary": "财联社12月22日电，旭辉控股表示，已收到汇丰因指称公司未履行担保付款义务而向香港高等法院提出的清盘呈请。汇丰的清盘呈请涉及旭辉为旭昌融资项下50%未偿还款项所提供的担保，金额约为5.3625亿港元旭辉反对该清盘呈请，称此举“令人遗憾”，且不符合债权人的最佳利益。香港高等法院已…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T15:37:34.000Z",
+        "date": "2026-12-22",
+        "time": "23:37",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569483"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961607183.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 70,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.2,
+          "recency": 24.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-de93fb3e76fbc2127177",
+        "title": "美国消费者信心下滑 几乎抹去中期选举后全部升幅",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569485",
+        "summary": "财联社12月22日电，美国12月消费者信心下降，民众对经济和劳动力市场的看法转差，消费者信心指数几乎回吐上月中期选举后的全部升幅。世界大型企业联合会周二公布的数据显示，消费者信心指数下降10.2点至92.2。这低于调查中所有经济学家的预期。这些数据表明，尽管近期汽油价格下跌且失…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T15:38:27.000Z",
+        "date": "2026-12-22",
+        "time": "23:38",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569485"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961607012.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 68.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 26.5,
+          "recency": 24.3,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
       {
         "id": "topic-7ad585e702965fb4584f",
         "title": "瑞银：铜价回调掩盖供应困境 明年年中有望上涨近三成",
@@ -29,157 +99,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.8,
+        "score": 53,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24,
-          "recency": 24.3,
+          "engagement": 21.2,
+          "recency": 14.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "有色金属"
         ],
-        "rank": 1,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-ab212666d823490258d5",
-        "title": "比特币势创2022年加密货币寒冬以来最差季度表现",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612223961317839.html",
-        "summary": "比特币势将录得2022年加密货币寒冬以来最糟糕的季度表现。如今，市场对比特币长期安全性的担忧引发猛烈抛售，其价格随后在较低区间企稳。周二伦敦早盘交易中，这一最大加密货币的价格微弹，徘徊在45,500美元左右，本季度累计跌幅约46%，迈向自2022年第二季度以来的最大季度跌幅。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:22:44.000Z",
-        "date": "2026-12-22",
-        "time": "17:22",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612223961317839.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2569134"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 63.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 22,
-          "recency": 24.4,
-          "emphasis": 0
-        },
-        "category": "宏观",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-03cab15b90857f001ac4",
-        "title": "瑞银：五大科技巨头明年发债规模料超3300亿美元",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2569128",
-        "summary": "财联社12月22日电，瑞银21日发布研报指出，随着AI基础设施投资持续扩张，全球五大超大规模云计算企业2027年的发债规模预计不低于今年的3320亿美元，其中美元债券占比预计仍将达到70%左右。瑞银认为，持续的债券供应压力及市场对AI投资回报的担忧，可能使科技企业信用利差维持在…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-22T09:18:55.000Z",
-        "date": "2026-12-22",
-        "time": "17:18",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2569128"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://bond.eastmoney.com/a/202612223961316592.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 61.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 20,
-          "recency": 24.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 3,
         "importance": "重磅"
-      },
-      {
-        "id": "topic-882acfdf66d80f02652a",
-        "title": "中超控股：子公司合计中标10.31亿元项目",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2569143",
-        "summary": "财联社12月22日电，中超控股(002471.SZ)公告称，公司全资子公司中超电缆、明珠电缆、远方电缆及控股子公司科耐特近日中标国家电网等多个项目，中标金额合计10.31亿元，占公司2025年度经审计营收的19.89%。上述项目涉及电力电缆、控制电缆、架空绝缘导线等产品，实施不…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-22T09:23:11.000Z",
-        "date": "2026-12-22",
-        "time": "17:23",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2569143"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961319959.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18,
-          "recency": 24.4,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-696b76c0c1ff4c31aa02",
-        "title": "菲律宾发布“电动汽车激励战略”指南",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2569157",
-        "summary": "财联社12月22日电，菲贸工部当日发布“电动汽车激励战略”（EVIS）指南，要求参与该计划的制造商承诺投入50亿比索以上；电动汽车年产量需达10000辆以上；零部件本地化率初期设定为15%，并逐步提升至35%。该计划主要提供固定投资支持（FIS）和产量激励（PVI）两种形式的财…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-22T09:31:17.000Z",
-        "date": "2026-12-22",
-        "time": "17:31",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2569157"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961319197.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 58.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 16,
-          "recency": 24.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 5,
-        "importance": "关注"
       },
       {
         "id": "topic-eaa7256829602ce17234",
@@ -203,77 +135,432 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.3,
+        "score": 52.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.6,
-          "recency": 8.7,
+          "engagement": 22.9,
+          "recency": 5.1,
           "emphasis": 6.5
         },
         "category": "海外",
         "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ab212666d823490258d5",
+        "title": "比特币势创2022年加密货币寒冬以来最差季度表现",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612223961317839.html",
+        "summary": "比特币势将录得2022年加密货币寒冬以来最糟糕的季度表现。如今，市场对比特币长期安全性的担忧引发猛烈抛售，其价格随后在较低区间企稳。周二伦敦早盘交易中，这一最大加密货币的价格微弹，徘徊在45,500美元左右，本季度累计跌幅约46%，迈向自2022年第二季度以来的最大季度跌幅。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T09:22:44.000Z",
+        "date": "2026-12-22",
+        "time": "17:22",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612223961317839.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569134"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 51.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.4,
+          "recency": 14.4,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ee7932cd808ec21bc5bb",
+        "title": "美股纳指低开1.2% 芯片股遭抛售 英伟达跌近5%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961573396.html",
+        "summary": "美股三大指数开盘涨跌互现，道琼斯指数涨0.02%，标普500指数跌0.59%，纳斯达克综合指数跌1.20%。芯片股集体下挫，闪迪跌超7%，海力士、拉姆研究、应用材料跌超6%，ARM、Cerebras、希捷科技、AMD、美光科技跌超5%，台积电、阿斯麦、恩智浦跌超4%，博通、英特…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T14:30:03.000Z",
+        "date": "2026-12-22",
+        "time": "22:30",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961573396.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.5,
+          "recency": 22.1,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
         "rank": 6,
         "importance": "关注"
       },
       {
-        "id": "topic-b9f88ca99c04662cec48",
-        "title": "京东宣布向追觅科技注资",
+        "id": "topic-fd8d6797f4d2a92a4b9c",
+        "title": "巴菲特逝世后首宗大额加仓！伯克希尔连续三日增持达美航空 持股比例突破10%“举牌线”",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961313145.html",
-        "summary": "【京东决定向追觅科技注资】京东集团22日声明，决定向追觅科技注资，帮助这家企业尽可能走出眼下的困境，恢复经营的连续性。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961606958.html",
+        "summary": "在公司创始人、“股神”沃伦·巴菲特（Warren Buffett）清仓美国四大航空公司六年后，伯克希尔·哈撒韦再次将达美航空持股比例提高至10%以上。这是巴菲特12月1日逝世后，伯克希尔在公开市场完成的首宗大额股票增持。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:12:28.000Z",
+        "publishedAt": "2026-12-22T15:39:15.000Z",
         "date": "2026-12-22",
-        "time": "17:12",
+        "time": "23:39",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961313145.html"
+            "url": "https://finance.eastmoney.com/a/202612223961606958.html"
           }
         ],
         "sourceCount": 1,
-        "score": 53.5,
+        "score": 50.4,
         "signals": {
           "coverage": 0,
-          "engagement": 29.5,
-          "recency": 24.1,
+          "engagement": 26.1,
+          "recency": 24.3,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "公司",
         "sectors": [],
         "rank": 7,
         "importance": "关注"
       },
       {
-        "id": "topic-b4ee41bb5a0653f4a3f8",
-        "title": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
+        "id": "topic-187dadbeef337b6b8aae",
+        "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961303458.html",
-        "summary": "【完善民企参与国家重大项目建设长效机制 方案来了】记者12月22日从国家发展改革委了解到，八部门近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。方案提出，明确民营企业参与重点，严禁违法违规设置参与障碍，扩大基础设施领域重大项目参与范围，推动深度参与新兴产…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961512614.html",
+        "summary": "12月22日，中国半导体行业协会发布声明：今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:03:44.000Z",
+        "publishedAt": "2026-12-22T13:31:33.000Z",
         "date": "2026-12-22",
-        "time": "17:03",
+        "time": "21:31",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961303458.html"
+            "url": "https://finance.eastmoney.com/a/202612223961512614.html"
           }
         ],
         "sourceCount": 1,
-        "score": 53.4,
+        "score": 50.2,
         "signals": {
           "coverage": 0,
-          "engagement": 29.6,
-          "recency": 23.8,
+          "engagement": 29.9,
+          "recency": 20.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ce577f0db8bc0f47d56d",
+        "title": "金科股份：收到终止上市事先告知书 12月23日起停牌",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961500637.html",
+        "summary": "金科股份(000656.SZ)公告称，公司收到深交所下发的《终止上市事先告知书》，因公司股票在2026年11月25日至12月22日期间连续二十个交易日收盘价均低于1元，触及终止上市情形，深交所拟决定终止公司股票上市交易。公司股票自12月23日起停牌，不进入退市整理期，若最终终止…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:15:14.000Z",
+        "date": "2026-12-22",
+        "time": "21:15",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961500637.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.7,
+          "recency": 19.9,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-03cab15b90857f001ac4",
+        "title": "瑞银：五大科技巨头明年发债规模料超3300亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569128",
+        "summary": "财联社12月22日电，瑞银21日发布研报指出，随着AI基础设施投资持续扩张，全球五大超大规模云计算企业2027年的发债规模预计不低于今年的3320亿美元，其中美元债券占比预计仍将达到70%左右。瑞银认为，持续的债券供应压力及市场对AI投资回报的担忧，可能使科技企业信用利差维持在…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:18:55.000Z",
+        "date": "2026-12-22",
+        "time": "17:18",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569128"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bond.eastmoney.com/a/202612223961316592.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.6,
+          "recency": 14.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-d0b081b0550caeb31b73",
+        "title": "美国12月消费者信心指数降至92.2 低于所有预期",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961603955.html",
+        "summary": "世界大型企业联合会公布的数据显示，美国12月消费者信心指数从前月的102.4降至92.2。44位经济学家的预估中值为101.8，预估区间为93至106。前月数据从103.3下修至102.4。当前状况指数从131.3降至119.9。预期指数从83降至73.8。通胀预期中值为4.4…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T15:18:28.000Z",
+        "date": "2026-12-22",
+        "time": "23:18",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961603955.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.6,
+          "recency": 23.6,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-5efd55ef74fe1b631a1a",
+        "title": "国际油价快速走高 WTI原油期货涨4%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961497276.html",
+        "summary": "国际油价快速走高，截至发稿，WTI原油期货价格涨4.01%，报84.94美元/桶；布伦特原油期货价格涨3.83%，报91.98美元/桶。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:11:35.000Z",
+        "date": "2026-12-22",
+        "time": "21:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961497276.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.9,
+          "recency": 19.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-251d218fab41394b9635",
+        "title": "市场监管总局：要促进监管模式重塑 加快推进大数据、物联网、人工智能等新技术、新手段的转化应用迭代",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961539080.html",
+        "summary": "会议强调，智慧监管是实现市场监管现代化的重要手段。要推动监管理念内嵌，全面落实法治监管、信用监管、智慧监管要求，理清智慧监管工作的内在逻辑；要实现业务流程再造，打造智慧监管数据底座，用数智系统的强约束推动实现市场监管要求的连贯统一；要促进监管模式重塑，加快推进大数据、物联网、人…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:49:42.000Z",
+        "date": "2026-12-22",
+        "time": "21:49",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961539080.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.6,
+          "recency": 20.9,
           "emphasis": 0
         },
         "category": "政策",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-882acfdf66d80f02652a",
+        "title": "中超控股：子公司合计中标10.31亿元项目",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569143",
+        "summary": "财联社12月22日电，中超控股(002471.SZ)公告称，公司全资子公司中超电缆、明珠电缆、远方电缆及控股子公司科耐特近日中标国家电网等多个项目，中标金额合计10.31亿元，占公司2025年度经审计营收的19.89%。上述项目涉及电力电缆、控制电缆、架空绝缘导线等产品，实施不…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:23:11.000Z",
+        "date": "2026-12-22",
+        "time": "17:23",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569143"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961319959.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 16.2,
+          "recency": 14.4,
+          "emphasis": 0
+        },
+        "category": "公司",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-fda9f59d3a1654a53885",
+        "title": "美国至12月19日当周红皮书商业零售销售同比增长11.6%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961547482.html",
+        "summary": "美国至12月19日当周红皮书商业零售销售同比增长11.6%，前值9.8%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:57:38.000Z",
+        "date": "2026-12-22",
+        "time": "21:57",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961547482.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.1,
+          "recency": 21.1,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ae3da17a495689f49a03",
+        "title": "自动驾驶汽车产业发展联席会正式成立",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961513668.html",
+        "summary": "中国汽车工业协会22日下午在北京中国科技会堂成功召开自动驾驶汽车产业发展研讨会。会上，由中汽协会发起的自动驾驶汽车产业发展联席会正式成立。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:29:53.000Z",
+        "date": "2026-12-22",
+        "time": "21:29",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961513668.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.8,
+          "recency": 20.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-156e39130de5abde5ff5",
+        "title": "以色列将斥资8.77亿美元用于获取英伟达人工智能算力",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961543561.html",
+        "summary": "据以色列方面消息，以色列与科技公司Nebius签署了一份为期六年、价值8.77亿美元的合同，这份合同将确保以色列获得用于发展人工智能（AI）的先进算力。合同规定，将使用英伟达最新处理器，来满足高校、政府机构以及企业的（算力）需求。大部分计算基础设施将部署在以色列境外。不过，为应…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:55:06.000Z",
+        "date": "2026-12-22",
+        "time": "21:55",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961543561.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.6,
+          "recency": 21,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 17,
+        "importance": "一般"
       },
       {
         "id": "topic-38e4f3c285e1ad14100e",
@@ -297,363 +584,90 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53,
+        "score": 46.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28,
-          "recency": 7.5,
+          "engagement": 24.7,
+          "recency": 4.4,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-7a77f646a3bd54e3b634",
-        "title": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961236312.html",
-        "summary": "外交部发言人郭嘉昆主持12月22日例行记者会。会上有外媒记者提问称：据美国商务部长卢特尼克称，美国商务部正在敲定一项规则，该规则将阻止中国公司远程访问位于美国数据中心的人工智能计算能力。中方对此有何评论？郭嘉昆对此表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:46:01.000Z",
-        "date": "2026-12-22",
-        "time": "15:46",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961236312.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.8,
-          "recency": 21.3,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-79ee23bb619626ce33ce",
-        "title": "摩根士丹利在中际旭创H股的持股比例于12月17日从5.65%升至6.29%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961312712.html",
-        "summary": "香港交易所信息显示，摩根士丹利在中际旭创H股的持股比例于12月17日从5.65%升至6.29%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:07:29.000Z",
-        "date": "2026-12-22",
-        "time": "17:07",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961312712.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.7,
-          "recency": 23.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-41c283206797574752cd",
-        "title": "美股存储板块盘前普跌 美光跌3.36%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961304126.html",
-        "summary": "美股存储板块盘前普跌，美光跌3.36%，闪迪跌4.92%，SK海力士跌5.04%，西部数据跌4.55%，希捷科技跌4.16%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:02:00.000Z",
-        "date": "2026-12-22",
-        "time": "17:02",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961304126.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.7,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-62a745898ffe0af97b2a",
-        "title": "君亭酒店：终止筹划控制权变更事项 股票复牌",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961293590.html",
-        "summary": "君亭酒店(301073.SZ)公告称，公司收到控股股东吴启元通知，其筹划的公司控制权变更事项因交易对方未就相关事项达成预期进度，经慎重考虑并友好协商，交易双方决定终止本次筹划。公司股票自2026年12月23日上午开市起复牌。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T08:48:17.000Z",
-        "date": "2026-12-22",
-        "time": "16:48",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961293590.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.1,
-          "recency": 23.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-93969e5dc03c6d2bede8",
-        "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961236767.html",
-        "summary": "12月22日路透社报道，英特尔（INTC.US）已获得字节跳动、阿里巴巴（BABA.US）和腾讯等中国科技企业对其新款AI芯片CrescentIsland的采购承诺，数量合计超过200万颗，潜在价值约160亿至220亿美元，但目前尚未形成正式订单。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:44:41.000Z",
-        "date": "2026-12-22",
-        "time": "15:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961236767.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.9,
-          "recency": 21.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体",
-          "人工智能"
-        ],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-aa9f03d60e2ada37b652",
-        "title": "12月22日涨停复盘：36只股涨停 粤宏远4连板",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612223961239276.html",
-        "summary": "涨停个股数量方面，今日共计36股涨停，另有35只个股盘中一度触及涨停，封板率50.7%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:56:08.000Z",
-        "date": "2026-12-22",
-        "time": "15:56",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612223961239276.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.4,
-          "recency": 21.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-74fba086718741c7c23b",
-        "title": "12月22日港股收盘：恒指涨0.07% 恒生科技指数跌2.66%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612223961259849.html",
-        "summary": "恒生指数收报22230.68点，涨15.88点，涨幅0.07%；恒生科技指数收报3545.74点，跌97.04点，跌幅2.66%。恒生指数成分股中东方海外国际、海底捞、百威亚太涨幅居前，华虹宏力、中芯国际、快手-W跌幅靠前。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T08:10:21.000Z",
-        "date": "2026-12-22",
-        "time": "16:10",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612223961259849.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.8,
-          "recency": 22.1,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-88bbcbb3e392520c4869",
-        "title": "英伟达美股夜盘跌幅扩大至5%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961233566.html",
-        "summary": "英伟达美股夜盘跌幅扩大至5%；英特尔夜盘跌幅收窄至2%，此前一度跌约4%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:41:41.000Z",
-        "date": "2026-12-22",
-        "time": "15:41",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961233566.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.7,
-          "recency": 21.2,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b386decf0248d7ec967e",
-        "title": "阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961240551.html",
-        "summary": "12月22日，荷兰光刻机巨头阿斯麦（ASML.US）就美国《MATCH法案》发表声明称，美国国会投票本身不会立即改变ASML的运营。公司仍计划在2027年将深紫外（DUV）浸没式光刻设备产能提高30%，并继续研究2028年进一步扩大产能的可能性。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:57:02.000Z",
-        "date": "2026-12-22",
-        "time": "15:57",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961240551.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28,
-          "recency": 21.7,
-          "emphasis": 0
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-1b678f69eb13a66bcee1",
-        "title": "印度股市收复年内全部跌幅 “反AI交易”促使资金重新配置 外资创纪录回流",
+        "id": "topic-696b76c0c1ff4c31aa02",
+        "title": "菲律宾发布“电动汽车激励战略”指南",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569157",
+        "summary": "财联社12月22日电，菲贸工部当日发布“电动汽车激励战略”（EVIS）指南，要求参与该计划的制造商承诺投入50亿比索以上；电动汽车年产量需达10000辆以上；零部件本地化率初期设定为15%，并逐步提升至35%。该计划主要提供固定投资支持（FIS）和产量激励（PVI）两种形式的财…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T09:31:17.000Z",
+        "date": "2026-12-22",
+        "time": "17:31",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569157"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961319197.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.2,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.1,
+          "recency": 14.6,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-d155622b9c63703cdda8",
+        "title": "中国信通院：我国智能算力规模已达2592 EFLOPS 同比增长146%",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961261187.html",
-        "summary": "今年以来，印度股市承受着巨大压力。由于美伊冲突切断了石油和化肥供应，对于高度依赖能源进口的印度而言，股市和货币表现一度在全球范围内垫底。Nifty 500指数最大跌幅达14%，印度卢比兑美元汇率一度贬值7%。 然而，11月美国中期选举引发了市场对人工智能热潮可持续性的担忧，投资…",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961480528.html",
+        "summary": "中国信息通信研究院云计算与数字化研究所副所长李洁表示，依托算力态势感知监测系统，我国已实现算力数据常态化更新，算力监测范围覆盖全国31个省区市。工信部数据显示，截至2026年9月底，我国智能算力规模达到2592 EFLOPS，同比增长146%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T08:10:30.000Z",
+        "publishedAt": "2026-12-22T12:52:08.000Z",
         "date": "2026-12-22",
-        "time": "16:10",
+        "time": "20:52",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961261187.html"
+            "url": "https://finance.eastmoney.com/a/202612223961480528.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.5,
+        "score": 46.1,
         "signals": {
           "coverage": 0,
-          "engagement": 27.5,
-          "recency": 22.1,
+          "engagement": 26.8,
+          "recency": 19.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-77f68be13054ce14646f",
-        "title": "美股光通信股盘前普跌 Lumentum跌超6%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961306225.html",
-        "summary": "美股光通信股盘前普跌，Lumentum跌6.20%，康宁跌4.23%，Coherent跌6.47%，应用光电跌6.34%，Ciena跌4.33%，博通跌3.50%，迈威尔科技跌5.69%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T09:02:20.000Z",
-        "date": "2026-12-22",
-        "time": "17:02",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961306225.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.5,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-22T09:40:10.214Z",
-    "collectedAt": "2026-12-22T09:40:10.214Z",
-    "latestPublishedAt": "2026-12-22T09:39:15.000Z",
-    "totalCandidates": 287,
-    "financeCandidates": 180,
+    "asOf": "2026-12-22T17:14:11.922Z",
+    "collectedAt": "2026-12-22T17:14:11.922Z",
+    "latestPublishedAt": "2026-12-22T15:59:25.000Z",
+    "totalCandidates": 381,
+    "financeCandidates": 237,
     "sources": [
       {
         "id": "cls",
@@ -661,9 +675,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
-        "count": 13,
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -672,8 +686,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -683,7 +697,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "checkedAt": "2026-12-22T17:14:11.922Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -694,9 +708,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
-        "count": 1,
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
+        "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -713,7 +727,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-22",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-22T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-22",
@@ -3808,5 +3823,12 @@
       "status": "locked",
       "lockedAt": "2026-12-22T02:54:56.883Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-22T16:00:00.000Z",
+    "completedAt": "2026-12-22T17:14:16.625Z",
+    "newsCollectedAt": "2026-12-22T17:14:11.922Z",
+    "marketCollectedAt": "2026-12-22T09:40:10.276Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

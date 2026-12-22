@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-22",
   "cutoffAt": "2026-12-22T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-22T17:14:16.625Z",
   "createdAt": "2026-12-21T21:51:31.049Z",
-  "updatedAt": "2026-12-22T09:40:20.123Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-22T17:14:16.673Z",
+  "finalizedAt": "2026-12-22T17:14:16.673Z",
+  "status": "final",
   "news": {
     "date": "2026-12-22",
     "cutoffAt": "2026-12-22T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.4,
+        "score": 55.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.7,
+          "engagement": 19.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -44,6 +44,78 @@
         "category": "海外",
         "sectors": [],
         "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-f913b49ba073c4cc5dc5",
+        "title": "旭辉控股收到汇丰提出的清盘呈请",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569483",
+        "summary": "财联社12月22日电，旭辉控股表示，已收到汇丰因指称公司未履行担保付款义务而向香港高等法院提出的清盘呈请。汇丰的清盘呈请涉及旭辉为旭昌融资项下50%未偿还款项所提供的担保，金额约为5.3625亿港元旭辉反对该清盘呈请，称此举“令人遗憾”，且不符合债权人的最佳利益。香港高等法院已…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T15:37:34.000Z",
+        "date": "2026-12-22",
+        "time": "23:37",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569483"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961607183.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 44,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-de93fb3e76fbc2127177",
+        "title": "美国消费者信心下滑 几乎抹去中期选举后全部升幅",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2569485",
+        "summary": "财联社12月22日电，美国12月消费者信心下降，民众对经济和劳动力市场的看法转差，消费者信心指数几乎回吐上月中期选举后的全部升幅。世界大型企业联合会周二公布的数据显示，消费者信心指数下降10.2点至92.2。这低于调查中所有经济学家的预期。这些数据表明，尽管近期汽油价格下跌且失…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-22T15:38:27.000Z",
+        "date": "2026-12-22",
+        "time": "23:38",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2569485"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961607012.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -68,18 +140,49 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.8,
+        "score": 41.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
+          "engagement": 20.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 2,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3527fc8f69dc68b5c4f0",
+        "title": "香港证监会、港交所纷纷发声 事关网络安全",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612213960511986.html",
+        "summary": "12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构，网络安全事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-21T16:18:24.000Z",
+        "date": "2026-12-22",
+        "time": "00:18",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612213960511986.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-7ad585e702965fb4584f",
@@ -103,10 +206,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 40.5,
+        "score": 38.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 17.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -115,8 +218,8 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 6,
+        "importance": "关注"
       },
       {
         "id": "topic-ab212666d823490258d5",
@@ -140,10 +243,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.8,
+        "score": 36.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.3,
+          "engagement": 16.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -152,38 +255,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-3527fc8f69dc68b5c4f0",
-        "title": "香港证监会、港交所纷纷发声 事关网络安全",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612213960511986.html",
-        "summary": "12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构，网络安全事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-21T16:18:24.000Z",
-        "date": "2026-12-22",
-        "time": "00:18",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612213960511986.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 38.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 5,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -208,17 +280,50 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.2,
+        "score": 35.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.7,
+          "engagement": 14.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-251d218fab41394b9635",
+        "title": "市场监管总局：要促进监管模式重塑 加快推进大数据、物联网、人工智能等新技术、新手段的转化应用迭代",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961539080.html",
+        "summary": "会议强调，智慧监管是实现市场监管现代化的重要手段。要推动监管理念内嵌，全面落实法治监管、信用监管、智慧监管要求，理清智慧监管工作的内在逻辑；要实现业务流程再造，打造智慧监管数据底座，用数智系统的强约束推动实现市场监管要求的连贯统一；要促进监管模式重塑，加快推进大数据、物联网、人…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:49:42.000Z",
+        "date": "2026-12-22",
+        "time": "21:49",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961539080.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 35,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "政策",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -243,18 +348,51 @@
           }
         ],
         "sourceCount": 2,
-        "score": 35.5,
+        "score": 34,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15,
+          "engagement": 13.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 7,
+        "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-187dadbeef337b6b8aae",
+        "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961512614.html",
+        "summary": "12月22日，中国半导体行业协会发布声明：今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:31:33.000Z",
+        "date": "2026-12-22",
+        "time": "21:31",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961512614.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 32.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-696b76c0c1ff4c31aa02",
@@ -278,143 +416,13 @@
           }
         ],
         "sourceCount": 2,
-        "score": 33.8,
+        "score": 32.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 13.3,
+          "engagement": 11.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-70886164484d62432530",
-        "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2568297",
-        "summary": "财联社12月22日电，杰富瑞裁减利率和机构债券交易部门员工。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-21T19:06:04.000Z",
-        "date": "2026-12-22",
-        "time": "03:06",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2568297"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 33.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 21.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-435a595ee1406f008991",
-        "title": "今飞凯达：向特定对象发行股票获证监会同意注册批复",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961274923.html",
-        "summary": "今飞凯达(002863.SZ)公告称，公司近日收到证监会出具的《关于同意浙江今飞凯达轮毂股份有限公司向特定对象发行股票注册的批复》，同意公司向特定对象发行股票的注册申请。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T08:21:10.000Z",
-        "date": "2026-12-22",
-        "time": "16:21",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961274923.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 32.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 17.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-b01261d79ed4a4d9202f",
-        "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2568310",
-        "summary": "财联社12月22日电，OpenAI消息，将在Daybreak中推出两款模型，GPT-6.2 Cyber和Cyber-Critical。",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-21T20:43:51.000Z",
-        "date": "2026-12-22",
-        "time": "04:43",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2568310"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223960602574.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 32.2,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 11.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-3b9a7b0fcf3d00f8791c",
-        "title": "印度一口气拿下三大贸易协议 莫迪要拼出口了？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612213960475593.html",
-        "summary": "谈了近20年，总人口接近20亿的欧盟和印度，终于签了自贸协定。复旦大学国际问题研究院副院长、南亚研究中心副主任林民旺向记者表示，美国总统特朗普的贸易政策对于印欧来说是最直接的外部变量，起到了“最后一脚”的作用，成为自贸协定重要的外部推动力。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T01:11:39.000Z",
-        "date": "2026-12-22",
-        "time": "09:11",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612213960475593.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 31.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
         },
         "category": "行业",
         "sectors": [],
@@ -455,6 +463,37 @@
         "importance": "一般"
       },
       {
+        "id": "topic-5efd55ef74fe1b631a1a",
+        "title": "国际油价快速走高 WTI原油期货涨4%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961497276.html",
+        "summary": "国际油价快速走高，截至发稿，WTI原油期货价格涨4.01%，报84.94美元/桶；布伦特原油期货价格涨3.83%，报91.98美元/桶。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T13:11:35.000Z",
+        "date": "2026-12-22",
+        "time": "21:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961497276.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
         "id": "topic-93969e5dc03c6d2bede8",
         "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
         "source": "东方财富",
@@ -472,10 +511,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31.6,
+        "score": 31.5,
         "signals": {
           "coverage": 0,
-          "engagement": 24.1,
+          "engagement": 24,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -485,211 +524,179 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-be27e078565718daa870",
-        "title": "美众议院通过涉芯片出口管制法案 欧盟官员发声称“遗憾”",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961123020.html",
-        "summary": "据法新社等媒体报道，美国众议院当地时间周一（21日）投票通过了包括《硬件技术管制多边协调法案》（MATCH法案）在内的3项芯片出口管制法案，此前相关法案在参议院通过。对于美国国会此次通过所谓MATCH法案，欧盟官员、荷兰首相表态反对。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T02:38:58.000Z",
-        "date": "2026-12-22",
-        "time": "10:38",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961123020.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 30.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 18.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
         "rank": 15,
         "importance": "一般"
       },
       {
-        "id": "topic-7f0dc37233b365fb34ea",
-        "title": "华为算力概念震荡下挫 华胜天成逼近跌停",
+        "id": "topic-ee7932cd808ec21bc5bb",
+        "title": "美股纳指低开1.2% 芯片股遭抛售 英伟达跌近5%",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961120293.html",
-        "summary": "华为算力概念盘中震荡下挫，华胜天成逼近跌停，浙大网新、卡莱特、常山北明、四川长虹、拓维信息等跌幅靠前。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961573396.html",
+        "summary": "美股三大指数开盘涨跌互现，道琼斯指数涨0.02%，标普500指数跌0.59%，纳斯达克综合指数跌1.20%。芯片股集体下挫，闪迪跌超7%，海力士、拉姆研究、应用材料跌超6%，ARM、Cerebras、希捷科技、AMD、美光科技跌超5%，台积电、阿斯麦、恩智浦跌超4%，博通、英特…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T02:33:47.000Z",
+        "publishedAt": "2026-12-22T14:30:03.000Z",
         "date": "2026-12-22",
-        "time": "10:33",
+        "time": "22:30",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961120293.html"
+            "url": "https://finance.eastmoney.com/a/202612223961573396.html"
           }
         ],
         "sourceCount": 1,
-        "score": 30.5,
+        "score": 31.2,
         "signals": {
           "coverage": 0,
-          "engagement": 23,
+          "engagement": 23.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
-        "category": "行业",
+        "category": "海外",
         "sectors": [
+          "半导体",
           "人工智能"
         ],
         "rank": 16,
         "importance": "一般"
       },
       {
-        "id": "topic-a4951de9573069da48bb",
-        "title": "邵阳液压：发行股份购买资产并募集配套资金获证监会批复",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961289876.html",
-        "summary": "邵阳液压(301079.SZ)公告称，公司收到证监会批复，同意公司发行股份及支付现金购买新承航锐100%股份并募集配套资金不超过4.23亿元的注册申请。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T08:41:35.000Z",
+        "id": "topic-70886164484d62432530",
+        "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568297",
+        "summary": "财联社12月22日电，杰富瑞裁减利率和机构债券交易部门员工。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T19:06:04.000Z",
         "date": "2026-12-22",
-        "time": "16:41",
+        "time": "03:06",
         "relatedSources": [
           {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961289876.html"
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568297"
           }
         ],
         "sourceCount": 1,
-        "score": 29.7,
+        "score": 31.1,
         "signals": {
           "coverage": 0,
-          "engagement": 14.7,
+          "engagement": 19.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3b9a7b0fcf3d00f8791c",
+        "title": "印度一口气拿下三大贸易协议 莫迪要拼出口了？",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960475593.html",
+        "summary": "谈了近20年，总人口接近20亿的欧盟和印度，终于签了自贸协定。复旦大学国际问题研究院副院长、南亚研究中心副主任林民旺向记者表示，美国总统特朗普的贸易政策对于印欧来说是最直接的外部变量，起到了“最后一脚”的作用，成为自贸协定重要的外部推动力。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T01:11:39.000Z",
+        "date": "2026-12-22",
+        "time": "09:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612213960475593.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 19.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-435a595ee1406f008991",
+        "title": "今飞凯达：向特定对象发行股票获证监会同意注册批复",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612223961274923.html",
+        "summary": "今飞凯达(002863.SZ)公告称，公司近日收到证监会出具的《关于同意浙江今飞凯达轮毂股份有限公司向特定对象发行股票注册的批复》，同意公司向特定对象发行股票的注册申请。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-22T08:21:10.000Z",
+        "date": "2026-12-22",
+        "time": "16:21",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612223961274923.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 30.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 15.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-427fe3c0b0f4a42742d9",
-        "title": "“努力稳住房地产市场” 和你我关系几何？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961099366.html",
-        "summary": "中央经济工作会议提出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。中央财办近期也提出，要在坚定不移控增量、分类施策去库存的同时，持续释放新市民购房、改善性购房、代际分居购房、旅居购房等各类住房需求潜力。围绕房地产市场，近期的系列动态和你我关系几何？明年的中国楼市有…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T01:57:20.000Z",
-        "date": "2026-12-22",
-        "time": "09:57",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961099366.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 28,
-        "signals": {
-          "coverage": 0,
-          "engagement": 20.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "房地产"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-ce92105ccf181b2d5375",
-        "title": "Kimi K3.2 Flash发布 适配昇腾、平头哥等国产芯片",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961117632.html",
-        "summary": "今日，月之暗面发布Kimi K3.2 Flash。据介绍，这是其第一款Flash模型。 拥有100万tokens上下文，原生支持图片和视频输入。今日起，Kimi K3.2 Flash将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com和Kimi app，预…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T02:26:38.000Z",
-        "date": "2026-12-22",
-        "time": "10:26",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961117632.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 28,
-        "signals": {
-          "coverage": 0,
-          "engagement": 20.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-7a77f646a3bd54e3b634",
-        "title": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612223961236312.html",
-        "summary": "外交部发言人郭嘉昆主持12月22日例行记者会。会上有外媒记者提问称：据美国商务部长卢特尼克称，美国商务部正在敲定一项规则，该规则将阻止中国公司远程访问位于美国数据中心的人工智能计算能力。中方对此有何评论？郭嘉昆对此表示，关于相关的法案以及美国限制芯片问题的相关措施，中方的立场是…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-22T07:46:01.000Z",
+        "id": "topic-b01261d79ed4a4d9202f",
+        "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2568310",
+        "summary": "财联社12月22日电，OpenAI消息，将在Daybreak中推出两款模型，GPT-6.2 Cyber和Cyber-Critical。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-21T20:43:51.000Z",
         "date": "2026-12-22",
-        "time": "15:46",
+        "time": "04:43",
         "relatedSources": [
           {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568310"
+          },
+          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612223961236312.html"
+            "url": "https://finance.eastmoney.com/a/202612223960602574.html"
           }
         ],
-        "sourceCount": 1,
-        "score": 27.8,
+        "sourceCount": 2,
+        "score": 30.8,
         "signals": {
-          "coverage": 0,
-          "engagement": 24.8,
+          "coverage": 17.5,
+          "engagement": 10.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
-        "category": "海外",
-        "sectors": [
-          "人工智能"
-        ],
+        "category": "行业",
+        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-22T09:40:10.214Z",
-    "collectedAt": "2026-12-22T09:40:10.214Z",
-    "latestPublishedAt": "2026-12-22T09:39:15.000Z",
-    "totalCandidates": 287,
-    "financeCandidates": 180,
+    "asOf": "2026-12-22T17:14:11.922Z",
+    "collectedAt": "2026-12-22T17:14:11.922Z",
+    "latestPublishedAt": "2026-12-22T15:59:25.000Z",
+    "totalCandidates": 381,
+    "financeCandidates": 237,
     "sources": [
       {
         "id": "cls",
@@ -697,9 +704,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
-        "count": 13,
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -708,8 +715,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -719,7 +726,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
+        "checkedAt": "2026-12-22T17:14:11.922Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -730,9 +737,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-22T09:40:10.214Z",
-        "lastSuccessAt": "2026-12-22T09:40:10.214Z",
-        "count": 1,
+        "checkedAt": "2026-12-22T17:14:11.922Z",
+        "lastSuccessAt": "2026-12-22T17:14:11.922Z",
+        "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -747,14 +754,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-22T17:14:16.673Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-21T21:51:26.783Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2026-12-22",
     "collectedAt": "2026-12-22T09:40:10.276Z",
@@ -1426,6 +1433,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }
