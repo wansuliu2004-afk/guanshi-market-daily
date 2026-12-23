@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
   "cutoffAt": "2026-12-23T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-22T17:14:16.502Z",
-  "lastSavedAt": "2026-12-23T15:49:03.211Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-23T20:55:55.380Z",
+  "sealedAt": "2026-12-23T20:55:51.120Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 73.1,
+        "score": 73.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.4,
-          "recency": 23.7,
+          "engagement": 26,
+          "recency": 23.3,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -63,11 +63,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 64.8,
+        "score": 64.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.6,
-          "recency": 13.2,
+          "recency": 13,
           "emphasis": 6.5
         },
         "category": "公司",
@@ -97,11 +97,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.3,
+        "score": 59.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 12.8,
+          "recency": 12.6,
           "emphasis": 0
         },
         "category": "行业",
@@ -131,11 +131,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.3,
+        "score": 58.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 28.1,
-          "recency": 12.8,
+          "recency": 12.6,
           "emphasis": 0
         },
         "category": "行业",
@@ -167,11 +167,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.4,
+        "score": 57.2,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.1,
-          "recency": 12.8,
+          "recency": 12.6,
           "emphasis": 0
         },
         "category": "行业",
@@ -206,8 +206,8 @@
         "score": 56.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29,
-          "recency": 3.8,
+          "engagement": 29.1,
+          "recency": 3.7,
           "emphasis": 6.5
         },
         "category": "行业",
@@ -239,11 +239,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.2,
+        "score": 50.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22,
-          "recency": 5.2,
+          "engagement": 21.7,
+          "recency": 5.1,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -269,11 +269,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 51,
+        "score": 50.7,
         "signals": {
           "coverage": 0,
           "engagement": 28.4,
-          "recency": 22.6,
+          "recency": 22.3,
           "emphasis": 0
         },
         "category": "公司",
@@ -303,11 +303,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.8,
+        "score": 50.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.3,
-          "recency": 12.9,
+          "recency": 12.7,
           "emphasis": 0
         },
         "category": "行业",
@@ -333,11 +333,11 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50.5,
+        "score": 50.2,
         "signals": {
           "coverage": 0,
           "engagement": 28.1,
-          "recency": 22.4,
+          "recency": 22.1,
           "emphasis": 0
         },
         "category": "海外",
@@ -346,6 +346,36 @@
         ],
         "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-209f79da2a150273d619",
+        "title": "天融信：公司已做好后量子密码业务布局",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612233962639479.html",
+        "summary": "天融信(002212)12月23日接受机构调研时表示，公司在密码安全领域主要布局两条互补路径：一是自2016年起推进的量子通信应用，二是后量子密码的研究和导入。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-23T15:05:44.000Z",
+        "date": "2026-12-23",
+        "time": "23:05",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612233962639479.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.4,
+          "recency": 23.2,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-e5aa6396d6c749f959be",
@@ -365,16 +395,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.9,
+        "score": 49.6,
         "signals": {
           "coverage": 0,
           "engagement": 29.3,
-          "recency": 20.6,
+          "recency": 20.3,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 11,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -399,16 +429,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49.4,
+        "score": 49.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.2,
-          "recency": 7.7,
+          "recency": 7.6,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 12,
+        "rank": 13,
         "importance": "一般"
       },
       {
@@ -429,16 +459,16 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.2,
+        "score": 48.9,
         "signals": {
           "coverage": 0,
           "engagement": 28.5,
-          "recency": 20.7,
+          "recency": 20.4,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
-        "rank": 13,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -463,44 +493,14 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.3,
+        "score": 48,
         "signals": {
           "coverage": 17.5,
           "engagement": 7.7,
-          "recency": 23.1,
+          "recency": 22.8,
           "emphasis": 0
         },
         "category": "海外",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bcd17e8aa2c5fd8fdac9",
-        "title": "深交所：凝聚共识、汇聚合力 全力维护市场平稳运行",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612233962483387.html",
-        "summary": "12月22日，深交所召开第六届理事会战略发展委员会2026年工作会议。来自中国证监会系统相关单位、证券基金银行机构的20位委员代表参加会议，围绕维护市场稳定、吸引中长期资金入市、服务高质量发展以及做好明年工作进行深入交流。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-23T12:13:51.000Z",
-        "date": "2026-12-23",
-        "time": "20:13",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612233962483387.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.5,
-          "recency": 18.5,
-          "emphasis": 0
-        },
-        "category": "行业",
         "sectors": [],
         "rank": 15,
         "importance": "一般"
@@ -526,13 +526,43 @@
         "score": 47.8,
         "signals": {
           "coverage": 0,
-          "engagement": 24.8,
-          "recency": 22.9,
+          "engagement": 25.2,
+          "recency": 22.6,
           "emphasis": 0
         },
         "category": "海外",
         "sectors": [],
         "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-bcd17e8aa2c5fd8fdac9",
+        "title": "深交所：凝聚共识、汇聚合力 全力维护市场平稳运行",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612233962483387.html",
+        "summary": "12月22日，深交所召开第六届理事会战略发展委员会2026年工作会议。来自中国证监会系统相关单位、证券基金银行机构的20位委员代表参加会议，围绕维护市场稳定、吸引中长期资金入市、服务高质量发展以及做好明年工作进行深入交流。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-23T12:13:51.000Z",
+        "date": "2026-12-23",
+        "time": "20:13",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612233962483387.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.5,
+          "recency": 18.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -553,78 +583,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 47.8,
+        "score": 47.5,
         "signals": {
           "coverage": 0,
-          "engagement": 26.7,
-          "recency": 21,
+          "engagement": 26.8,
+          "recency": 20.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "银行"
         ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-209f79da2a150273d619",
-        "title": "天融信：公司已做好后量子密码业务布局",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612233962639479.html",
-        "summary": "天融信(002212)12月23日接受机构调研时表示，公司在密码安全领域主要布局两条互补路径：一是自2016年起推进的量子通信应用，二是后量子密码的研究和导入。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-23T15:05:44.000Z",
-        "date": "2026-12-23",
-        "time": "23:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612233962639479.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.2,
-          "recency": 23.5,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
         "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-71d77cde7f103d92092a",
-        "title": "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612233962497376.html",
-        "summary": "爱丽家居(603221.SH)公告称，公司拟以现金5.997亿元收购武汉欧康诺电子科技股份有限公司92.27%股权，交易构成关联交易。欧康诺主营业务是以系统级测试（SLT）技术为核心的存储测试设备及依托于自主设备的测试服务，长期专注于存储测试领域，产品已进入国内领先存储厂商的供…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-23T12:32:50.000Z",
-        "date": "2026-12-23",
-        "time": "20:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612233962497376.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.6,
-          "recency": 19,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 19,
         "importance": "一般"
       },
       {
@@ -645,11 +615,41 @@
           }
         ],
         "sourceCount": 1,
-        "score": 47.6,
+        "score": 47.4,
         "signals": {
           "coverage": 0,
-          "engagement": 25.9,
-          "recency": 21.7,
+          "engagement": 26,
+          "recency": 21.4,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-71d77cde7f103d92092a",
+        "title": "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612233962497376.html",
+        "summary": "爱丽家居(603221.SH)公告称，公司拟以现金5.997亿元收购武汉欧康诺电子科技股份有限公司92.27%股权，交易构成关联交易。欧康诺主营业务是以系统级测试（SLT）技术为核心的存储测试设备及依托于自主设备的测试服务，长期专注于存储测试领域，产品已进入国内领先存储厂商的供…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-23T12:32:50.000Z",
+        "date": "2026-12-23",
+        "time": "20:32",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612233962497376.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.7,
+          "recency": 18.7,
           "emphasis": 0
         },
         "category": "公司",
@@ -658,11 +658,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-23T15:48:41.879Z",
-    "collectedAt": "2026-12-23T15:48:41.879Z",
-    "latestPublishedAt": "2026-12-23T15:45:31.000Z",
-    "totalCandidates": 421,
-    "financeCandidates": 253,
+    "asOf": "2026-12-23T20:55:51.130Z",
+    "collectedAt": "2026-12-23T20:55:51.130Z",
+    "latestPublishedAt": "2026-12-23T15:56:37.000Z",
+    "totalCandidates": 428,
+    "financeCandidates": 256,
     "sources": [
       {
         "id": "cls",
@@ -670,9 +670,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-23T15:48:41.879Z",
-        "lastSuccessAt": "2026-12-23T15:48:41.879Z",
-        "count": 11,
+        "checkedAt": "2026-12-23T20:55:51.130Z",
+        "lastSuccessAt": "2026-12-23T20:55:51.130Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -681,8 +681,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-23T15:48:41.879Z",
-        "lastSuccessAt": "2026-12-23T15:48:41.879Z",
+        "checkedAt": "2026-12-23T20:55:51.130Z",
+        "lastSuccessAt": "2026-12-23T20:55:51.130Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -692,7 +692,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-23T15:48:41.879Z",
+        "checkedAt": "2026-12-23T20:55:51.130Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -703,8 +703,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-23T15:48:41.879Z",
-        "lastSuccessAt": "2026-12-23T15:48:41.879Z",
+        "checkedAt": "2026-12-23T20:55:51.130Z",
+        "lastSuccessAt": "2026-12-23T20:55:51.130Z",
         "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -722,7 +722,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-23",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-23T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-23",
@@ -4326,5 +4327,12 @@
       "status": "locked",
       "lockedAt": "2026-12-23T01:57:36.265Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-23T16:00:00.000Z",
+    "completedAt": "2026-12-23T20:55:55.380Z",
+    "newsCollectedAt": "2026-12-23T20:55:51.130Z",
+    "marketCollectedAt": "2026-12-23T15:48:41.920Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
