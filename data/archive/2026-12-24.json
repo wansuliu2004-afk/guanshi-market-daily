@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "cutoffAt": "2026-12-24T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-23T20:55:55.248Z",
-  "lastSavedAt": "2026-12-24T14:53:20.284Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-24T20:20:17.000Z",
+  "sealedAt": "2026-12-24T20:20:12.726Z",
   "news": {
     "items": [
       {
@@ -29,11 +29,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 74.5,
+        "score": 73.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.3,
-          "recency": 24.2,
+          "engagement": 27.4,
+          "recency": 22.1,
           "emphasis": 6.5
         },
         "category": "海外",
@@ -63,50 +63,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.9,
+        "score": 64.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29,
-          "recency": 12.9,
+          "engagement": 28.9,
+          "recency": 11.8,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
         "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-c84d673516b5f01ca2ed",
-        "title": "国家发改委：自12月24日24时起 国内汽、柴油（标准品）价格每吨分别下调275元、270元",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2571687",
-        "summary": "上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T07:00:07.000Z",
-        "date": "2026-12-24",
-        "time": "15:00",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2571687"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963314264.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 65.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 28.5,
-          "recency": 13,
-          "emphasis": 6.5
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -131,17 +97,51 @@
           }
         ],
         "sourceCount": 2,
-        "score": 64.2,
+        "score": 64.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.9,
-          "recency": 22.9,
+          "engagement": 25.9,
+          "recency": 20.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "银行"
         ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-c84d673516b5f01ca2ed",
+        "title": "国家发改委：自12月24日24时起 国内汽、柴油（标准品）价格每吨分别下调275元、270元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2571687",
+        "summary": "上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T07:00:07.000Z",
+        "date": "2026-12-24",
+        "time": "15:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2571687"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963314264.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 64.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.4,
+          "recency": 11.8,
+          "emphasis": 6.5
+        },
+        "category": "政策",
+        "sectors": [],
         "rank": 4,
         "importance": "关注"
       },
@@ -167,11 +167,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.5,
+        "score": 55.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 13,
-          "recency": 24,
+          "engagement": 16.4,
+          "recency": 21.9,
           "emphasis": 0
         },
         "category": "宏观",
@@ -201,16 +201,48 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.9,
+        "score": 53.3,
         "signals": {
           "coverage": 17.5,
           "engagement": 29.1,
-          "recency": 7.3,
+          "recency": 6.7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-1b05ffad82336f11f7d3",
+        "title": "伦敦金属交易所再度下调铝合约升水上限及延期交割机制",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963679392.html",
+        "summary": "伦敦金属交易所（LME）发布通知称，鉴于铝市场持续出现异常状况，决定将铝合约Tom-Next每日现货升水上限由现货价格的0.5%下调至0.25%，同时将空头延期交割机制的每日上限由现货价格的0.5%下调至0.25%。上述调整立即生效，相关措施为临时性安排，LME将持续评估市场情…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T15:04:39.000Z",
+        "date": "2026-12-24",
+        "time": "23:04",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963679392.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 52.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.5,
+          "recency": 23.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -235,18 +267,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53,
+        "score": 51.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 22.5,
-          "recency": 13,
+          "recency": 11.8,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [
           "银行"
         ],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -271,18 +303,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 52.1,
+        "score": 51.4,
         "signals": {
           "coverage": 17.5,
           "engagement": 27.2,
-          "recency": 7.4,
+          "recency": 6.8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "有色金属"
         ],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -307,17 +339,47 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.3,
+        "score": 50.7,
         "signals": {
           "coverage": 17.5,
           "engagement": 26.3,
-          "recency": 7.6,
+          "recency": 6.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-4e0609a2d26021ef2784",
+        "title": "粤宏远A：金旺达没有直接向人型机器人企业客户供货 仅通过机器人部件企业间接供货",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963666927.html",
+        "summary": "粤宏远A(000573.SZ)发布异动公告，公司于2026年12月16日披露《关于收购深圳市金旺达机电有限公司100%股权进展暨完成工商变更登记的公告》。金旺达主营自动化核心零部件研发、生产、销售，下游应用主要覆盖新能源、3C电子、汽车制造装备、医疗等高端自动化领域。金旺达没有…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T14:36:32.000Z",
+        "date": "2026-12-24",
+        "time": "22:36",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963666927.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28,
+          "recency": 22.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-2b680d82d20de31dc57b",
@@ -341,46 +403,80 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.2,
+        "score": 50,
         "signals": {
           "coverage": 17.5,
           "engagement": 20.6,
-          "recency": 13,
+          "recency": 11.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
-        "id": "topic-fc33ccd75aceaf8078bd",
-        "title": "北京商报侃股：谨慎参与新股炒作",
+        "id": "topic-bc7ff0983fe9f73d5e8d",
+        "title": "全球数百万散户用上AI炒股 最先受益的却是华尔街券商",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963601298.html",
-        "summary": "优邦科技上市首日大涨近2倍后，次日大跌22.72%，新股的炒作风险可见一斑。刚刚上市的新股容易遭遇情绪化炒作，估值可能在过度投机之下高估，参与者面临较大的投资风险。待新股的情绪炒作退潮之后，投资者结合公司的基本面表现再布局更为稳妥。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963661814.html",
+        "summary": "随着人工智能技术加速渗透全球资本市场，曾经需要重金聘请程序员、数学家才能搭建的类“量化交易”系统，如今正以近乎免费的方式，走进普通股民的手机。对于提供这些服务的券商而言，这门生意已经初显成效——拿到AI工具的散户们正在更加频繁地交易。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T13:13:36.000Z",
+        "publishedAt": "2026-12-24T15:30:36.000Z",
         "date": "2026-12-24",
-        "time": "21:13",
+        "time": "23:30",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963601298.html"
+            "url": "https://finance.eastmoney.com/a/202612243963661814.html"
           }
         ],
         "sourceCount": 1,
-        "score": 51,
+        "score": 49.7,
         "signals": {
           "coverage": 0,
-          "engagement": 29.3,
-          "recency": 21.8,
+          "engagement": 25.7,
+          "recency": 24,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-b7c97fa7d46a941d53ea",
+        "title": "AI和影视大厂急需彼此拥抱",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963650928.html",
+        "summary": "华谊兄弟近日公告，全资子公司与《持械入宋》总策划张汉生、算力公司挖金客签署协议，预计投资1500万至2000万元制作AI电影《狄仁杰之持械入唐》。就在两个月前，博纳影业千万级投入的《三星堆：未来往事》作为国内首部AI院线电影上映，但最终票房只有188万元。一个刚入局，一个已试错…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T14:17:01.000Z",
+        "date": "2026-12-24",
+        "time": "22:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963650928.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.7,
+          "recency": 21.7,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 11,
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -405,18 +501,78 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.3,
+        "score": 49.1,
         "signals": {
           "coverage": 17.5,
           "engagement": 19.7,
-          "recency": 13.1,
+          "recency": 11.9,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [
           "银行"
         ],
-        "rank": 12,
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-fc33ccd75aceaf8078bd",
+        "title": "北京商报侃股：谨慎参与新股炒作",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963601298.html",
+        "summary": "优邦科技上市首日大涨近2倍后，次日大跌22.72%，新股的炒作风险可见一斑。刚刚上市的新股容易遭遇情绪化炒作，估值可能在过度投机之下高估，参与者面临较大的投资风险。待新股的情绪炒作退潮之后，投资者结合公司的基本面表现再布局更为稳妥。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T13:13:36.000Z",
+        "date": "2026-12-24",
+        "time": "21:13",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963601298.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29,
+          "recency": 19.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-136b68228422cfde6ed9",
+        "title": "Anthropic旗下非营利机构据悉正制定AI安全事件处理框架",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963645846.html",
+        "publishedAt": "2026-12-24T14:09:19.000Z",
+        "date": "2026-12-24",
+        "time": "22:09",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963645846.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27,
+          "recency": 21.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -437,16 +593,48 @@
           }
         ],
         "sourceCount": 1,
-        "score": 50,
+        "score": 48.1,
         "signals": {
           "coverage": 0,
           "engagement": 28.6,
-          "recency": 21.4,
+          "recency": 19.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 13,
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-bd9fb9049b56964ad76c",
+        "title": "美股AI云服务公司转涨",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612243963681678.html",
+        "summary": "美股AI云服务公司转涨，IREN涨超7%，NEBIUS、甲骨文、CoreWeave涨超1%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T15:12:18.000Z",
+        "date": "2026-12-24",
+        "time": "23:12",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612243963681678.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.6,
+          "recency": 23.4,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -467,208 +655,24 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.8,
+        "score": 47.9,
         "signals": {
           "coverage": 0,
-          "engagement": 29.1,
-          "recency": 20.7,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-136b68228422cfde6ed9",
-        "title": "Anthropic旗下非营利机构据悉正制定AI安全事件处理框架",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963645846.html",
-        "publishedAt": "2026-12-24T14:09:19.000Z",
-        "date": "2026-12-24",
-        "time": "22:09",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963645846.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.5,
-          "recency": 23.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7880548cc120696d5754",
-        "title": "工商银行：向特定对象发行A股股票完成 募集资金总额1000亿元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://bank.eastmoney.com/a/202612243963529397.html",
-        "summary": "工商银行12月24日公告，本次向特定对象发行股票的数量为105.49亿股，发行价格为9.48元/股。发行募集资金总额为1000亿元，募集资金净额为999.69亿元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T11:46:20.000Z",
-        "date": "2026-12-24",
-        "time": "19:46",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612243963529397.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.4,
-          "recency": 19.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b7c97fa7d46a941d53ea",
-        "title": "AI和影视大厂急需彼此拥抱",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963650928.html",
-        "summary": "华谊兄弟近日公告，全资子公司与《持械入宋》总策划张汉生、算力公司挖金客签署协议，预计投资1500万至2000万元制作AI电影《狄仁杰之持械入唐》。就在两个月前，博纳影业千万级投入的《三星堆：未来往事》作为国内首部AI院线电影上映，但最终票房只有188万元。一个刚入局，一个已试错…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T14:17:01.000Z",
-        "date": "2026-12-24",
-        "time": "22:17",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963650928.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.8,
-          "recency": 23.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-d6173485dc9aae048549",
-        "title": "行云科技：签订3.52亿元服务器销售合同",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963569163.html",
-        "summary": "行云科技(300209.SZ)公告称，公司与VJ客户签署《服务器销售合同》，向其提供算力服务器，含税总金额为3.52亿元。合同设备已全部交付完成，公司已收到预付款7042万元。若合同顺利履行，有利于公司货款按期回笼、增加营运资金，将对公司本年度经营业绩产生影响。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T12:33:34.000Z",
-        "date": "2026-12-24",
-        "time": "20:33",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963569163.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.8,
-          "recency": 20.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-b256db202dcecc446681",
-        "title": "美股光通信股盘初普跌",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963666135.html",
-        "summary": "美股光通信股盘初普跌，迈威尔科技、康宁、Coherent、Applied Optoelectronics跌超1%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T14:34:51.000Z",
-        "date": "2026-12-24",
-        "time": "22:34",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963666135.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.9,
-          "recency": 24.4,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-c69d723b41ece1b5325d",
-        "title": "4天3板恒宝股份：围绕“抗量子密码”领域进行了相关布局 截至目前尚无相关业务收入",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243963516056.html",
-        "summary": "12月24日，恒宝股份(002104.SZ)公告称，近年来，公司围绕数字人民币及相关产品进行了系列布局，开展了相应的技术与产品储备，并积极推动市场开拓，但由于目前数字人民币仍处于试点阶段，截至2026年第三季度末，该业务实现的营业收入占公司当期营业收入比例不足5%，尚未形成业务…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-24T11:32:09.000Z",
-        "date": "2026-12-24",
-        "time": "19:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243963516056.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.8,
+          "engagement": 29,
           "recency": 18.9,
           "emphasis": 0
         },
-        "category": "公司",
+        "category": "政策",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-24T14:53:04.305Z",
-    "collectedAt": "2026-12-24T14:53:04.305Z",
-    "latestPublishedAt": "2026-12-24T14:43:46.000Z",
-    "totalCandidates": 412,
-    "financeCandidates": 273,
+    "asOf": "2026-12-24T20:20:12.734Z",
+    "collectedAt": "2026-12-24T20:20:12.734Z",
+    "latestPublishedAt": "2026-12-24T15:57:21.000Z",
+    "totalCandidates": 434,
+    "financeCandidates": 284,
     "sources": [
       {
         "id": "cls",
@@ -676,9 +680,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
-        "count": 13,
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -687,8 +691,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -698,7 +702,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -709,8 +713,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -728,7 +732,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-24",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-24T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-24",
@@ -4305,5 +4310,12 @@
       "status": "locked",
       "lockedAt": "2026-12-24T01:01:52.940Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-24T16:00:00.000Z",
+    "completedAt": "2026-12-24T20:20:17.000Z",
+    "newsCollectedAt": "2026-12-24T20:20:12.734Z",
+    "marketCollectedAt": "2026-12-24T14:53:04.335Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

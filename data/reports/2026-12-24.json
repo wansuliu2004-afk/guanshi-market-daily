@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-24",
   "cutoffAt": "2026-12-24T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-24T20:20:17.000Z",
   "createdAt": "2026-12-23T20:55:55.441Z",
-  "updatedAt": "2026-12-24T14:53:20.894Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-24T20:20:17.050Z",
+  "finalizedAt": "2026-12-24T20:20:17.050Z",
+  "status": "final",
   "news": {
     "date": "2026-12-24",
     "cutoffAt": "2026-12-24T16:00:00.000Z",
@@ -36,7 +36,7 @@
         "score": 69.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.8,
+          "engagement": 23.7,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 12
@@ -71,7 +71,7 @@
         "score": 60.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.2,
+          "engagement": 24.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -103,10 +103,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.6,
+        "score": 59.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.9,
+          "engagement": 22.8,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -191,6 +191,43 @@
         "importance": "关注"
       },
       {
+        "id": "topic-3dbb110eb8d1f1677af4",
+        "title": "香港金管局：正与业界制订全新“网络韧性测试框架” 为银行提供系统性测试方法",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2572204",
+        "summary": "财联社12月24日电，近段时间以来，香港金融安全风险事件频发引发关注。围绕相关问题，香港金管局发言人24日独家回应界面新闻记者称，网络安全一直是金管局的监管重点，金管局正筹备更多措施，包括与业界共同制订全新“网络韧性测试框架”，为银行提供一套系统性的测试方法，评估其应对实际入侵…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-24T13:49:21.000Z",
+        "date": "2026-12-24",
+        "time": "21:49",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572204"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612243963628824.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 46.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
         "id": "topic-755e583560ddd51074ea",
         "title": "国家发改委：适时明确金融借款利率的司法保护上限 稳定金融机构和企业预期",
         "source": "财联社",
@@ -224,7 +261,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -259,7 +296,7 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -294,43 +331,6 @@
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-3dbb110eb8d1f1677af4",
-        "title": "香港金管局：正与业界制订全新“网络韧性测试框架” 为银行提供系统性测试方法",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572204",
-        "summary": "财联社12月24日电，近段时间以来，香港金融安全风险事件频发引发关注。围绕相关问题，香港金管局发言人24日独家回应界面新闻记者称，网络安全一直是金管局的监管重点，金管局正筹备更多措施，包括与业界共同制订全新“网络韧性测试框架”，为银行提供一套系统性的测试方法，评估其应对实际入侵…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-24T13:49:21.000Z",
-        "date": "2026-12-24",
-        "time": "21:49",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572204"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612243963628824.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 44.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 19.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "银行"
-        ],
         "rank": 9,
         "importance": "关注"
       },
@@ -370,6 +370,41 @@
         "importance": "关注"
       },
       {
+        "id": "topic-8ed45a9734414464ad2a",
+        "title": "英国中期国债期货突增45亿英镑大额交易 令市场人士费解",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2572217",
+        "summary": "财联社12月24日电，洲际交易所(ICE)债券期货合约出现一系列异常大额交易，令市场参与者感到困惑。追踪英国中期债券的期货合约成交量周一飙升至逾45,000手，相当于名义价值45亿英镑，而前一交易日仅为66手。这些交易在伦敦时间上午11点至中午12点之间分两次集中出现。“当天近…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-24T14:24:31.000Z",
+        "date": "2026-12-24",
+        "time": "22:24",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572217"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://bond.eastmoney.com/a/202612243963655489.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 43.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 13.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
         "id": "topic-70d696b6d828eaed6908",
         "title": "湖南省重点建设项目提前完成全年投资任务",
         "source": "财联社",
@@ -401,41 +436,6 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8ed45a9734414464ad2a",
-        "title": "英国中期国债期货突增45亿英镑大额交易 令市场人士费解",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572217",
-        "summary": "财联社12月24日电，洲际交易所(ICE)债券期货合约出现一系列异常大额交易，令市场参与者感到困惑。追踪英国中期债券的期货合约成交量周一飙升至逾45,000手，相当于名义价值45亿英镑，而前一交易日仅为66手。这些交易在伦敦时间上午11点至中午12点之间分两次集中出现。“当天近…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-24T14:24:31.000Z",
-        "date": "2026-12-24",
-        "time": "22:24",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572217"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://bond.eastmoney.com/a/202612243963655489.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 40.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 10.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
         "rank": 12,
         "importance": "一般"
       },
@@ -457,10 +457,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.3,
+        "score": 39.2,
         "signals": {
           "coverage": 0,
-          "engagement": 24.3,
+          "engagement": 24.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -488,10 +488,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.1,
+        "score": 39,
         "signals": {
           "coverage": 0,
-          "engagement": 24.1,
+          "engagement": 24,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -624,10 +624,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 33.3,
+        "score": 32.5,
         "signals": {
           "coverage": 0,
-          "engagement": 21.3,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -637,37 +637,6 @@
           "新能源"
         ],
         "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-c809df025e2819fa31ef",
-        "title": "科技日报：美“最全”出口管制法案因何不得人心？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612243962718357.html",
-        "summary": "当地时间12月20日和21日，美国参众两院先后通过《2026年出口管制现代化法案》。该法案整合《人工智能监管法案》《芯片安全法案》《硬件技术管制多边协调法案》等条款，包括加强对先进芯片出口的国会监管，为受控芯片增加位置验证机制，以及强迫盟友半导体设备出口政策与美国对齐等内容。封…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-23T23:22:50.000Z",
-        "date": "2026-12-24",
-        "time": "07:22",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612243962718357.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 32.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 20.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
         "importance": "一般"
       },
       {
@@ -698,15 +667,48 @@
         },
         "category": "行业",
         "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7880548cc120696d5754",
+        "title": "工商银行：向特定对象发行A股股票完成 募集资金总额1000亿元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612243963529397.html",
+        "summary": "工商银行12月24日公告，本次向特定对象发行股票的数量为105.49亿股，发行价格为9.48元/股。发行募集资金总额为1000亿元，募集资金净额为999.69亿元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-24T11:46:20.000Z",
+        "date": "2026-12-24",
+        "time": "19:46",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612243963529397.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 31.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-24T14:53:04.305Z",
-    "collectedAt": "2026-12-24T14:53:04.305Z",
-    "latestPublishedAt": "2026-12-24T14:43:46.000Z",
-    "totalCandidates": 412,
-    "financeCandidates": 273,
+    "asOf": "2026-12-24T20:20:12.734Z",
+    "collectedAt": "2026-12-24T20:20:12.734Z",
+    "latestPublishedAt": "2026-12-24T15:57:21.000Z",
+    "totalCandidates": 434,
+    "financeCandidates": 284,
     "sources": [
       {
         "id": "cls",
@@ -714,9 +716,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
-        "count": 13,
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -725,8 +727,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -736,7 +738,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -747,8 +749,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-24T14:53:04.305Z",
-        "lastSuccessAt": "2026-12-24T14:53:04.305Z",
+        "checkedAt": "2026-12-24T20:20:12.734Z",
+        "lastSuccessAt": "2026-12-24T20:20:12.734Z",
         "count": 1,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -764,8 +766,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-24T20:20:17.050Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-23T20:55:52.380Z"
