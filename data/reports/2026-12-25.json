@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-25",
   "cutoffAt": "2026-12-25T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-25T19:49:55.005Z",
   "createdAt": "2026-12-24T20:20:17.050Z",
-  "updatedAt": "2026-12-25T14:13:30.976Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-25T19:49:55.056Z",
+  "finalizedAt": "2026-12-25T19:49:55.056Z",
+  "status": "final",
   "news": {
     "date": "2026-12-25",
     "cutoffAt": "2026-12-25T16:00:00.000Z",
@@ -47,6 +47,80 @@
         "importance": "重磅"
       },
       {
+        "id": "topic-b014eb3e978a159b532c",
+        "title": "国家数据局：深化数据要素赋能人工智能创新发展",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573333",
+        "summary": "财联社12月25日电，2027年全国数据工作会议25日在北京召开。会议要求，2027年要重点做好以下9个方面工作。一是统筹推进数字中国建设。二是统筹推动数字经济和数字社会建设。三是深化数据资源开发利用。四是深化全国一体化数据市场建设。五是深化数据要素赋能人工智能创新发展。六是深…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T14:30:56.000Z",
+        "date": "2026-12-25",
+        "time": "22:30",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573333"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612253964656320.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-2bcdfe67a647dd1ebfde",
+        "title": "成都：深入实施“人工智能+”行动、激发产业创新活力专项行动",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573335",
+        "summary": "财联社12月25日电，成都市委财经委员会第二十次会议25日召开。会议强调，要突出动能接续转换，加快推动经济转型发展。深入实施“人工智能+”行动、激发产业创新活力专项行动，纵深推进“立园满园”、加快产业建圈强链，统筹推进传统产业改造升级、新兴产业培育壮大、未来产业前瞻布局，推动科…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T14:46:08.000Z",
+        "date": "2026-12-25",
+        "time": "22:46",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573335"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612253964660380.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
         "id": "topic-380ccc42ca28c7199088",
         "title": "福建：持续加强贸易投资合作 打造外贸大省、引资大省、开放强省",
         "source": "财联社",
@@ -68,53 +142,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 46.7,
+        "score": 46,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.2,
+          "engagement": 16.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "行业",
         "sectors": [],
-        "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-f3376a7d1fc603b27978",
-        "title": "日本东京通胀率超过3% 日本央行料继续沿加息轨道前行",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572343",
-        "summary": "财联社12月25日电，日本东京通胀率升至今年以来最高水平，使日本央行有望继续沿着加息轨道前行。日本总务省周五公布的数据显示，东京12月剔除生鲜食品的消费者价格指数(CPI)同比上涨3.1%，为2025年6月以来最大涨幅。该数据略低于经济学家的预估中值3.2%。作为全国价格趋势的…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-25T00:09:35.000Z",
-        "date": "2026-12-25",
-        "time": "08:09",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572343"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612253963951440.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 44.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 12,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-eb53f7eab7410e3d078f",
@@ -138,10 +177,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.1,
+        "score": 44.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.1,
+          "engagement": 19.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -151,7 +190,77 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 4,
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-f9fbed7980d7c3d35f23",
+        "title": "农业农村部部长张柱：加快先进适用农机研发应用",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573336",
+        "summary": "财联社12月25日电，农业农村部党组书记、部长张柱25日到中国水产科学研究院、农业机械化总站、农村社会事业发展中心、中国农垦经济发展中心调研并检查安全生产工作。在农业机械化总站，张柱深入调研农机试验鉴定、研制推广、安全生产等工作，详细了解农机购置与应用补贴政策实施情况，强调要做…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T14:48:31.000Z",
+        "date": "2026-12-25",
+        "time": "22:48",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573336"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612253964665322.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-f3376a7d1fc603b27978",
+        "title": "日本东京通胀率超过3% 日本央行料继续沿加息轨道前行",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2572343",
+        "summary": "财联社12月25日电，日本东京通胀率升至今年以来最高水平，使日本央行有望继续沿着加息轨道前行。日本总务省周五公布的数据显示，东京12月剔除生鲜食品的消费者价格指数(CPI)同比上涨3.1%，为2025年6月以来最大涨幅。该数据略低于经济学家的预估中值3.2%。作为全国价格趋势的…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T00:09:35.000Z",
+        "date": "2026-12-25",
+        "time": "08:09",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572343"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612253963951440.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 10.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -176,10 +285,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.5,
+        "score": 42.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23,
+          "engagement": 21.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -188,42 +297,79 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 5,
+        "rank": 8,
         "importance": "关注"
       },
       {
-        "id": "topic-8b72119a3cbca9bdab03",
-        "title": "氢氧化锂期货主力合约日内跌幅达5%",
+        "id": "topic-066a02ca2af05905c075",
+        "title": "4连板广东鸿图：未取得机器人零部件相关业务量产订单及收入",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572714",
-        "summary": "财联社12月25日电，氢氧化锂期货主力合约日内跌幅达5%。",
+        "sourceUrl": "https://www.cls.cn/detail/2573324",
+        "summary": "财联社12月25日电，广东鸿图(002101.SZ)发布异动公告，公司主要从事精密铝/镁合金零部件产品及汽车内外饰产品相关业务，目前机器人零部件领域相关业务尚处于市场拓展阶段，截至本公告披露日，公司未取得相关业务量产订单及收入，且后续相关业务拓展成效具有不确定性，敬请广大投资者…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-25T05:46:32.000Z",
+        "publishedAt": "2026-12-25T14:03:41.000Z",
         "date": "2026-12-25",
-        "time": "13:46",
+        "time": "22:03",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572714"
+            "url": "https://www.cls.cn/detail/2573324"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612253964281152.html"
+            "url": "https://finance.eastmoney.com/a/202612253964640695.html"
           }
         ],
         "sourceCount": 2,
-        "score": 42.5,
+        "score": 42.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22,
+          "engagement": 21.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-fa0347d476e843e5788b",
+        "title": "全球每两副AI眼镜有一副产自东莞",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612253964686045.html",
+        "summary": "近期，AI眼镜赛道迎来密集上新，多家厂商接连发布新品。在广东深圳，不少数码产品门店的海外客人明显增多，AI眼镜正成为外国游客来华体验的热门品类。AI眼镜的消费热度也传导到了生产端。市场研究机构统计数据显示，全球每两副AI眼镜，就有一副产自广东东莞。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-25T15:44:55.000Z",
+        "date": "2026-12-25",
+        "time": "23:44",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612253964686045.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573345"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -248,18 +394,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 40.2,
+        "score": 40.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.7,
+          "engagement": 19.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-9314e6d2a65fa59ab439",
@@ -279,18 +425,53 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.7,
+        "score": 39.8,
         "signals": {
           "coverage": 0,
-          "engagement": 24.7,
+          "engagement": 24.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-8b72119a3cbca9bdab03",
+        "title": "氢氧化锂期货主力合约日内跌幅达5%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2572714",
+        "summary": "财联社12月25日电，氢氧化锂期货主力合约日内跌幅达5%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T05:46:32.000Z",
+        "date": "2026-12-25",
+        "time": "13:46",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572714"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612253964281152.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 39.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-f3c5ede82894beb3bb4c",
@@ -310,18 +491,18 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.2,
+        "score": 39.3,
         "signals": {
           "coverage": 0,
-          "engagement": 24.2,
+          "engagement": 24.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 14,
+        "importance": "一般"
       },
       {
         "id": "topic-0bba1a7f4fa3f5ba0fa1",
@@ -351,38 +532,7 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-9a20fbf19d2b93ce6170",
-        "title": "投资日历：周五资本市场大事提醒",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572326",
-        "summary": "①今日共有1只新股上市，为科创板的羲禾科技（688815）。 ②第三届机器人+先进技术国际会议（ICRF2026）将于12月25日至27日在江苏苏州举行。 ③2026海南国际康养产业博览会将于12月25日至27日举行。 ④026中医药新消费大会将于12月25日至27日在云南昆明…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-24T23:50:30.000Z",
-        "date": "2026-12-25",
-        "time": "07:50",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572326"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 38.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19,
-          "recency": 0,
-          "emphasis": 16.3,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -413,42 +563,7 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a9f1ccfe16499ff69c23",
-        "title": "江苏印发“十五五”循环经济发展实施方案",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572349",
-        "summary": "财联社12月25日电，日前，江苏印发“十五五”循环经济发展实施方案。方案结合江苏实际，按照减量化、再利用、资源化原则，明确到2030年，覆盖生产、消费、回收、利用全链条的循环经济体系更加完善，资源循环利用水平显著提升，主要资源产出率比2025年提高16%左右，大宗固体废弃物年综…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-25T00:15:44.000Z",
-        "date": "2026-12-25",
-        "time": "08:15",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572349"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612253963960169.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 36.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 13,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -479,42 +594,73 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-2f570b99833ef63f378e",
-        "title": "外资净买入日股规模势将创13年新高 明年买盘势头有望延续",
+        "id": "topic-9a20fbf19d2b93ce6170",
+        "title": "投资日历：周五资本市场大事提醒",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572334",
-        "summary": "财联社12月25日电，外国投资者今年净买入日本股票的规模有望创下2013年以来最高水平。一些策略师预计，随着全球人工智能(AI)行情动能减弱，这股买盘势头明年可能延续。根据日本交易所集团的数据，2026年海外投资者连续第四年净买入日本现货股票，截至12月18日，净买入额达8.0…",
+        "sourceUrl": "https://www.cls.cn/detail/2572326",
+        "summary": "①今日共有1只新股上市，为科创板的羲禾科技（688815）。 ②第三届机器人+先进技术国际会议（ICRF2026）将于12月25日至27日在江苏苏州举行。 ③2026海南国际康养产业博览会将于12月25日至27日举行。 ④026中医药新消费大会将于12月25日至27日在云南昆明…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-24T23:51:27.000Z",
+        "publishedAt": "2026-12-24T23:50:30.000Z",
         "date": "2026-12-25",
-        "time": "07:51",
+        "time": "07:50",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572334"
+            "url": "https://www.cls.cn/detail/2572326"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 35.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 16.4,
+          "recency": 0,
+          "emphasis": 16.3,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a9f1ccfe16499ff69c23",
+        "title": "江苏印发“十五五”循环经济发展实施方案",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2572349",
+        "summary": "财联社12月25日电，日前，江苏印发“十五五”循环经济发展实施方案。方案结合江苏实际，按照减量化、再利用、资源化原则，明确到2030年，覆盖生产、消费、回收、利用全链条的循环经济体系更加完善，资源循环利用水平显著提升，主要资源产出率比2025年提高16%左右，大宗固体废弃物年综…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-25T00:15:44.000Z",
+        "date": "2026-12-25",
+        "time": "08:15",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572349"
           },
           {
             "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612253963875697.html"
+            "url": "https://finance.eastmoney.com/a/202612253963960169.html"
           }
         ],
         "sourceCount": 2,
         "score": 35.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15,
+          "engagement": 6,
           "recency": 0,
           "emphasis": 0,
-          "impact": 3
+          "impact": 12
         },
-        "category": "行业",
+        "category": "宏观",
         "sectors": [],
-        "rank": 15,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -545,147 +691,15 @@
         },
         "category": "政策",
         "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-bfe8530fc751588f6977",
-        "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612253964234943.html",
-        "summary": "2025年底，市场还在热烈争论美联储2026年究竟还要“再降几次息”、以及中性利率究竟落在3%上下的哪一格；而一年后的今天，美联储不仅亲手终结了宽松周期，更在下半年接连扣动加息扳机，将联邦基金利率目标区间从年初的3.50%-3.75%一路推升至年底的4.00%-4.25%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-25T03:38:00.000Z",
-        "date": "2026-12-25",
-        "time": "11:38",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612253964234943.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 34.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "宏观",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-61483e0419fcc8be38a7",
-        "title": "上海小米融资租赁有限公司增资至12亿",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2572789",
-        "summary": "财联社12月25日电，天眼查显示，12月24日，上海小米融资租赁有限公司发生工商变更，岳凯卸任法定代表人，由李承惟接任。同时，注册资本由8亿人民币增至12亿人民币，增幅50%。该公司成立于2018年11月，经营范围包括融资租赁业务、租赁业务、向国内外购买租赁财产等，由小米金融（…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-25T06:19:44.000Z",
-        "date": "2026-12-25",
-        "time": "14:19",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2572789"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612253964284089.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 33.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 13,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-7ec10563c92c7bd2ddfc",
-        "title": "财政部：2027年重点抓好十方面工作",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612253964245244.html",
-        "summary": "全国财政工作会议12月24日至25日在北京召开。会议要求，2027年重点抓好十方面工作。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-25T03:41:14.000Z",
-        "date": "2026-12-25",
-        "time": "11:41",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612253964245244.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 33.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 21.1,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8290deea99e1f1cfa9c0",
-        "title": "聚焦科技！双创、半导体ETF年内狂“吸金”",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612253964430943.html",
-        "summary": "年末临近，2026年ETF资金流向的轮廓已经清楚。净流出集中在上半年，下半年资金逐月回流，净申购呈现结构性特征。从年内单只股票型ETF净申购额靠前的品种看，资金主要青睐半导体、双创、红利三条主线。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-25T10:29:06.000Z",
-        "date": "2026-12-25",
-        "time": "18:29",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612253964430943.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 32.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-25T14:13:16.975Z",
-    "collectedAt": "2026-12-25T14:13:16.975Z",
-    "latestPublishedAt": "2026-12-25T14:09:01.000Z",
-    "totalCandidates": 374,
-    "financeCandidates": 227,
+    "asOf": "2026-12-25T19:49:51.201Z",
+    "collectedAt": "2026-12-25T19:49:51.201Z",
+    "latestPublishedAt": "2026-12-25T15:55:00.000Z",
+    "totalCandidates": 403,
+    "financeCandidates": 242,
     "sources": [
       {
         "id": "cls",
@@ -693,9 +707,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-25T14:13:16.975Z",
-        "lastSuccessAt": "2026-12-25T14:13:16.975Z",
-        "count": 15,
+        "checkedAt": "2026-12-25T19:49:51.201Z",
+        "lastSuccessAt": "2026-12-25T19:49:51.201Z",
+        "count": 14,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -704,8 +718,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-25T14:13:16.975Z",
-        "lastSuccessAt": "2026-12-25T14:13:16.975Z",
+        "checkedAt": "2026-12-25T19:49:51.201Z",
+        "lastSuccessAt": "2026-12-25T19:49:51.201Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -715,7 +729,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-25T14:13:16.975Z",
+        "checkedAt": "2026-12-25T19:49:51.201Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -726,8 +740,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-25T14:13:16.975Z",
-        "lastSuccessAt": "2026-12-25T14:13:16.975Z",
+        "checkedAt": "2026-12-25T19:49:51.201Z",
+        "lastSuccessAt": "2026-12-25T19:49:51.201Z",
         "count": 3,
         "message": "提取标题、可用来源摘要及原文链接"
       }
@@ -743,8 +757,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-25T19:49:55.056Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-24T20:20:13.793Z"
