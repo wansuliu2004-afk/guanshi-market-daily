@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-26",
   "cutoffAt": "2026-12-26T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-26T16:28:47.375Z",
   "createdAt": "2026-12-25T19:49:55.056Z",
-  "updatedAt": "2026-12-26T10:18:13.103Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-26T16:28:47.426Z",
+  "finalizedAt": "2026-12-26T16:28:47.426Z",
+  "status": "final",
   "news": {
     "date": "2026-12-26",
     "cutoffAt": "2026-12-26T16:00:00.000Z",
@@ -33,7 +33,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 65.4,
+        "score": 65.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.2,
@@ -68,7 +68,7 @@
           }
         ],
         "sourceCount": 2,
-        "score": 61.5,
+        "score": 61.6,
         "signals": {
           "coverage": 17.5,
           "engagement": 24.8,
@@ -103,10 +103,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.4,
+        "score": 55.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.7,
+          "engagement": 18.3,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -140,10 +140,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 47.5,
+        "score": 46.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.5,
+          "engagement": 21.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -177,10 +177,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.2,
+        "score": 44.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.7,
+          "engagement": 23.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -212,10 +212,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 42.9,
+        "score": 43.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.4,
+          "engagement": 22.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -223,43 +223,6 @@
         "category": "行业",
         "sectors": [],
         "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-f0c43b5b7c9cdd178549",
-        "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612263964704374.html",
-        "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-25T19:32:04.000Z",
-        "date": "2026-12-26",
-        "time": "03:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612263964704374.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2573363"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 41.3,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 11.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 7,
         "importance": "关注"
       },
       {
@@ -284,10 +247,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 40.5,
+        "score": 40.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
+          "engagement": 19.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -296,7 +259,116 @@
         "sectors": [
           "新能源"
         ],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-8551fec34678f53029b8",
+        "title": "2026年12月票房破15亿",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573514",
+        "summary": "财联社12月26日电，据网络平台数据，截至12月26日，2026年12月票房（含预售）突破15亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列票房前三。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-26T11:40:49.000Z",
+        "date": "2026-12-26",
+        "time": "19:40",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573514"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612263965121996.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 39.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
         "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-13364d1ebe85a0301dd4",
+        "title": "推理市场爆发式增长 算力需求“换挡” 耐心资本陪跑",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573543",
+        "summary": "财联社12月26日电，随着智能体技术加速演进，人工智能正从以训练模型为主，迈向推理和大规模应用的新阶段。产业竞争也从单颗芯片延伸到系统集群，升级需求沿着产业链向上游制造装备传导。与此同时，国产算力正从“单打独斗”转向“全链协同”，长期资本也在陪伴科技企业长跑。一边是AI应用加速…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-26T14:02:10.000Z",
+        "date": "2026-12-26",
+        "time": "22:02",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573543"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612263965135580.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 39.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-f0c43b5b7c9cdd178549",
+        "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612263964704374.html",
+        "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-25T19:32:04.000Z",
+        "date": "2026-12-26",
+        "time": "03:32",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612263964704374.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573363"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 39.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 10.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -321,18 +393,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.9,
+        "score": 38.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.4,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-2bcf902b878e7efc7632",
@@ -356,10 +428,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.7,
+        "score": 38.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 13.7,
+          "engagement": 13.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -369,8 +441,8 @@
           "人工智能",
           "食品饮料"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-7ec16163ed03a0517690",
@@ -394,17 +466,52 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.6,
+        "score": 37.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.1,
+          "engagement": 17,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 11,
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a96bca8c0c38620a963d",
+        "title": "德国工业联合会：2026年德国工业产出预计连续第五年下降",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573521",
+        "summary": "财联社12月26日电，据德国工业联合会预测，2026年德国工业产出将下降1.5%。德新社26日援引该联合会负责人塔娅·根纳的话报道，许多工厂以远低于产能的水平运转，越来越多中小企业倒闭，威胁德国工业供应链；成本高昂使德国在吸引新投资方面落后于其他欧洲国家，投资和新生产线越来越多…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-26T12:34:11.000Z",
+        "date": "2026-12-26",
+        "time": "20:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573521"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612263965128174.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 36.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 15.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -425,17 +532,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 37.1,
+        "score": 36.2,
         "signals": {
           "coverage": 0,
-          "engagement": 22.1,
+          "engagement": 21.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 12,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -460,17 +567,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 36.3,
+        "score": 36,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.8,
+          "engagement": 15.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "公司",
         "sectors": [],
-        "rank": 13,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -495,17 +602,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 36.3,
+        "score": 36,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.8,
+          "engagement": 15.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -526,17 +633,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 35.5,
+        "score": 35.3,
         "signals": {
           "coverage": 0,
-          "engagement": 23.5,
+          "engagement": 23.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "宏观",
         "sectors": [],
-        "rank": 15,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -561,10 +668,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 34.2,
+        "score": 33,
         "signals": {
           "coverage": 17.5,
-          "engagement": 9.2,
+          "engagement": 8,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -573,42 +680,7 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-9f901c80f711c6b57dd6",
-        "title": "上期能源：本月29日结算时起国债作为保证金业务的折扣比率调整为90%",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2573359",
-        "summary": "财联社12月26日电，上海国际能源交易中心发布关于有价证券作为保证金业务有关事项的通知，根据《上海国际能源交易中心结算细则》规定，就有价证券作为保证金业务通知如下： 一、自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0。 二、自2026年12月29日…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-25T18:26:35.000Z",
-        "date": "2026-12-26",
-        "time": "02:26",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2573359"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://bond.eastmoney.com/a/202612263964700184.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 32.1,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 2.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -641,79 +713,15 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0d2c62f0dd8f99fda5ab",
-        "title": "美最严“芯片禁令”缚住了谁",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612263964922122.html",
-        "summary": "特朗普团队内的务实派认为，全面封锁无法永久阻止中国在AI领域的发展，反会把市场拱手让给中国企业，加速中国的自主替代。而彻底切断来自中国市场的巨额营收，则会削弱美国芯片企业的研发投入能力，进而影响美国本土庞大AI基础设施建设的资金循环。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-26T04:34:29.000Z",
-        "date": "2026-12-26",
-        "time": "12:34",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612263964922122.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 31.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-28cf3d8c55c1af227874",
-        "title": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612263964693326.html",
-        "summary": "证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示广发证券担任辅导机构，辅导协议签署时间2026年12月。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-25T16:30:36.000Z",
-        "date": "2026-12-26",
-        "time": "00:30",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612263964693326.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 28.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 13.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-26T10:17:52.010Z",
-    "collectedAt": "2026-12-26T10:17:52.010Z",
-    "latestPublishedAt": "2026-12-26T10:08:52.000Z",
-    "totalCandidates": 291,
-    "financeCandidates": 138,
+    "asOf": "2026-12-26T16:28:41.593Z",
+    "collectedAt": "2026-12-26T16:28:41.593Z",
+    "latestPublishedAt": "2026-12-26T15:54:41.000Z",
+    "totalCandidates": 350,
+    "financeCandidates": 155,
     "sources": [
       {
         "id": "cls",
@@ -721,9 +729,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-26T10:17:52.010Z",
-        "lastSuccessAt": "2026-12-26T10:17:52.010Z",
-        "count": 20,
+        "checkedAt": "2026-12-26T16:28:41.593Z",
+        "lastSuccessAt": "2026-12-26T16:28:41.593Z",
+        "count": 17,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -732,8 +740,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-26T10:17:52.010Z",
-        "lastSuccessAt": "2026-12-26T10:17:52.010Z",
+        "checkedAt": "2026-12-26T16:28:41.593Z",
+        "lastSuccessAt": "2026-12-26T16:28:41.593Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -743,7 +751,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-26T10:17:52.010Z",
+        "checkedAt": "2026-12-26T16:28:41.593Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -754,9 +762,9 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "ok",
-        "checkedAt": "2026-12-26T10:17:52.010Z",
-        "lastSuccessAt": "2026-12-26T10:17:52.010Z",
-        "count": 3,
+        "checkedAt": "2026-12-26T16:28:41.593Z",
+        "lastSuccessAt": "2026-12-26T16:28:41.593Z",
+        "count": 2,
         "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
@@ -771,8 +779,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-26T16:28:47.426Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-25T19:49:52.077Z"

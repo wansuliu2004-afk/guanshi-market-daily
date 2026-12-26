@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "demo": false,
   "status": "awaiting-data",
   "version": "live",
   "previousClose": 3583.72,
   "asOf": "2026-12-25T08:14:27.000Z",
-  "collectedAt": "2026-12-26T10:17:52.037Z",
+  "collectedAt": "2026-12-27T09:30:46.733Z",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -904,38 +904,38 @@
       "id": "quotes",
       "name": "腾讯财经",
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "trends",
       "name": "腾讯财经分钟线",
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "extra",
       "name": "东方财富跨市场",
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "intraday",
       "name": "东方财富分时",
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "candles",
       "name": "东方财富日 K",
-      "status": "error",
-      "lastSuccessAt": "2026-12-26T03:18:59.816Z",
-      "message": "The operation was aborted due to timeout"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "sectors",
       "name": "东方财富板块",
-      "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "status": "error",
+      "lastSuccessAt": "2026-12-27T02:51:19.585Z",
+      "message": "HTTP 502"
     },
     {
       "id": "up",
@@ -962,14 +962,14 @@
       "id": "bond",
       "name": "东方财富国债收益率",
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T10:17:52.037Z"
+      "lastSuccessAt": "2026-12-27T09:30:46.733Z"
     },
     {
       "id": "breadth",
       "name": "东方财富全 A 股情绪",
       "status": "error",
       "lastSuccessAt": null,
-      "message": "有效当日报价不足，未计算情绪指标"
+      "message": "HTTP 502"
     }
   ],
   "limitThemes": [],
@@ -997,8 +997,8 @@
     "paragraphs": [
       {
         "title": "今日盘面",
-        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-26 行情。",
-        "full": "周末 · 暂无当日交易数据。仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-26 行情。"
+        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-27 行情。",
+        "full": "周末 · 暂无当日交易数据。仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-27 行情。"
       },
       {
         "title": "板块观察",
@@ -1017,7 +1017,7 @@
     "label": "周末 · 暂无当日交易数据",
     "hasTodayQuote": false,
     "quoteDate": "2026-12-25",
-    "message": "仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-26 行情。"
+    "message": "仅有 2026-12-25 报价，属于上一交易日参考，不代表 2026-12-27 行情。"
   },
   "sourceLinks": {
     "price": {
