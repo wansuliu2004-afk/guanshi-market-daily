@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
   "cutoffAt": "2026-12-28T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-27T16:30:06.530Z",
-  "lastSavedAt": "2026-12-28T06:58:28.743Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-28T17:29:57.362Z",
+  "sealedAt": "2026-12-28T17:29:52.849Z",
   "news": {
     "items": [
       {
@@ -29,17 +29,195 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58,
+        "score": 50.8,
         "signals": {
           "coverage": 17.5,
           "engagement": 27,
-          "recency": 13.5,
+          "recency": 6.3,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
         "rank": 1,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-dcde0892ee9a08100930",
+        "title": "多家银行紧急排查“银企直连”安全漏洞 业内：24日后未再听说类似事件 投入加码将成趋势",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612283965860869.html",
+        "summary": "近期，银企直联相关网络安全漏洞引发市场关注。在银行、财务软件供应商等多方采取应对措施后，目前事态进展如何？财联社记者今日从行业内采访了解到，12月24日之后各家银行未再听说发生类似事件。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T12:50:25.000Z",
+        "date": "2026-12-28",
+        "time": "20:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612283965860869.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.8,
+          "recency": 19.2,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-b6d079efc31f3fcd2953",
+        "title": "闪迪股价转涨 此前一度跌5%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283966042480.html",
+        "publishedAt": "2026-12-28T15:15:41.000Z",
+        "date": "2026-12-28",
+        "time": "23:15",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283966042480.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.3,
+          "recency": 23.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-d548bd34cf0c466235e4",
+        "title": "美股存储板块短线走低 闪迪跌超6%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965948137.html",
+        "summary": "美股存储板块短线走低，闪迪跌超6%，美光科技、海力士跌超5%，西部数据、希捷科技跌超3%。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T13:50:36.000Z",
+        "date": "2026-12-28",
+        "time": "21:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965948137.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.6,
+          "recency": 20.9,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-8043442f0739270954ca",
+        "title": "12月28日东方财富财经晚报（附新闻联播）",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965844278.html",
+        "summary": "1、特朗普称美军已对古巴发动精确打击，古巴宣布将予以军事回应。2、明年起我国将调整部分商品关税税率税目。3、《汽车行业“十五五”技术标准体系建设方案》发布。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T13:00:25.000Z",
+        "date": "2026-12-28",
+        "time": "21:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965844278.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.9,
+          "recency": 19.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-fd84e05efb644d22cf44",
+        "title": "美国天然气期货跌幅扩大至10%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://futures.eastmoney.com/a/202612283965995697.html",
+        "publishedAt": "2026-12-28T14:23:46.000Z",
+        "date": "2026-12-28",
+        "time": "22:23",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://futures.eastmoney.com/a/202612283965995697.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.1,
+          "recency": 21.9,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ea1f5fd7a024ddcfb11f",
+        "title": "福建将加快探索建设两岸共同市场",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965865514.html",
+        "summary": "记者从28日举行的福建省委经济工作会议上了解到，福建将聚焦高质量建设两岸融合发展示范区，探索建设两岸共同市场。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T13:01:33.000Z",
+        "date": "2026-12-28",
+        "time": "21:01",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965865514.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28,
+          "recency": 19.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
       },
       {
         "id": "topic-b85321107129d928e066",
@@ -63,297 +241,236 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.5,
+        "score": 46.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 13.8,
+          "engagement": 22.2,
+          "recency": 6.5,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-012dc53356d3bc47b24b",
-        "title": "创纪录！中证500ETF嘉实天量成交",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965557048.html",
-        "summary": "中证500ETF嘉实（159922）成交额超55亿，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为2026年12月9日52.09亿元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:44:31.000Z",
-        "date": "2026-12-28",
-        "time": "14:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965557048.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 53.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.1,
-          "recency": 24.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 3,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-9fafd38450ccda04d8a0",
-        "title": "50余家支付机构遭AI攻击 金蝶、用友紧急发出风险提示",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965512731.html",
-        "summary": "第一财经记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。“断电就用不了银企互联了，物理上就断了这个从ERP发起支付的指令。”该人士对记者表示，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:05:28.000Z",
-        "date": "2026-12-28",
-        "time": "14:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965512731.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 52.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.8,
-          "recency": 23.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 4,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-df64fc2054373f573b13",
-        "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示 部分国有大行近期开展排查",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://bank.eastmoney.com/a/202612283965508127.html",
-        "summary": "近期，企业账户资金安全风险引发银行业关注。财联社记者注意到，泉州银行、杭州银行相继发布风险提示，提醒企业客户加强财务系统及相关服务器安全管理，防范系统遭非法入侵后引发资金损失。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:23:10.000Z",
-        "date": "2026-12-28",
-        "time": "13:23",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612283965508127.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.3,
-          "recency": 21.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 5,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-9d5d37fbd790d42d44da",
-        "title": "日韩股市集体收跌",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965552640.html",
-        "summary": "日经225指数收跌0.49%，报59947.27点；韩国KOSPI指数收跌2.05%，报5139.1点。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:32:09.000Z",
-        "date": "2026-12-28",
-        "time": "14:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965552640.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.5,
-          "recency": 24.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-7d4609afa233e2531396",
-        "title": "江淮汽车5连跌，股价跌破15元",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965525190.html",
-        "summary": "12月28日，江淮汽车股价跌破15元，截至发稿，江淮汽车跌近6%，报14.94元/股，市值为336.77亿元。数据显示，此前江淮汽车已连续5个交易日下跌（12月21日—12月25日）。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:38:00.000Z",
-        "date": "2026-12-28",
-        "time": "13:38",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965525190.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.9,
-          "recency": 22.4,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-28fe6e0eab690371487e",
-        "title": "全球亿万富翁人数首次突破3000人！他们明年计划投资这些领域",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965534191.html",
-        "summary": "人工智能正在快速造“富”。据瑞银集团发布的一份最新报告，今年全球新增300名亿万富翁（billionaires），使得亿万富翁人数首次超过3000人。瑞银自2017年开始发布年度亿万富翁报告，当时全球的亿万富翁总人数为2158人，这意味着九年时间亿万富翁净增53%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:01:06.000Z",
-        "date": "2026-12-28",
-        "time": "14:01",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965534191.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.7,
-          "recency": 23.1,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
         "rank": 8,
         "importance": "关注"
       },
       {
-        "id": "topic-a6053514f4bcea612d2c",
-        "title": "知情人士：OpenAI Q4业绩未达自身设定的目标",
+        "id": "topic-c6cf4ec446e250e6c262",
+        "title": "赛意信息携手华为共建制造行业智算中心 加速工业AI落地",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965502771.html",
-        "summary": "据知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增长速度已经放缓，且第四季度业绩未达到公司自身设定的目标。此前也有报道称，OpenAI的业绩未能达到内部目标。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965927796.html",
+        "summary": "赛意信息与华为签署深化合作协议，华为监事会副主席陶景文、赛意信息董事长张成康共同见证。根据协议，双方将围绕人才培养、昇腾AI算力基础设施与行业DIMAK体系建设开展合作，共同推动面向制造业的解决方案与服务能力建设，助力制造企业加速智能化转型。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:16:45.000Z",
+        "publishedAt": "2026-12-28T13:38:58.000Z",
         "date": "2026-12-28",
-        "time": "13:16",
+        "time": "21:38",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965502771.html"
+            "url": "https://finance.eastmoney.com/a/202612283965927796.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.8,
+        "score": 45.9,
         "signals": {
           "coverage": 0,
-          "engagement": 28.1,
-          "recency": 21.7,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-fe7c636a2aa9729395f4",
-        "title": "新加坡对Megaspeed提起刑事诉讼 涉576台英伟达芯片服务器非法转移",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965527029.html",
-        "summary": "新加坡周一对Megaspeed International Pte提起刑事诉讼，成为首个就英伟达人工智能芯片走私案采取司法行动的国家，彰显其打击敏感半导体非法转移的决心。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:47:33.000Z",
-        "date": "2026-12-28",
-        "time": "13:47",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965527029.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27,
-          "recency": 22.7,
+          "engagement": 25.3,
+          "recency": 20.6,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
-          "半导体",
+          "人工智能"
+        ],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-429044b40f77b5a6b579",
+        "title": "腾讯云推出「AI免费安全体检」计划",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965845582.html",
+        "summary": "《科创板日报》记者获悉，腾讯云宣布推出「AI免费安全体检」计划，限时向中国内地企业开放AI自主渗透测试产品「无境」的免费体检额度。此外，针对境外的网络安全需求，腾讯云也将于近期在香港上线相关免费体检活动，其他国家和地区陆续推进中。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T12:32:54.000Z",
+        "date": "2026-12-28",
+        "time": "20:32",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965845582.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27,
+          "recency": 18.8,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
           "人工智能"
         ],
         "rank": 10,
         "importance": "关注"
       },
       {
-        "id": "topic-cdc1e3ca198693bf5a2e",
-        "title": "要相信，人类不会被AI取代",
+        "id": "topic-65856370de417a2819c4",
+        "title": "美股稀土板块走高",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965500915.html",
-        "summary": "AI会改变岗位结构，也会让一些工作消失。但岗位变化不能直接等同于人的无用，更不能成为降低人的尊严的理由。技术进步最终应该让人有更多机会发展自身，而不是逼迫每个人都按照机器的标准证明自己。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283966016614.html",
+        "summary": "美股稀土板块走高，其中USA Rare Earth上涨6.8%，NioCorp上涨2.5%，Critical Metals上涨9.6%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:17:15.000Z",
+        "publishedAt": "2026-12-28T14:36:36.000Z",
         "date": "2026-12-28",
-        "time": "13:17",
+        "time": "22:36",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965500915.html"
+            "url": "https://finance.eastmoney.com/a/202612283966016614.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.2,
+        "score": 45.6,
         "signals": {
           "coverage": 0,
-          "engagement": 27.4,
-          "recency": 21.7,
+          "engagement": 23.3,
+          "recency": 22.3,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-88ba636b3435fc5f04ff",
+        "title": "美股纳指低开0.6% 存储板块领跌芯片股",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283966000775.html",
+        "summary": "美股三大指数集体低开，道琼斯指数跌0.25%，标普500指数跌0.40%，纳斯达克综合指数跌0.63%。芯片股走低，存储板块领跌，美光科技、海力士、闪迪跌超4%，西部数据、希捷科技跌超2%。美股“科技七巨头”普跌，苹果股价上涨0.34%，谷歌-C股价下跌1.62%，微软股价下跌…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T14:30:55.000Z",
+        "date": "2026-12-28",
+        "time": "22:30",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283966000775.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.3,
+          "recency": 22.1,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-79b14c112072bb9669f6",
+        "title": "德明利：围绕制造端与测试端双线升级",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965844025.html",
+        "summary": "12月28日，德明利发布机构调研显示，公司正围绕制造端与测试端双线推进产能布局与能力升级。公司光明智能制造基地已于2026年第二季度启用并进入量产交付阶段，越南生产基地已实现量产交付。同时公司重点推进DDR颗粒芯片级测试能力建设，DRAM IC测试产能显著提升。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T12:29:00.000Z",
+        "date": "2026-12-28",
+        "time": "20:29",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965844025.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 44,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.3,
+          "recency": 18.6,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [
-          "人工智能"
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-278b53cf655de62135f6",
+        "title": "ST合力泰：控股股东拟5000万元—1亿元增持公司股份",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965860187.html",
+        "summary": "ST合力泰(002217)12月28日公告，控股股东福建省电子信息（集团）有限责任公司计划自本公告披露之日起6个月内，通过深圳证券交易所交易系统以集中竞价方式或大宗交易方式增持公司股份，拟增持金额不低于5000万元，不超过1亿元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T12:45:55.000Z",
+        "date": "2026-12-28",
+        "time": "20:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965860187.html"
+          }
         ],
-        "rank": 11,
+        "sourceCount": 1,
+        "score": 43.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.2,
+          "recency": 19.1,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-0ce89352ccf2b619da82",
+        "title": "云眼视界终止北交所IPO",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612283965913297.html",
+        "summary": "12月25日，北京证券交易所披露关于终止对江西云眼视界科技股份有限公司（简称“云眼视界”）公开发行股票并在北京证券交易所上市审核的决定。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T13:29:30.000Z",
+        "date": "2026-12-28",
+        "time": "21:29",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612283965913297.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 42.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.2,
+          "recency": 20.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -378,284 +495,155 @@
           }
         ],
         "sourceCount": 2,
-        "score": 49,
+        "score": 41.9,
         "signals": {
           "coverage": 17.5,
           "engagement": 18,
-          "recency": 13.5,
+          "recency": 6.4,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-064a8514abb01a78f3fc",
-        "title": "俞敏洪的白酒实验：东方甄选如何说服消费者为“共创”买单？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965525310.html",
-        "summary": "12月27日，覆盖清香、浓香、酱香三大主流香型的三款东方甄选自营联名白酒正式展开全渠道首发。前一日（12月26日），在东方甄选的白酒联合发布会上，东方甄选执行总裁孙进用近一小时的时间，拆解了东方甄选做白酒的路径。他将消费者对白酒的核心痛点总结为“身份说不清、过程看不清、标准说不…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:19:17.000Z",
-        "date": "2026-12-28",
-        "time": "14:19",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965525310.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.1,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "食品饮料"
-        ],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0545bc8ddc740baa40e1",
-        "title": "内地首次金融业被AI黑客攻击 银行紧急通知拔U盾",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://bank.eastmoney.com/a/202612283965492493.html",
-        "summary": "“近日，乌市一企业报警，自12月22日18时至23日11时，公司对公账户资金发生数百笔非正常业务资金转出，疑似银企直联业务端口遭受网络恶意攻击。”乌鲁木齐公安微信公众号12月27日发文称，这不是单一企业或某一款软件的偶然遭遇，已有企业出现千万级损失。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T04:40:11.000Z",
-        "date": "2026-12-28",
-        "time": "12:40",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://bank.eastmoney.com/a/202612283965492493.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.2,
-          "recency": 20.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能",
-          "银行"
-        ],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-f1780d0d589b654a3ddc",
-        "title": "凯莱英回应股价跌停：经营情况正常，未看到行业对CDMO板块不看好信号",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965503695.html",
-        "summary": "记者拨打公司证券部电话，对方表示公司经营情况正常，没有应披露而未披露信息。该人士表示，从整个股东结构看，公司的机构持股比重比较健康，机构的持仓管理会有一些波动，公司认为这是比较正常的波动。另外，公司并未看到行业有对CDMO板块或对公司不看好的信号。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:29:08.000Z",
-        "date": "2026-12-28",
-        "time": "13:29",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965503695.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.6,
-          "recency": 22.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-08b48613e4cab8dd7c0f",
-        "title": "高伟达：公司尚未在金融量子安全领域与客户签署商业合作协议",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965493297.html",
-        "summary": "12月28日，公司回答表示，公司尚未在该领域与客户签署商业合作协议，暂无应披露未披露的事项，具体情况请以公司在巨潮资讯网披露的相关公告为准。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:00:11.000Z",
-        "date": "2026-12-28",
-        "time": "13:00",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965493297.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.3,
-          "recency": 21.2,
-          "emphasis": 0
-        },
-        "category": "公司",
         "sectors": [],
         "rank": 16,
         "importance": "一般"
       },
       {
-        "id": "topic-e812d58af706424df1c4",
-        "title": "“蔚小理”芯片战升级：小鹏落子L4重载 理想瞄准机器人 蔚来已探路外部收入",
+        "id": "topic-ba4173c3f0075603accf",
+        "title": "国家能源局：决定将16个赛马平台认定为国家能源局研发创新平台",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965532820.html",
-        "summary": "继蔚来、理想汽车之后，小鹏集团也正式明确了旗下自研芯片业务的对外商业化主体。12月28日，小鹏汽车官方宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵AI芯片，联合开发高算力域控制器，并推出L4级重载物理AI解决方案。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965882290.html",
+        "summary": "国家能源局组织完成了“十四五”第一批“赛马争先”创新平台综合评价工作，决定将中国石油化工股份有限公司胜利油田分公司等单位牵头建设的16个赛马平台认定为国家能源局研发创新平台，现予以公告。后续，国家能源局将组织各相关单位签订《国家能源局研发创新平台建设任务书》，明确创新平台研发方…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:58:07.000Z",
+        "publishedAt": "2026-12-28T13:07:29.000Z",
         "date": "2026-12-28",
-        "time": "13:58",
+        "time": "21:07",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965532820.html"
+            "url": "https://finance.eastmoney.com/a/202612283965882290.html"
           }
         ],
         "sourceCount": 1,
-        "score": 47.4,
+        "score": 40.7,
         "signals": {
           "coverage": 0,
-          "engagement": 24.4,
-          "recency": 23,
+          "engagement": 21.1,
+          "recency": 19.7,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [
-          "半导体"
-        ],
+        "sectors": [],
         "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-7d22cf8291dc805b8393",
-        "title": "奇安信上线“AI攻击风险雷达”，已监测到超40个AI攻击框架",
+        "id": "topic-012dc53356d3bc47b24b",
+        "title": "创纪录！中证500ETF嘉实天量成交",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965502143.html",
-        "summary": "近日，奇安信（688561.SH）威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。奇安信监测数据显示，12月中旬以来，公开披露的AI攻击事件密集增加，近两个月收到的安全事件应急请求已远超今年上半年总和。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965557048.html",
+        "summary": "中证500ETF嘉实（159922）成交额超55亿，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为2026年12月9日52.09亿元。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:16:34.000Z",
+        "publishedAt": "2026-12-28T06:44:31.000Z",
         "date": "2026-12-28",
-        "time": "13:16",
+        "time": "14:44",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965502143.html"
+            "url": "https://finance.eastmoney.com/a/202612283965557048.html"
           }
         ],
         "sourceCount": 1,
-        "score": 45,
+        "score": 40.6,
         "signals": {
           "coverage": 0,
-          "engagement": 23.3,
-          "recency": 21.7,
+          "engagement": 29.1,
+          "recency": 11.6,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-36f41a7f592f8fcd541c",
+        "title": "美国天然气期货日内跌幅扩大至9.2%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965985838.html",
+        "publishedAt": "2026-12-28T14:10:37.000Z",
+        "date": "2026-12-28",
+        "time": "22:10",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965985838.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 40.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 18.6,
+          "recency": 21.5,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-9fafd38450ccda04d8a0",
+        "title": "50余家支付机构遭AI攻击 金蝶、用友紧急发出风险提示",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965512731.html",
+        "summary": "第一财经记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。“断电就用不了银企互联了，物理上就断了这个从ERP发起支付的指令。”该人士对记者表示，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T06:05:28.000Z",
+        "date": "2026-12-28",
+        "time": "14:05",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965512731.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.7,
+          "recency": 10.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-d83e4ca949d0b05e3984",
-        "title": "汽车行业深度洗牌：央国企整合提速 头部抱团与尾部出清并行 | 2026年终盘点",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965492616.html",
-        "summary": "从产品线优化、到子品牌联运，再到跨集团层面的整合重组；从技术共享、到供应链协同，再到以资本为纽带的“战略共生”……2026年，整合正在成为中国汽车产业的全新叙事。据记者不完全统计，在即将过去的2026年，汽车企业内外部重大整合事件共十四项，涉及企业集团12家。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T04:49:56.000Z",
-        "date": "2026-12-28",
-        "time": "12:49",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965492616.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 44.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.3,
-          "recency": 20.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-97f73e67d202c2db692c",
-        "title": "“自动注射”新药开出全国首方 专家：居家治疗“老年痴呆症”有望成真 但也不能自己随便打",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965554217.html",
-        "summary": "12月27日，治疗阿尔茨海默病的仑卡奈单抗皮下自动注射笔在国家神经疾病医学中心、首都医科大学宣武医院神经疾病高创中心开出全国首张处方。20余名经过严格筛选的早期阿尔茨海默病患者将陆续接受治疗。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:36:21.000Z",
-        "date": "2026-12-28",
-        "time": "14:36",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965554217.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 44,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19.8,
-          "recency": 24.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-28T06:58:22.640Z",
-    "collectedAt": "2026-12-28T06:58:22.640Z",
-    "latestPublishedAt": "2026-12-28T06:54:37.000Z",
-    "totalCandidates": 236,
-    "financeCandidates": 139,
+    "asOf": "2026-12-28T17:29:52.857Z",
+    "collectedAt": "2026-12-28T17:29:52.857Z",
+    "latestPublishedAt": "2026-12-28T15:55:32.000Z",
+    "totalCandidates": 323,
+    "financeCandidates": 171,
     "sources": [
       {
         "id": "cls",
         "name": "财联社",
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
-        "status": "error",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T00:20:38.279Z",
-        "count": 0,
-        "message": "fetch failed"
+        "status": "ok",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
+        "count": 9,
+        "message": "提取标题、可用来源摘要及原文链接"
       },
       {
         "id": "eastmoney",
@@ -663,8 +651,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T06:58:22.640Z",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -674,7 +662,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -684,11 +672,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "ok",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T06:58:22.640Z",
-        "count": 4,
-        "message": "提取标题、可用来源摘要及原文链接"
+        "status": "empty",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
+        "count": 0,
+        "message": "暂无带独立标题的可用条目"
       }
     ],
     "ranking": {
@@ -704,7 +692,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-28",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-28T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-28",
@@ -4285,5 +4274,12 @@
       "status": "locked",
       "lockedAt": "2026-12-27T16:30:05.649Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-28T16:00:00.000Z",
+    "completedAt": "2026-12-28T17:29:57.362Z",
+    "newsCollectedAt": "2026-12-28T17:29:52.857Z",
+    "marketCollectedAt": "2026-12-28T06:58:22.816Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

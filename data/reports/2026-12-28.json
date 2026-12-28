@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-28",
   "cutoffAt": "2026-12-28T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-28T17:29:57.362Z",
   "createdAt": "2026-12-27T16:30:06.601Z",
-  "updatedAt": "2026-12-28T06:58:29.476Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-28T17:29:57.417Z",
+  "finalizedAt": "2026-12-28T17:29:57.417Z",
+  "status": "final",
   "news": {
     "date": "2026-12-28",
     "cutoffAt": "2026-12-28T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.4,
+        "score": 43.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.4,
+          "engagement": 18.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -132,10 +132,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36.6,
+        "score": 36.5,
         "signals": {
           "coverage": 0,
-          "engagement": 24.6,
+          "engagement": 24.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -201,10 +201,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 33.3,
+        "score": 32.7,
         "signals": {
           "coverage": 0,
-          "engagement": 21.3,
+          "engagement": 20.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -214,6 +214,39 @@
           "半导体"
         ],
         "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-dcde0892ee9a08100930",
+        "title": "多家银行紧急排查“银企直连”安全漏洞 业内：24日后未再听说类似事件 投入加码将成趋势",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://bank.eastmoney.com/a/202612283965860869.html",
+        "summary": "近期，银企直联相关网络安全漏洞引发市场关注。在银行、财务软件供应商等多方采取应对措施后，目前事态进展如何？财联社记者今日从行业内采访了解到，12月24日之后各家银行未再听说发生类似事件。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T12:50:25.000Z",
+        "date": "2026-12-28",
+        "time": "20:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://bank.eastmoney.com/a/202612283965860869.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 32.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -246,7 +279,7 @@
         "sectors": [
           "银行"
         ],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -267,10 +300,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 30.2,
+        "score": 29.9,
         "signals": {
           "coverage": 0,
-          "engagement": 22.7,
+          "engagement": 22.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -280,7 +313,7 @@
           "人工智能",
           "银行"
         ],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -301,10 +334,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 30,
+        "score": 29.7,
         "signals": {
           "coverage": 0,
-          "engagement": 22.5,
+          "engagement": 22.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -314,7 +347,7 @@
           "半导体",
           "人工智能"
         ],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -335,81 +368,46 @@
           }
         ],
         "sourceCount": 1,
-        "score": 29.4,
+        "score": 28.6,
         "signals": {
           "coverage": 0,
-          "engagement": 21.9,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
         "category": "公司",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-3ec6927139bbd307023c",
-        "title": "美联储明年1月加息25个基点的概率为85%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612283965343023.html",
-        "summary": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.5%，累计加息50个基点的概率为62.5%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-27T22:02:01.000Z",
-        "date": "2026-12-28",
-        "time": "06:02",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612283965343023.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 28.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 13.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "海外",
-        "sectors": [],
         "rank": 11,
         "importance": "一般"
       },
       {
-        "id": "topic-97532ea34e455636008c",
-        "title": "深演智能：与BytePlus联合推出面向TikTok的海外社交媒体AI营销解决方案",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2573877",
-        "summary": "财联社12月28日电，深演智能在港交所公告，董事会欣然宣布，为加速推进海外战略布局，本公司与BytePlus达成深度合作，联合推出面向TikTok的海外社交媒体AI营销解决⽅案。联合方案将TikTokCreativeCenter、TikTokOne达⼈市场、TikTokInsi…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-28T00:02:41.000Z",
+        "id": "topic-c6cf4ec446e250e6c262",
+        "title": "赛意信息携手华为共建制造行业智算中心 加速工业AI落地",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965927796.html",
+        "summary": "赛意信息与华为签署深化合作协议，华为监事会副主席陶景文、赛意信息董事长张成康共同见证。根据协议，双方将围绕人才培养、昇腾AI算力基础设施与行业DIMAK体系建设开展合作，共同推动面向制造业的解决方案与服务能力建设，助力制造企业加速智能化转型。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-28T13:38:58.000Z",
         "date": "2026-12-28",
-        "time": "08:02",
+        "time": "21:38",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2573877"
-          },
-          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965371050.html"
+            "url": "https://finance.eastmoney.com/a/202612283965927796.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 28.8,
+        "sourceCount": 1,
+        "score": 28.6,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 8.3,
+          "coverage": 0,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
-          "impact": 3
+          "impact": 7.5
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [
           "人工智能"
         ],
@@ -434,10 +432,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 28.8,
+        "score": 28.2,
         "signals": {
           "coverage": 0,
-          "engagement": 21.3,
+          "engagement": 20.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -448,36 +446,71 @@
         "importance": "一般"
       },
       {
-        "id": "topic-6a9faa0173d88c95a942",
-        "title": "欧洲圣诞消费承压 经济复苏挑战重重",
+        "id": "topic-97532ea34e455636008c",
+        "title": "深演智能：与BytePlus联合推出面向TikTok的海外社交媒体AI营销解决方案",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2573877",
+        "summary": "财联社12月28日电，深演智能在港交所公告，董事会欣然宣布，为加速推进海外战略布局，本公司与BytePlus达成深度合作，联合推出面向TikTok的海外社交媒体AI营销解决⽅案。联合方案将TikTokCreativeCenter、TikTokOne达⼈市场、TikTokInsi…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-28T00:02:41.000Z",
+        "date": "2026-12-28",
+        "time": "08:02",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2573877"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612283965371050.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 28.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 7.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3ec6927139bbd307023c",
+        "title": "美联储明年1月加息25个基点的概率为85%",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612283965326190.html",
-        "summary": "受通胀反弹、能源价格上涨及经济前景不明朗等因素影响，欧洲多国消费市场在圣诞购物季表现疲软，传统消费旺季未能有效提振市场信心。分析人士指出，生活成本上涨持续削弱民众购买力，叠加就业和收入预期走弱，欧洲私人消费及整体经济复苏仍面临较大阻力。",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612283965343023.html",
+        "summary": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.5%，累计加息50个基点的概率为62.5%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-27T17:52:50.000Z",
+        "publishedAt": "2026-12-27T22:02:01.000Z",
         "date": "2026-12-28",
-        "time": "01:52",
+        "time": "06:02",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612283965326190.html"
+            "url": "https://forex.eastmoney.com/a/202612283965343023.html"
           }
         ],
         "sourceCount": 1,
-        "score": 28.5,
+        "score": 27.7,
         "signals": {
           "coverage": 0,
-          "engagement": 16.5,
+          "engagement": 12.7,
           "recency": 0,
           "emphasis": 0,
-          "impact": 12
+          "impact": 15
         },
-        "category": "宏观",
-        "sectors": [
-          "食品饮料"
-        ],
-        "rank": 14,
+        "category": "海外",
+        "sectors": [],
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -498,10 +531,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 27.8,
+        "score": 27.7,
         "signals": {
           "coverage": 0,
-          "engagement": 24.8,
+          "engagement": 24.7,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -510,40 +543,40 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 16,
         "importance": "一般"
       },
       {
-        "id": "topic-e812d58af706424df1c4",
-        "title": "“蔚小理”芯片战升级：小鹏落子L4重载 理想瞄准机器人 蔚来已探路外部收入",
+        "id": "topic-6a9faa0173d88c95a942",
+        "title": "欧洲圣诞消费承压 经济复苏挑战重重",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965532820.html",
-        "summary": "继蔚来、理想汽车之后，小鹏集团也正式明确了旗下自研芯片业务的对外商业化主体。12月28日，小鹏汽车官方宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵AI芯片，联合开发高算力域控制器，并推出L4级重载物理AI解决方案。",
+        "sourceUrl": "https://forex.eastmoney.com/a/202612283965326190.html",
+        "summary": "受通胀反弹、能源价格上涨及经济前景不明朗等因素影响，欧洲多国消费市场在圣诞购物季表现疲软，传统消费旺季未能有效提振市场信心。分析人士指出，生活成本上涨持续削弱民众购买力，叠加就业和收入预期走弱，欧洲私人消费及整体经济复苏仍面临较大阻力。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T05:58:07.000Z",
+        "publishedAt": "2026-12-27T17:52:50.000Z",
         "date": "2026-12-28",
-        "time": "13:58",
+        "time": "01:52",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965532820.html"
+            "url": "https://forex.eastmoney.com/a/202612283965326190.html"
           }
         ],
         "sourceCount": 1,
-        "score": 27.8,
+        "score": 27.5,
         "signals": {
           "coverage": 0,
-          "engagement": 20.3,
+          "engagement": 15.5,
           "recency": 0,
           "emphasis": 0,
-          "impact": 7.5
+          "impact": 12
         },
-        "category": "行业",
+        "category": "宏观",
         "sectors": [
-          "半导体"
+          "食品饮料"
         ],
-        "rank": 16,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -574,90 +607,55 @@
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-9fafd38450ccda04d8a0",
-        "title": "50余家支付机构遭AI攻击 金蝶、用友紧急发出风险提示",
+        "id": "topic-8043442f0739270954ca",
+        "title": "12月28日东方财富财经晚报（附新闻联播）",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965512731.html",
-        "summary": "第一财经记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。“断电就用不了银企互联了，物理上就断了这个从ERP发起支付的指令。”该人士对记者表示，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965844278.html",
+        "summary": "1、特朗普称美军已对古巴发动精确打击，古巴宣布将予以军事回应。2、明年起我国将调整部分商品关税税率税目。3、《汽车行业“十五五”技术标准体系建设方案》发布。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T06:05:28.000Z",
+        "publishedAt": "2026-12-28T13:00:25.000Z",
         "date": "2026-12-28",
-        "time": "14:05",
+        "time": "21:00",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965512731.html"
+            "url": "https://finance.eastmoney.com/a/202612283965844278.html"
           }
         ],
         "sourceCount": 1,
-        "score": 27,
+        "score": 27.1,
         "signals": {
           "coverage": 0,
-          "engagement": 24,
+          "engagement": 24.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0f09ef65b44136d2c151",
-        "title": "隆基绿能在韶关设立两家新能源公司",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965488422.html",
-        "summary": "企查查APP显示，近日，韶关隆和新能源有限公司、韶关隆悦新能源有限公司成立，经营范围均包含太阳能热发电装备销售；太阳能发电技术服务；太阳能热发电产品销售等。企查查股权穿透显示，二者皆由隆基绿能(601012)间接全资持股。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T04:17:48.000Z",
-        "date": "2026-12-28",
-        "time": "12:17",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965488422.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 26.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "公司",
-        "sectors": [
-          "新能源"
-        ],
+        "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-d83e4ca949d0b05e3984",
-        "title": "汽车行业深度洗牌：央国企整合提速 头部抱团与尾部出清并行 | 2026年终盘点",
+        "id": "topic-e812d58af706424df1c4",
+        "title": "“蔚小理”芯片战升级：小鹏落子L4重载 理想瞄准机器人 蔚来已探路外部收入",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612283965492616.html",
-        "summary": "从产品线优化、到子品牌联运，再到跨集团层面的整合重组；从技术共享、到供应链协同，再到以资本为纽带的“战略共生”……2026年，整合正在成为中国汽车产业的全新叙事。据记者不完全统计，在即将过去的2026年，汽车企业内外部重大整合事件共十四项，涉及企业集团12家。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612283965532820.html",
+        "summary": "继蔚来、理想汽车之后，小鹏集团也正式明确了旗下自研芯片业务的对外商业化主体。12月28日，小鹏汽车官方宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵AI芯片，联合开发高算力域控制器，并推出L4级重载物理AI解决方案。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-28T04:49:56.000Z",
+        "publishedAt": "2026-12-28T05:58:07.000Z",
         "date": "2026-12-28",
-        "time": "12:49",
+        "time": "13:58",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612283965492616.html"
+            "url": "https://finance.eastmoney.com/a/202612283965532820.html"
           }
         ],
         "sourceCount": 1,
@@ -670,27 +668,29 @@
           "impact": 7.5
         },
         "category": "行业",
-        "sectors": [],
+        "sectors": [
+          "半导体"
+        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-28T06:58:22.640Z",
-    "collectedAt": "2026-12-28T06:58:22.640Z",
-    "latestPublishedAt": "2026-12-28T06:54:37.000Z",
-    "totalCandidates": 236,
-    "financeCandidates": 139,
+    "asOf": "2026-12-28T17:29:52.857Z",
+    "collectedAt": "2026-12-28T17:29:52.857Z",
+    "latestPublishedAt": "2026-12-28T15:55:32.000Z",
+    "totalCandidates": 323,
+    "financeCandidates": 171,
     "sources": [
       {
         "id": "cls",
         "name": "财联社",
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
-        "status": "error",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T00:20:38.279Z",
-        "count": 0,
-        "message": "fetch failed"
+        "status": "ok",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
+        "count": 9,
+        "message": "提取标题、可用来源摘要及原文链接"
       },
       {
         "id": "eastmoney",
@@ -698,8 +698,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T06:58:22.640Z",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -709,7 +709,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -719,11 +719,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "ok",
-        "checkedAt": "2026-12-28T06:58:22.640Z",
-        "lastSuccessAt": "2026-12-28T06:58:22.640Z",
-        "count": 4,
-        "message": "提取标题、可用来源摘要及原文链接"
+        "status": "empty",
+        "checkedAt": "2026-12-28T17:29:52.857Z",
+        "lastSuccessAt": "2026-12-28T17:29:52.857Z",
+        "count": 0,
+        "message": "暂无带独立标题的可用条目"
       }
     ],
     "ranking": {
@@ -737,14 +737,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-28T17:29:57.417Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-27T16:29:56.871Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2026-12-28",
     "collectedAt": "2026-12-28T06:58:22.816Z",
@@ -1413,6 +1413,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }
