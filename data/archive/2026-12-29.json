@@ -1,12 +1,80 @@
 {
   "date": "2026-12-29",
   "cutoffAt": "2026-12-29T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-28T17:29:57.294Z",
-  "lastSavedAt": "2026-12-29T08:20:38.466Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-29T16:37:38.172Z",
+  "sealedAt": "2026-12-29T16:37:32.738Z",
   "news": {
     "items": [
+      {
+        "id": "topic-aef44479023bc86073ce",
+        "title": "麦思智能美股盘中暴跌近35% 市值降至58.5亿美元",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2576227",
+        "summary": "财联社12月29日电，麦思智能（MAAS）美股盘中大幅下挫，跌幅一度扩大至34.92%，报13.23美元，较前一交易日收盘价20.33美元下跌7.10美元。盘中最低触及13.20美元，最新总市值约58.5亿美元，成交量约20.95万股。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-29T15:13:02.000Z",
+        "date": "2026-12-29",
+        "time": "23:13",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2576227"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967226625.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 69.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 28.6,
+          "recency": 23.4,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-73a00b5f1bac1cbc230d",
+        "title": "OpenAI、谷歌、Meta及特斯拉等公司高管将于2月9日出席听证会",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2576232",
+        "summary": "财联社12月29日电，美国众议员帕隆（Frank Pallone）表示，OpenAI首席执行官萨姆·奥尔特曼（Sam Altman）、谷歌首席执行官桑达尔·皮查伊（Sundar Pichai）、Meta首席执行官马克·扎克伯格（Mark Zuckerberg）、Anthropi…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-29T15:35:03.000Z",
+        "date": "2026-12-29",
+        "time": "23:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2576232"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967234861.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 68.8,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 27.1,
+          "recency": 24.1,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
       {
         "id": "topic-91abb1b5c015330747f8",
         "title": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险",
@@ -29,87 +97,111 @@
           }
         ],
         "sourceCount": 2,
-        "score": 77.8,
+        "score": 66.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 29.8,
-          "recency": 24.1,
+          "engagement": 29.7,
+          "recency": 12.7,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 1,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-b8d63b0b19992be2729b",
-        "title": "普京会见斯洛伐克总理 讨论双边关系及能源安全",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966750134.html",
-        "summary": "俄罗斯克里姆林宫发布消息说，俄总统普京28日在克里姆林宫会见斯洛伐克总理菲佐，双方围绕双边关系、经贸合作、能源安全及乌克兰局势等交换意见。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T07:51:03.000Z",
-        "date": "2026-12-29",
-        "time": "15:51",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966750134.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2575658"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 61.5,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 20,
-          "recency": 24,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 2,
-        "importance": "重磅"
-      },
-      {
-        "id": "topic-150e8fb87c592a0de730",
-        "title": "三达膜：终止筹划H股上市",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2575657",
-        "summary": "财联社12月29日电，三达膜(688101.SH)公告称，公司于2026年12月29日召开董事会，审议通过了终止筹划H股上市的议案，同意终止本次H股上市的相关筹备工作。公司曾于2025年6月启动H股上市前期筹备，并聘请相关中介机构推进具体工作。终止事项基于对境内外资本市场环境变…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-29T07:49:05.000Z",
-        "date": "2026-12-29",
-        "time": "15:49",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2575657"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966751762.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 59.8,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.3,
-          "recency": 23.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-3311bbdf7e2704318e61",
+        "title": "2027年“国补”政策来了！买这些消费品有补贴",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967075792.html",
+        "summary": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。支持个人消费者新购新能源乘用车、新能源皮卡车，补助车价的6%，每辆补助不超过1.3万元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T13:30:26.000Z",
+        "date": "2026-12-29",
+        "time": "21:30",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967075792.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.8,
+          "recency": 20.3,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-09ed77646dd852d73743",
+        "title": "利弗莫尔中概股龙头指数跌幅扩大至1%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2576231",
+        "summary": "财联社12月29日电，利弗莫尔中概股龙头指数跌幅扩大至1%，报7999.48点。成分股中，麦思智能跌35.96%，哔哩哔哩跌4.02%，传奇生物跌3.06%，慧荣科技跌2.45%，京东跌2.33%。",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-29T15:21:38.000Z",
+        "date": "2026-12-29",
+        "time": "23:21",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2576231"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.7,
+          "recency": 23.7,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-aaa6c0eb44bc709e0a6c",
+        "title": "12月29日东方财富财经晚报（附新闻联播）",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967007129.html",
+        "summary": "1、利好突袭，国资委重磅发声，提及“国家队”、稳市机制。2、两部委发布2027年实施大规模设备更新和消费品以旧换新政策。3、六部门出手，四类贷款贴息政策延至2027年底，财政金融促内需组合拳来了。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T13:00:18.000Z",
+        "date": "2026-12-29",
+        "time": "21:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967007129.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.5,
+          "recency": 19.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
       },
       {
         "id": "topic-c929408d2a8456462733",
@@ -133,53 +225,143 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59,
+        "score": 48.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.3,
-          "recency": 13.2,
+          "engagement": 24.3,
+          "recency": 6.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 4,
+        "rank": 7,
         "importance": "关注"
       },
       {
-        "id": "topic-fe6cd6ed4b5f5debcb01",
-        "title": "粤万年青：控股子公司签署2.46亿元算力综合服务合同",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2575661",
-        "summary": "财联社12月29日电，粤万年青(301111.SZ)公告称，公司控股子公司万宏智算与B公司签署《算力综合服务协议》，向其提供算力综合服务，合作期限60个月，合同总价款2.46亿元(含税，预估金额)。合同自双方盖章之日起生效，预计对公司2026年度经营成果不会产生重大影响。合同总…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-29T07:50:31.000Z",
+        "id": "topic-76b36ad365a86666e8ef",
+        "title": "TCL中环：子公司拟82亿元投建合肥集成电路用半导体大硅片项目",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967034231.html",
+        "summary": "TCL中环(002129.SZ)公告称，公司控股子公司中环领先拟与合肥经开区管委会签署投资协议，在合肥实施集成电路用半导体大硅片项目，投资总额约82亿元，主要生产12英寸集成电路用硅单晶抛光片及外延片，适用于逻辑芯片、闪存芯片、动态随机存储芯片、图像传感器、显示驱动芯片、高端封…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T12:55:26.000Z",
         "date": "2026-12-29",
-        "time": "15:50",
+        "time": "20:55",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2575661"
-          },
-          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966752579.html"
+            "url": "https://finance.eastmoney.com/a/202612293967034231.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 58.1,
+        "sourceCount": 1,
+        "score": 48,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 16.7,
-          "recency": 24,
+          "coverage": 0,
+          "engagement": 28.6,
+          "recency": 19.3,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [
-          "人工智能"
+          "半导体"
         ],
-        "rank": 5,
+        "rank": 8,
         "importance": "关注"
+      },
+      {
+        "id": "topic-a1ae383d7acc2b0567dc",
+        "title": "供销大集：获控股股东及一致行动人合计5亿元无息借款",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967014011.html",
+        "summary": "供销大集(000564.SZ)公告称，公司与控股股东北京中合农信企业管理咨询有限公司及其一致行动人中国供销商贸流通集团有限公司分别签订《借款协议》，中合农信向公司提供4亿元无息借款，供销商贸向公司提供1亿元无息借款，合计5亿元，公司无需提供任何形式担保。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T12:42:43.000Z",
+        "date": "2026-12-29",
+        "time": "20:42",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967014011.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.5,
+          "recency": 19,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-9f4e1e6f64b80db38298",
+        "title": "比亚迪腾势Z上市 售价53.99万元起",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967230524.html",
+        "summary": "12月29日，比亚迪旗下腾势汽车发布纯电超跑腾势Z，新车推出Coupe硬顶版、Spider敞篷版和Racing赛道版三款车型，售价53.99万元至100.99万元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T15:28:10.000Z",
+        "date": "2026-12-29",
+        "time": "23:28",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967230524.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.4,
+          "recency": 23.9,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b8d63b0b19992be2729b",
+        "title": "普京会见斯洛伐克总理 讨论双边关系及能源安全",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293966750134.html",
+        "summary": "俄罗斯克里姆林宫发布消息说，俄总统普京28日在克里姆林宫会见斯洛伐克总理菲佐，双方围绕双边关系、经贸合作、能源安全及乌克兰局势等交换意见。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T07:51:03.000Z",
+        "date": "2026-12-29",
+        "time": "15:51",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293966750134.html"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2575658"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 47.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.1,
+          "recency": 12.7,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-93b9b921d3d279178924",
@@ -203,17 +385,79 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.4,
+        "score": 47.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.7,
-          "recency": 13.2,
+          "engagement": 22.9,
+          "recency": 7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ddde91312b02e6d25095",
+        "title": "京东方A：下属墨西哥工厂发生火灾事故 预计直接财产损失不超6500万美元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293966995967.html",
+        "summary": "京东方A(000725.SZ)公告称，公司下属全资子公司京东方视讯科技墨西哥有限公司位于墨西哥下加利福尼亚州罗萨里托阿蒂萨工业区的二期整机工厂发生火灾，目前现场火情已扑灭，无人员伤亡。本次火灾预计对公司造成较大损失，经初步评估造成直接财产损失不超过6500万美元(最终以实际确认…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T12:19:57.000Z",
+        "date": "2026-12-29",
+        "time": "20:19",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293966995967.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.8,
+          "recency": 18.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3c2d9eedd184a607b7f1",
+        "title": "元点机器人全球首个5000台消费级人形机器人量产交付",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967057439.html",
+        "summary": "记者获悉，12月29日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。据了解，元点机器人M1于10月开启批量交付，目前已率先部署进入幼儿园、康养机构、家庭等应用场景。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T13:14:07.000Z",
+        "date": "2026-12-29",
+        "time": "21:14",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967057439.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.3,
+          "recency": 19.9,
+          "emphasis": 0
+        },
+        "category": "海外",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 14,
+        "importance": "一般"
       },
       {
         "id": "topic-cda2425ea8cb158f33df",
@@ -237,53 +481,151 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.8,
+        "score": 46,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25,
-          "recency": 13.3,
+          "engagement": 21.4,
+          "recency": 7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "人工智能"
         ],
-        "rank": 7,
-        "importance": "关注"
+        "rank": 15,
+        "importance": "一般"
       },
       {
-        "id": "topic-fb3833e8ad670f91cc0d",
-        "title": "欧洲三大股指小幅高开",
+        "id": "topic-150e8fb87c592a0de730",
+        "title": "三达膜：终止筹划H股上市",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2575678",
-        "summary": "财联社12月29日电，英国富时100指数开盘上涨0.3%，法国CAC40指数上涨0.05%，德国DAX指数上涨0.18%。",
+        "sourceUrl": "https://www.cls.cn/detail/2575657",
+        "summary": "财联社12月29日电，三达膜(688101.SH)公告称，公司于2026年12月29日召开董事会，审议通过了终止筹划H股上市的议案，同意终止本次H股上市的相关筹备工作。公司曾于2025年6月启动H股上市前期筹备，并聘请相关中介机构推进具体工作。终止事项基于对境内外资本市场环境变…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-29T08:03:14.000Z",
+        "publishedAt": "2026-12-29T07:49:05.000Z",
         "date": "2026-12-29",
-        "time": "16:03",
+        "time": "15:49",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2575678"
+            "url": "https://www.cls.cn/detail/2575657"
           },
           {
             "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612293966784722.html"
+            "url": "https://finance.eastmoney.com/a/202612293966751762.html"
           }
         ],
         "sourceCount": 2,
-        "score": 55.2,
+        "score": 45.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 13.3,
-          "recency": 24.4,
+          "engagement": 15.7,
+          "recency": 12.6,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-dee8991b157317909057",
+        "title": "ST龙大：董事长杨晓初拟增持公司股份",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293966995450.html",
+        "summary": "ST龙大(002726.SZ)公告称，公司董事长杨晓初基于对公司重整价值、未来发展的信心和公司股票长期投资价值的认可，拟通过深交所集中竞价交易方式增持公司股份，增持金额不低于10万元，增持期限为自公告披露之日起5个交易日内，资金来源为自有资金或自筹资金。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T12:16:44.000Z",
+        "date": "2026-12-29",
+        "time": "20:16",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293966995450.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.5,
+          "recency": 18.3,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-392dabf5da94fe4c9cb7",
+        "title": "美股纳指低开0.1% 芯片股小幅走低",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612293967175763.html",
+        "summary": "美股三大指数集体低开，道琼斯指数跌0.02%，标普500指数跌0.10%，纳斯达克综合指数跌0.08%。芯片股走弱，英特尔、闪迪、应用材料、AMD、高通、拉姆研究、ARM、恩智浦跌超1%。美股“科技七巨头”多数下跌，苹果股价上涨0.12%，谷歌-C股价下跌0.24%，微软股价上…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T14:31:25.000Z",
+        "date": "2026-12-29",
+        "time": "22:31",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293967175763.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.4,
+          "recency": 22.1,
           "emphasis": 0
         },
         "category": "海外",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-fe6cd6ed4b5f5debcb01",
+        "title": "粤万年青：控股子公司签署2.46亿元算力综合服务合同",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2575661",
+        "summary": "财联社12月29日电，粤万年青(301111.SZ)公告称，公司控股子公司万宏智算与B公司签署《算力综合服务协议》，向其提供算力综合服务，合作期限60个月，合同总价款2.46亿元(含税，预估金额)。合同自双方盖章之日起生效，预计对公司2026年度经营成果不会产生重大影响。合同总…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-29T07:50:31.000Z",
+        "date": "2026-12-29",
+        "time": "15:50",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2575661"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612293966752579.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 44.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 14.3,
+          "recency": 12.7,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 19,
+        "importance": "一般"
       },
       {
         "id": "topic-6385729ec2f79a35e900",
@@ -307,366 +649,24 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54.2,
+        "score": 44.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 13.3,
+          "engagement": 20,
+          "recency": 7,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-3bd62ea45d1ae21a497a",
-        "title": "“鸿茅药酒事件”当事人谭秦东因病去世 终年47岁",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966728136.html",
-        "summary": "【“鸿茅药酒事件”当事人谭秦东去世 终年47岁】12月29日，“鸿茅药酒事件”当事人谭秦东的妻子发文称，谭秦东因病去世，终年47岁。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T06:56:26.000Z",
-        "date": "2026-12-29",
-        "time": "14:56",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966728136.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.5,
-          "recency": 22.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-c926e76cf35c746e6ced",
-        "title": "日韩股市集体收涨",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966719421.html",
-        "summary": "日经225指数收涨1.35%，报60755.81点。韩国综指收涨1.93%，报5238.44点。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T06:32:32.000Z",
-        "date": "2026-12-29",
-        "time": "14:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966719421.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.6,
-          "recency": 21.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-a8e627bd3162481b9a2c",
-        "title": "单抗联盟集采今日开标 24家企业45个产品拟中选",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966737781.html",
-        "summary": "今天（29日），首次单克隆抗体类生物药全国集采在安徽合肥开标产生拟中选结果。7个通用名8个品种的单抗类注射剂品种全部采购成功，24家企业的45个产品获得拟中选资格，治疗领域覆盖结直肠癌、肺癌、骨巨细胞瘤、乳腺癌、慢性淋巴细胞白血病等重大疾病，以及类风湿关节炎、强直性脊柱炎、骨质…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T07:24:08.000Z",
-        "date": "2026-12-29",
-        "time": "15:24",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966737781.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.6,
-          "recency": 23.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-578656f62dc4d98f918f",
-        "title": "银行板块持续扩大升幅 招商银行、宁波银行、沪农商行均创阶段新高",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966694234.html",
-        "summary": "银行板块持续扩大升幅，招商银行、宁波银行、沪农商行盘中均创阶段新高，工建农中交邮六大行同步上扬。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T05:54:04.000Z",
-        "date": "2026-12-29",
-        "time": "13:54",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966694234.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.3,
-          "recency": 20.4,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "银行"
-        ],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-9763745cfff734b5c977",
-        "title": "超3400家收涨 “易中天”连续两日反弹！A股这波稳住了？",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966743242.html",
-        "summary": "12月29日，三大指数走势分化，沪指窄幅震荡，创业板指、深成指、科创50指数集体冲高回落。截至收盘，沪指涨0.25%，深成指涨0.42%，创业板指涨0.23%。在接受回落的前提下，从两个角度看，事态正悄然向积极方向转变。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T07:36:34.000Z",
-        "date": "2026-12-29",
-        "time": "15:36",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966743242.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 48.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25,
-          "recency": 23.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-ad6993075fd7da0952e1",
-        "title": "多家上市公司回应“老挝矿业新政”影响：暂未收到政策实施细则 预计影响有限",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966715144.html",
-        "summary": "据亚钾国际公众号发布的信息，近日，老挝总理签署第054号总理令《关于加强新时期矿产管理工作的命令》。分析人士认为，按该规范，钾盐被归入“优先类”矿产，这虽然不是新《矿产法》，但可能对矿产审批形成约束。或受此影响，亚钾国际（000893.SZ）连续两个交易日大幅下跌，东方铁塔（0…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T06:45:04.000Z",
-        "date": "2026-12-29",
-        "time": "14:45",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966715144.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.7,
-          "recency": 21.9,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8ac27ea732eef4bf21b5",
-        "title": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966721087.html",
-        "summary": "12月29日，京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。加上已经运行的京东集团全球客服中心和京东集团全球培训中心，京东将在宿迁落地六大全球中心。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T06:35:30.000Z",
-        "date": "2026-12-29",
-        "time": "14:35",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966721087.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 46.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25,
-          "recency": 21.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-d912147413790184acde",
-        "title": "京东集团在宿迁建设六大中心 以AI产业发展带动百万就业",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966730961.html",
-        "summary": "据京东黑板报，12月29日，京东集团发布建设全球最大物理世界运营中心取得的阶段性成果：将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心，加上已经运行的京东集团全球客服中心和京东集团全球培训中…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T07:06:57.000Z",
-        "date": "2026-12-29",
-        "time": "15:06",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966730961.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 46.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.6,
-          "recency": 22.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-26bce6e4d312ec21f48b",
-        "title": "12月29日涨停复盘：69只股涨停 天融信10天6板",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://stock.eastmoney.com/a/202612293966745614.html",
-        "summary": "涨停个股数量方面，今日共计69股涨停，另有21只个股盘中一度触及涨停，封板率76.67%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T07:45:14.000Z",
-        "date": "2026-12-29",
-        "time": "15:45",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://stock.eastmoney.com/a/202612293966745614.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 45.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22,
-          "recency": 23.8,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-274953cbdf68363b7081",
-        "title": "长春高新：子公司GenSci155注射液临床试验申请获批",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2575694",
-        "summary": "财联社12月29日电，长春高新(000661.SZ)公告称，公司控股子公司金赛药业收到国家药监局核准签发的《药物临床试验批准通知书》，金赛药业GenSci155注射液境内生产药品注册临床试验申请获得批准，适应症为脑出血。GenSci155注射液为金赛药业自主研发的长效化脂肪酸偶…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-29T08:15:44.000Z",
-        "date": "2026-12-29",
-        "time": "16:15",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2575694"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966795972.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 45.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 3.3,
-          "recency": 24.8,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8b19307f5e752bdbcb54",
-        "title": "高盛：预计美联储明年将加息两次 明年底前释出即将降息的讯号",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612293966722122.html",
-        "summary": "12月29日，高盛原先预测美联储在2027年只会加息一次，但高盛美国首席经济学家David Mericle最新预测显示，该行已经改变立场，预计明年将加息两次，每次25个基点，第一次加息将发生在2027年1月。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T06:39:26.000Z",
-        "date": "2026-12-29",
-        "time": "14:39",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612293966722122.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 45.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.6,
-          "recency": 21.7,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "银行"
-        ],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-29T08:20:10.322Z",
-    "collectedAt": "2026-12-29T08:20:10.322Z",
-    "latestPublishedAt": "2026-12-29T08:15:44.000Z",
-    "totalCandidates": 246,
-    "financeCandidates": 150,
+    "asOf": "2026-12-29T16:37:32.748Z",
+    "collectedAt": "2026-12-29T16:37:32.748Z",
+    "latestPublishedAt": "2026-12-29T15:59:46.000Z",
+    "totalCandidates": 347,
+    "financeCandidates": 199,
     "sources": [
       {
         "id": "cls",
@@ -674,9 +674,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-29T08:20:10.322Z",
-        "lastSuccessAt": "2026-12-29T08:20:10.322Z",
-        "count": 10,
+        "checkedAt": "2026-12-29T16:37:32.748Z",
+        "lastSuccessAt": "2026-12-29T16:37:32.748Z",
+        "count": 8,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -685,8 +685,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-29T08:20:10.322Z",
-        "lastSuccessAt": "2026-12-29T08:20:10.322Z",
+        "checkedAt": "2026-12-29T16:37:32.748Z",
+        "lastSuccessAt": "2026-12-29T16:37:32.748Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -696,7 +696,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-29T08:20:10.322Z",
+        "checkedAt": "2026-12-29T16:37:32.748Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -706,11 +706,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "empty",
-        "checkedAt": "2026-12-29T08:20:10.322Z",
-        "lastSuccessAt": "2026-12-29T08:20:10.322Z",
-        "count": 0,
-        "message": "暂无带独立标题的可用条目"
+        "status": "ok",
+        "checkedAt": "2026-12-29T16:37:32.748Z",
+        "lastSuccessAt": "2026-12-29T16:37:32.748Z",
+        "count": 1,
+        "message": "提取标题、可用来源摘要及原文链接"
       }
     ],
     "ranking": {
@@ -726,7 +726,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-29",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-29T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-29",
@@ -4318,5 +4319,12 @@
       "status": "locked",
       "lockedAt": "2026-12-29T01:13:27.094Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-29T16:00:00.000Z",
+    "completedAt": "2026-12-29T16:37:38.172Z",
+    "newsCollectedAt": "2026-12-29T16:37:32.748Z",
+    "marketCollectedAt": "2026-12-29T08:20:10.460Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }
