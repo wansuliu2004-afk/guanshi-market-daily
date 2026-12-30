@@ -1,82 +1,77 @@
 {
   "date": "2026-12-30",
   "cutoffAt": "2026-12-30T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-29T16:37:38.071Z",
-  "lastSavedAt": "2026-12-30T09:58:16.491Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-30T17:27:15.732Z",
+  "sealedAt": "2026-12-30T17:27:11.153Z",
   "news": {
     "items": [
       {
-        "id": "topic-b9c46dc01594b2413587",
-        "title": "金海高科：子公司签署约27.42亿元算力服务合同",
+        "id": "topic-28efa34d2885c38b43c5",
+        "title": "美国EIA原油库存上周增加496万桶",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2577317",
-        "summary": "财联社12月30日电，金海高科(603311.SH)公告称，公司全资子公司金海高科(杭州)科技有限公司近日与A公司签署《算力技术服务合同》，约定金额约27.42亿元(含税)，服务期限60个月；与B公司签署《算力服务采购协议》，合同总金额预计约4.192亿元(含税)，服务期限60…",
+        "sourceUrl": "https://www.cls.cn/detail/2577748",
+        "summary": "财联社12月30日电，EIA数据显示，美国上周原油库存增加496.0万桶，前值增加82.8万桶，市场预估为减少210.0万桶；上周馏分油库存增加438.3万桶，市场预估为增加256.2万桶；上周汽油库存减少46.3万桶，市场预估为增加325.8万桶；上周原油每日进口量减少33.…",
         "summarySource": "财联社",
-        "publishedAt": "2026-12-30T09:24:12.000Z",
+        "publishedAt": "2026-12-30T15:30:52.000Z",
         "date": "2026-12-30",
-        "time": "17:24",
+        "time": "23:30",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577317"
+            "url": "https://www.cls.cn/detail/2577748"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968063092.html"
+            "url": "https://finance.eastmoney.com/a/202612303968443248.html"
           }
         ],
         "sourceCount": 2,
-        "score": 61.3,
+        "score": 69.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 20,
-          "recency": 23.8,
+          "engagement": 28.4,
+          "recency": 24,
           "emphasis": 0
         },
-        "category": "公司",
-        "sectors": [
-          "人工智能"
-        ],
+        "category": "海外",
+        "sectors": [],
         "rank": 1,
         "importance": "重磅"
       },
       {
-        "id": "topic-2c62b7435b0b16e57dc5",
-        "title": "AI代币消费“量升价跌” 模型开发商大打价格战",
+        "id": "topic-0e46e940ac93d2985154",
+        "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2577323",
-        "summary": "财联社12月30日电，一份研究显示，7月下旬至11月初期间，企业在人工智能代币上的消耗量激增89%，但代币平均价格下跌了47%，使得账单金额几乎没有变化。Citadel和Ramp联合发布的一份研究显示，2025年12月至2026年11月期间，OpenRouter平台上的代币处理…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-30T09:27:55.000Z",
+        "sourceUrl": "https://www.cls.cn/detail/2576301",
+        "summary": "美股三大指数集体收跌，道指跌0.05%，纳指跌0.61%，标普500指数跌0.34%，热门科技股普遍下跌，Anthropic跌超2%，英伟达、谷歌、博通跌超1%。存储、贵金属、加密矿企跌幅居前，美光科技跌超4%，SK海力士跌超3%，西部数据、Circle、Robinhood、泛…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-29T21:00:32.000Z",
         "date": "2026-12-30",
-        "time": "17:27",
+        "time": "05:00",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577323"
+            "url": "https://www.cls.cn/detail/2576301"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968053840.html"
+            "url": "https://finance.eastmoney.com/a/202612303967283046.html"
           }
         ],
         "sourceCount": 2,
-        "score": 59.8,
+        "score": 53.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.3,
-          "recency": 24,
-          "emphasis": 0
+          "engagement": 24.6,
+          "recency": 5.2,
+          "emphasis": 6.5
         },
-        "category": "行业",
-        "sectors": [
-          "人工智能",
-          "食品饮料"
-        ],
+        "category": "海外",
+        "sectors": [],
         "rank": 2,
         "importance": "重磅"
       },
@@ -102,11 +97,11 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.9,
+        "score": 52.3,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.3,
-          "recency": 13.1,
+          "engagement": 26.8,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "行业",
@@ -117,33 +112,29 @@
         "importance": "重磅"
       },
       {
-        "id": "topic-950ca203510792704fe2",
-        "title": "远信工业：火箭控制系统研发等业务尚在论证阶段",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2577352",
-        "summary": "财联社12月30日电，远信工业(301053.SZ)发布股票交易异常波动公告，公司于2026年10月将公司全资子公司浙江远能环保设备有限公司更名为浙江远信空天科技有限公司并修改经营范围，于2026年11月投资成立控股子公司浙江远信星途航天科技有限公司，注册资本1000万元。上述…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-30T09:42:55.000Z",
+        "id": "topic-429d66b2ddd647e3ed7e",
+        "title": "永泰能源：与晋中公投集团签署合作协议",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968424386.html",
+        "summary": "永泰能源(600157.SH)公告称，公司与晋中市公用基础设施投资控股(集团)有限公司签署合作协议，依托地方政府和国资优势在金融支持、煤和铝等矿产资源综合开发、长时储能产业落地及矿山智能机器人研发等方面展开合作。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T15:00:57.000Z",
         "date": "2026-12-30",
-        "time": "17:42",
+        "time": "23:00",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577352"
-          },
-          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968079874.html"
+            "url": "https://finance.eastmoney.com/a/202612303968424386.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 58.5,
+        "sourceCount": 1,
+        "score": 52,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 10,
-          "recency": 24.5,
-          "emphasis": 6.5
+          "coverage": 0,
+          "engagement": 29,
+          "recency": 23,
+          "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
@@ -151,37 +142,99 @@
         "importance": "关注"
       },
       {
-        "id": "topic-0e46e940ac93d2985154",
-        "title": "美股三大指数集体收跌 存储、加密矿企跌幅居前",
+        "id": "topic-9fbd84273b4b582167b6",
+        "title": "永泰能源：积极推动公司股价回归合理水平",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968423657.html",
+        "summary": "永泰能源(600157.SH)发布异动公告，目前，公司所属山西地区煤矿已有序复工复产，自明年1月起将恢复正常产量；陕西海则滩煤矿将于明年7月投产见效，公司经营业绩和现金流明年将恢复和提升。公司今年克服困难按时还本付息，2026年1至11月已经偿还金额62.59亿元，有息负债从2…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T15:00:53.000Z",
+        "date": "2026-12-30",
+        "time": "23:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968423657.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 51.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.6,
+          "recency": 23,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-653b393fa5f66c3e29f2",
+        "title": "永泰能源：增加回购股份金额 拟5亿元-10亿元回购股份",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968411556.html",
+        "summary": "永泰能源(600157.SH)公告称，受市场因素影响，公司股价近期出现非理性波动，基于对公司内在价值的肯定，地方政府高度重视公司经营及资本市场情况，已多次组织相关政府部门和金融机构召开专题协调会议，统筹推进并落实相关支持工作，后续还将积极寻求金融机构更多支持。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T14:38:57.000Z",
+        "date": "2026-12-30",
+        "time": "22:38",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968411556.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 51.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.3,
+          "recency": 22.3,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-b9c46dc01594b2413587",
+        "title": "金海高科：子公司签署约27.42亿元算力服务合同",
         "source": "财联社",
         "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2576301",
-        "summary": "美股三大指数集体收跌，道指跌0.05%，纳指跌0.61%，标普500指数跌0.34%，热门科技股普遍下跌，Anthropic跌超2%，英伟达、谷歌、博通跌超1%。存储、贵金属、加密矿企跌幅居前，美光科技跌超4%，SK海力士跌超3%，西部数据、Circle、Robinhood、泛…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T21:00:32.000Z",
+        "sourceUrl": "https://www.cls.cn/detail/2577317",
+        "summary": "财联社12月30日电，金海高科(603311.SH)公告称，公司全资子公司金海高科(杭州)科技有限公司近日与A公司签署《算力技术服务合同》，约定金额约27.42亿元(含税)，服务期限60个月；与B公司签署《算力服务采购协议》，合同总金额预计约4.192亿元(含税)，服务期限60…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-30T09:24:12.000Z",
         "date": "2026-12-30",
-        "time": "05:00",
+        "time": "17:24",
         "relatedSources": [
           {
             "name": "财联社",
-            "url": "https://www.cls.cn/detail/2576301"
+            "url": "https://www.cls.cn/detail/2577317"
           },
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967283046.html"
+            "url": "https://finance.eastmoney.com/a/202612303968063092.html"
           }
         ],
         "sourceCount": 2,
-        "score": 58.1,
+        "score": 50.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.5,
-          "recency": 8.5,
-          "emphasis": 6.5
+          "engagement": 18.9,
+          "recency": 14.4,
+          "emphasis": 0
         },
-        "category": "海外",
-        "sectors": [],
-        "rank": 5,
+        "category": "公司",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -206,16 +259,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 57.3,
+        "score": 50.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.7,
-          "recency": 13.1,
+          "engagement": 25.3,
+          "recency": 7.9,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -240,19 +293,238 @@
           }
         ],
         "sourceCount": 2,
-        "score": 56.2,
+        "score": 50.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 25.5,
-          "recency": 13.2,
+          "engagement": 24.6,
+          "recency": 8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
         ],
-        "rank": 7,
+        "rank": 9,
         "importance": "关注"
+      },
+      {
+        "id": "topic-5f052b49b4b9405692f2",
+        "title": "德国股市全年收官：DAX指数年内首破27000点 全年累计上涨8.64%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968410976.html",
+        "summary": "德国DAX指数以连续八个交易日上涨，为2026年股市交易画上句号。数据显示，12月30日，DAX指数最终收涨0.35%，报26585.06点，2026年全年累计上涨8.6%。12月30日盘中，该指数距历史最高点一度只差350余点。11月中旬，DAX指数首次突破27000点，触及…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T14:37:22.000Z",
+        "date": "2026-12-30",
+        "time": "22:37",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968374981.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.7,
+          "recency": 22.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-2c62b7435b0b16e57dc5",
+        "title": "AI代币消费“量升价跌” 模型开发商大打价格战",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2577323",
+        "summary": "财联社12月30日电，一份研究显示，7月下旬至11月初期间，企业在人工智能代币上的消耗量激增89%，但代币平均价格下跌了47%，使得账单金额几乎没有变化。Citadel和Ramp联合发布的一份研究显示，2025年12月至2026年11月期间，OpenRouter平台上的代币处理…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-30T09:27:55.000Z",
+        "date": "2026-12-30",
+        "time": "17:27",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2577323"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968053840.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49.4,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.4,
+          "recency": 14.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能",
+          "食品饮料"
+        ],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-d16283dea782f1eb6b9c",
+        "title": "网络安全股Okta上涨逾8% 升至五年来最高水平",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968412583.html",
+        "publishedAt": "2026-12-30T14:40:43.000Z",
+        "date": "2026-12-30",
+        "time": "22:40",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968412583.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.9,
+          "recency": 22.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-1e82614dbd3c95847759",
+        "title": "12月30日东方财富财经晚报（附新闻联播）",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968237769.html",
+        "summary": "1、中国国新、中国诚通：坚定看好中国资本市场发展前景。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T13:00:39.000Z",
+        "date": "2026-12-30",
+        "time": "21:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968237769.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.9,
+          "recency": 19.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-a4e1592619b21c9dc1ce",
+        "title": "摩根士丹利将招商蛇口评级下调至低配 目标价6元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968430771.html",
+        "publishedAt": "2026-12-30T15:15:14.000Z",
+        "date": "2026-12-30",
+        "time": "23:15",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968430771.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 25.3,
+          "recency": 23.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7e24e900565ece214acf",
+        "title": "MiniMax披露内部AI攻防实践推出网络安全解决方案",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968310554.html",
+        "summary": "MiniMax面向企业及相关机构推出网络安全解决方案，并披露了利用大模型对自身基础设施开展安全评估与专项治理的情况。该方案源于MiniMax的内部安全治理实践，将AI用于持续安全自检、威胁识别和应急处置。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T13:30:14.000Z",
+        "date": "2026-12-30",
+        "time": "21:30",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968310554.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 48.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.2,
+          "recency": 20.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-950ca203510792704fe2",
+        "title": "远信工业：火箭控制系统研发等业务尚在论证阶段",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2577352",
+        "summary": "财联社12月30日电，远信工业(301053.SZ)发布股票交易异常波动公告，公司于2026年10月将公司全资子公司浙江远能环保设备有限公司更名为浙江远信空天科技有限公司并修改经营范围，于2026年11月投资成立控股子公司浙江远信星途航天科技有限公司，注册资本1000万元。上述…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-30T09:42:55.000Z",
+        "date": "2026-12-30",
+        "time": "17:42",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2577352"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968079874.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 9.5,
+          "recency": 14.8,
+          "emphasis": 6.5
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
       },
       {
         "id": "topic-a4ae5c135cc534edd011",
@@ -276,410 +548,118 @@
           }
         ],
         "sourceCount": 2,
-        "score": 54,
+        "score": 47.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.3,
-          "recency": 13.2,
+          "engagement": 22.1,
+          "recency": 8,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "半导体"
-        ],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-a1cfef359f0ac97e566f",
-        "title": "工信部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968038755.html",
-        "summary": "近期，工业和信息化部会同市场监管总局，组织第三方机构专家赴比亚迪、赛力斯、上汽集团、欣旺达、中创新航等企业，现场开展推动重点企业优化账期管理专题督导调研，调查企业货款支付方式、管理机制、实际付款周期等情况，督促企业严格落实《保障中小企业款项支付条例》，规范支付行为、及时支付供应…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T09:00:16.000Z",
-        "date": "2026-12-30",
-        "time": "17:00",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968038755.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 52.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.8,
-          "recency": 23.1,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-921524db21c1912c2185",
-        "title": "美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2576548",
-        "summary": "财联社12月30日电，据中国贸易救济信息网，2026年12月29日，美国国际贸易委员会（ITC）投票决定对特定半导体器件及其下游计算产品和组件II（Certain Semiconductor Devices, Computing Products Containingthe S…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-30T02:37:37.000Z",
-        "date": "2026-12-30",
-        "time": "10:37",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2576548"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967799528.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 52.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21.7,
-          "recency": 13.6,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [
-          "半导体"
-        ],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-77e9e6bbfd6d290c8fef",
-        "title": "京东方A：控股股东拟增持15亿元至30亿元公司股份",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968022075.html",
-        "summary": "京东方A(000725.SZ)公告称，公司控股股东、实际控制人北京电控计划自公告披露之日起6个月内，通过深交所集中竞价方式增持公司A股股份，增持金额不低于15亿元且不超过30亿元，资金来源为自有及自筹资金。北京电控承诺在增持计划实施期间及法定期限内不减持所持公司股份。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:42:49.000Z",
-        "date": "2026-12-30",
-        "time": "16:42",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968022075.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 52.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.6,
-          "recency": 22.5,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-54b358daf608e014c00f",
-        "title": "上海：加快智算中心间400G/800G全光算力网络建设 推广高维光交叉技术",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303967994198.html",
-        "summary": "上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》，其中指出，打造“毫秒级”算网能力。加快智算中心间400G/800G全光算力网络建设，推广高维光交叉技术，实现智算中心间光层互联时延小于1毫秒。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:05:41.000Z",
-        "date": "2026-12-30",
-        "time": "16:05",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967994198.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.3,
-          "recency": 21.4,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-2620ca05859d6bc63211",
-        "title": "2连板吉大正元：公司目前没有抗量子密码方面的收入",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968030351.html",
-        "summary": "吉大正元(003029.SZ)公告称，公司提示，2026年前三季度净利润为-3622.49万元，同比亏损增加18.83%，仍处于亏损状态；公司目前没有抗量子密码方面的收入，相关技术研发、产品落地及商业化进度均存在不确定性；当前市盈率为负，偏离行业平均水平，股价已脱离基本面，存在…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:48:47.000Z",
-        "date": "2026-12-30",
-        "time": "16:48",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968030351.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.7,
-          "recency": 22.7,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8211fab1737aa3b4f5d8",
-        "title": "金正大：董事长、总经理等高管拟增持不低于600万元公司股份",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968062764.html",
-        "summary": "金正大(002470.SZ)公告称，公司董事长李玉晓、总经理万鹏、董事会秘书杨功庆及财务负责人郝爱玲基于对公司未来持续稳定发展的信心和长期投资价值的认可，计划自公告披露之日起15个交易日内，通过集中竞价交易方式增持公司股份，合计增持金额不低于600万元。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T09:23:14.000Z",
-        "date": "2026-12-30",
-        "time": "17:23",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968062764.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.2,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.4,
-          "recency": 23.8,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-6fe0335341e8a911547f",
-        "title": "七部门：鼓励开发和推广标准化、平台化、集成化的算力产品 降低中小企业数据、算力利用门槛",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968002126.html",
-        "summary": "工业和信息化部等七部门印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》，行动计划提出，强化数据要素及算力资源开放共享。推动大企业向中小企业开放数据资源，支持开展数据清洗标注、交易撮合、分析挖掘等专业服务，鼓励开发和推广标准化、平台化、集成化的算力产品，降低…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:12:00.000Z",
-        "date": "2026-12-30",
-        "time": "16:12",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968002126.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.6,
-          "recency": 21.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "人工智能"
-        ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1c7baf7b7386a77ba2f1",
-        "title": "蔚来李斌：预计2030年新能源汽车渗透率将达90%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968036854.html",
-        "summary": "12月30日，蔚来创始人、董事长李斌预测，到2027年第四季度，国内新能源汽车渗透率及纯电在新能源汽车中的占比均有望突破80%，纯电在整体乘用车市场的渗透率有望接近三分之二；到2030年，这两个比例有望进一步提升至90%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:55:22.000Z",
-        "date": "2026-12-30",
-        "time": "16:55",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968036854.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.1,
-          "recency": 22.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8f5e42d3fe3070ff7b06",
-        "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2576549",
-        "summary": "财联社12月30日电，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特别国债支持消费品以旧换新资金…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-30T02:38:26.000Z",
-        "date": "2026-12-30",
-        "time": "10:38",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2576549"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967799359.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 49.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 18.9,
-          "recency": 13.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [
-          "食品饮料"
         ],
         "rank": 17,
         "importance": "一般"
       },
       {
-        "id": "topic-f3704b44bb5692857471",
-        "title": "上海：到2030年 全市智能算力规模力争突破500 EFlops（FP16）",
+        "id": "topic-ff0e8aff449ee4dcea47",
+        "title": "美股纳指高开0.2% 芯片股小幅反弹 网络安全股走强",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303967993757.html",
-        "summary": "上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》，其中指出，提升自主AI芯片部署率，推动智算芯片兼容自主训推框架。到2030年，全市智能算力规模力争突破500 EFlops（FP16）。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968397671.html",
+        "summary": "美股三大指数开盘涨跌不一，道琼斯指数跌0.03%，标普500指数涨0.07%，纳斯达克综合指数涨0.18%。芯片股小幅反弹，台积电、闪迪、海力士涨超1%。网络安全板块走强，Cloudflare、派拓网络、CrowdStrike涨超2%。美股“科技七巨头”涨跌不一，苹果股价下跌0…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:01:41.000Z",
+        "publishedAt": "2026-12-30T14:31:28.000Z",
         "date": "2026-12-30",
-        "time": "16:01",
+        "time": "22:31",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967993757.html"
+            "url": "https://finance.eastmoney.com/a/202612303968397671.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.8,
+        "score": 47.4,
         "signals": {
           "coverage": 0,
-          "engagement": 28.6,
-          "recency": 21.3,
+          "engagement": 25.3,
+          "recency": 22.1,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "海外",
         "sectors": [
-          "人工智能"
+          "半导体"
         ],
         "rank": 18,
         "importance": "一般"
       },
       {
-        "id": "topic-3ec6927139bbd307023c",
-        "title": "美联储明年1月加息25个基点的概率为85%",
+        "id": "topic-49e4df3543a22789506f",
+        "title": "美尚生态特别代表人诉讼案一审落槌：3.3万余名投资者获判赔14.9亿余元",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303967292764.html",
-        "summary": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968299860.html",
+        "summary": "记者获悉，深圳市中级人民法院今日对中证中小投资者服务中心提起的美尚生态证券虚假陈述责任纠纷特别代表人诉讼案作出一审判决：两名实控人及美尚生态被判向3.3万余名投资者赔偿14.9亿余元，相关董事及高管等、中介机构及责任人员等17名其他被告分别承担一定比例的连带赔偿责任。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-29T22:03:24.000Z",
+        "publishedAt": "2026-12-30T13:20:58.000Z",
         "date": "2026-12-30",
-        "time": "06:03",
+        "time": "21:20",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303967292764.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2576309"
+            "url": "https://finance.eastmoney.com/a/202612303968299860.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 49.8,
+        "sourceCount": 1,
+        "score": 46.9,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 23,
-          "recency": 9.3,
+          "coverage": 0,
+          "engagement": 26.9,
+          "recency": 20,
           "emphasis": 0
         },
-        "category": "海外",
+        "category": "行业",
         "sectors": [],
         "rank": 19,
         "importance": "一般"
       },
       {
-        "id": "topic-83912c1d02088919d26c",
-        "title": "招银国际给予澜起科技A股“买进”的初始评级",
+        "id": "topic-7e01c35b0ff1fc104505",
+        "title": "美股存储板块盘初普涨",
         "source": "东方财富",
         "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968022345.html",
-        "summary": "招银国际给予澜起科技A股“买进”的初始评级，目标价248.86元。",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968405532.html",
+        "summary": "12月30日美股盘初，美股存储板块盘初普涨，美光涨1.00%，闪迪涨2.92%，SK海力士涨1.79%，西部数据涨1.02%，希捷科技涨0.93%。",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:46:20.000Z",
+        "publishedAt": "2026-12-30T14:34:38.000Z",
         "date": "2026-12-30",
-        "time": "16:46",
+        "time": "22:34",
         "relatedSources": [
           {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968022345.html"
+            "url": "https://finance.eastmoney.com/a/202612303968405532.html"
           }
         ],
         "sourceCount": 1,
-        "score": 49.7,
+        "score": 46.8,
         "signals": {
           "coverage": 0,
-          "engagement": 27.1,
-          "recency": 22.6,
+          "engagement": 24.6,
+          "recency": 22.2,
           "emphasis": 0
         },
-        "category": "行业",
+        "category": "海外",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-30T09:58:09.042Z",
-    "collectedAt": "2026-12-30T09:58:09.042Z",
-    "latestPublishedAt": "2026-12-30T09:57:28.000Z",
-    "totalCandidates": 314,
-    "financeCandidates": 185,
+    "asOf": "2026-12-30T17:27:11.159Z",
+    "collectedAt": "2026-12-30T17:27:11.159Z",
+    "latestPublishedAt": "2026-12-30T15:59:20.000Z",
+    "totalCandidates": 403,
+    "financeCandidates": 230,
     "sources": [
       {
         "id": "cls",
@@ -687,9 +667,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
-        "count": 11,
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -698,8 +678,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -709,7 +689,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -719,11 +699,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
-        "count": 1,
-        "message": "提取标题、可用来源摘要及原文链接"
+        "status": "empty",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
+        "count": 0,
+        "message": "暂无带独立标题的可用条目"
       }
     ],
     "ranking": {
@@ -739,7 +719,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-30",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-30T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-30",
@@ -4347,5 +4328,12 @@
       "status": "locked",
       "lockedAt": "2026-12-29T22:23:02.765Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-30T16:00:00.000Z",
+    "completedAt": "2026-12-30T17:27:15.732Z",
+    "newsCollectedAt": "2026-12-30T17:27:11.159Z",
+    "marketCollectedAt": "2026-12-30T09:58:09.084Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

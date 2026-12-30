@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-30",
   "cutoffAt": "2026-12-30T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-30T17:27:15.732Z",
   "createdAt": "2026-12-29T16:37:38.235Z",
-  "updatedAt": "2026-12-30T09:58:17.209Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-30T17:27:15.774Z",
+  "finalizedAt": "2026-12-30T17:27:15.774Z",
+  "status": "final",
   "news": {
     "date": "2026-12-30",
     "cutoffAt": "2026-12-30T16:00:00.000Z",
@@ -33,10 +33,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58,
+        "score": 57.2,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.3,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -68,10 +68,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 51.7,
+        "score": 50.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.2,
+          "engagement": 18.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
@@ -79,6 +79,41 @@
         "category": "海外",
         "sectors": [],
         "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-28efa34d2885c38b43c5",
+        "title": "美国EIA原油库存上周增加496万桶",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2577748",
+        "summary": "财联社12月30日电，EIA数据显示，美国上周原油库存增加496.0万桶，前值增加82.8万桶，市场预估为减少210.0万桶；上周馏分油库存增加438.3万桶，市场预估为增加256.2万桶；上周汽油库存减少46.3万桶，市场预估为增加325.8万桶；上周原油每日进口量减少33.…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-30T15:30:52.000Z",
+        "date": "2026-12-30",
+        "time": "23:30",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2577748"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968443248.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 48.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.7,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 3,
         "importance": "重磅"
       },
       {
@@ -103,10 +138,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.6,
+        "score": 47.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.6,
+          "engagement": 22.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -115,8 +150,8 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-78eec8d3942ada92d3db",
@@ -140,10 +175,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 46.3,
+        "score": 45.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.3,
+          "engagement": 20.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -152,7 +187,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -177,17 +212,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 45.1,
+        "score": 44.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 8.3,
+          "engagement": 7.9,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -212,10 +247,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.4,
+        "score": 43.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 19.4,
+          "engagement": 18.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -224,7 +259,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -249,10 +284,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43.1,
+        "score": 42.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.1,
+          "engagement": 17.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -261,7 +296,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -286,17 +321,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 42.7,
+        "score": 41.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.2,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -321,10 +356,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 41.7,
+        "score": 40.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.7,
+          "engagement": 15.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -333,7 +368,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -361,15 +396,15 @@
         "score": 38.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 1.4,
+          "engagement": 1.3,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
         },
         "category": "海外",
         "sectors": [],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-a1cfef359f0ac97e566f",
@@ -389,17 +424,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 36.9,
+        "score": 36.8,
         "signals": {
           "coverage": 0,
-          "engagement": 24.9,
+          "engagement": 24.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "政策",
         "sectors": [],
-        "rank": 11,
+        "rank": 12,
         "importance": "一般"
       },
       {
@@ -424,10 +459,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 36.2,
+        "score": 35.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.7,
+          "engagement": 15.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -436,7 +471,38 @@
         "sectors": [
           "食品饮料"
         ],
-        "rank": 12,
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-c844501a5d3106eebec9",
+        "title": "洲际交易所将推出宏观经济数据期货 允许投资者直接交易美国非农及通胀数据",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612303968378721.html",
+        "summary": "洲际交易所（ICE）旗下欧洲期货交易所发布公告称，在完成相关监管程序后，将于2027年1月18日正式推出六类宏观经济期货合约，分别挂钩美国CPI月率、核心CPI月率、核心PCE物价指数月率、非农就业人数、失业率以及欧洲剔除烟草的调和CPI月率。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T14:19:22.000Z",
+        "date": "2026-12-30",
+        "time": "22:19",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612303968378721.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 35.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -461,10 +527,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 35.8,
+        "score": 35,
         "signals": {
           "coverage": 17.5,
-          "engagement": 15.3,
+          "engagement": 14.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -474,7 +540,7 @@
           "人工智能",
           "食品饮料"
         ],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -495,17 +561,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 33.9,
+        "score": 33.4,
         "signals": {
           "coverage": 0,
-          "engagement": 21.9,
+          "engagement": 21.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "行业",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -526,10 +592,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31.9,
+        "score": 31.8,
         "signals": {
           "coverage": 0,
-          "engagement": 24.4,
+          "engagement": 24.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -538,7 +604,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -559,10 +625,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31.3,
+        "score": 31.1,
         "signals": {
           "coverage": 0,
-          "engagement": 23.8,
+          "engagement": 23.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -571,7 +637,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -592,10 +658,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31.3,
+        "score": 31.1,
         "signals": {
           "coverage": 0,
-          "engagement": 23.8,
+          "engagement": 23.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -604,7 +670,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -625,79 +691,15 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "政策",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-03379e7a39098f553174",
-        "title": "国务院：做好自由贸易试验区第八批改革试点经验复制推广工作",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968041668.html",
-        "summary": "国务院发布关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T09:03:13.000Z",
-        "date": "2026-12-30",
-        "time": "17:03",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968041668.html"
-          }
-        ],
-        "sourceCount": 1,
         "score": 30.7,
         "signals": {
           "coverage": 0,
-          "engagement": 15.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1c7baf7b7386a77ba2f1",
-        "title": "蔚来李斌：预计2030年新能源汽车渗透率将达90%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968036854.html",
-        "summary": "12月30日，蔚来创始人、董事长李斌预测，到2027年第四季度，国内新能源汽车渗透率及纯电在新能源汽车中的占比均有望突破80%，纯电在整体乘用车市场的渗透率有望接近三分之二；到2030年，这两个比例有望进一步提升至90%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T08:55:22.000Z",
-        "date": "2026-12-30",
-        "time": "16:55",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968036854.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 30.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.6,
+          "engagement": 23.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
         },
-        "category": "行业",
+        "category": "政策",
         "sectors": [
           "新能源"
         ],
@@ -705,11 +707,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-30T09:58:09.042Z",
-    "collectedAt": "2026-12-30T09:58:09.042Z",
-    "latestPublishedAt": "2026-12-30T09:57:28.000Z",
-    "totalCandidates": 314,
-    "financeCandidates": 185,
+    "asOf": "2026-12-30T17:27:11.159Z",
+    "collectedAt": "2026-12-30T17:27:11.159Z",
+    "latestPublishedAt": "2026-12-30T15:59:20.000Z",
+    "totalCandidates": 403,
+    "financeCandidates": 230,
     "sources": [
       {
         "id": "cls",
@@ -717,9 +719,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
-        "count": 11,
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
+        "count": 10,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -728,8 +730,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -739,7 +741,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -749,11 +751,11 @@
         "name": "央视新闻联播",
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
-        "status": "ok",
-        "checkedAt": "2026-12-30T09:58:09.042Z",
-        "lastSuccessAt": "2026-12-30T09:58:09.042Z",
-        "count": 1,
-        "message": "提取标题、可用来源摘要及原文链接"
+        "status": "empty",
+        "checkedAt": "2026-12-30T17:27:11.159Z",
+        "lastSuccessAt": "2026-12-30T17:27:11.159Z",
+        "count": 0,
+        "message": "暂无带独立标题的可用条目"
       }
     ],
     "ranking": {
@@ -767,14 +769,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-30T17:27:15.774Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-29T16:37:34.102Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2026-12-30",
     "collectedAt": "2026-12-30T09:58:09.084Z",
@@ -1448,6 +1450,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "收盘报价与分时、日 K 尚未对齐，继续等待下一轮",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }
