@@ -1,12 +1,48 @@
 {
   "date": "2026-12-31",
   "cutoffAt": "2026-12-31T16:00:00.000Z",
-  "status": "collecting",
+  "status": "archived",
   "firstSavedAt": "2026-12-30T17:27:15.661Z",
-  "lastSavedAt": "2026-12-31T10:42:15.383Z",
-  "sealedAt": null,
+  "lastSavedAt": "2026-12-31T18:12:39.675Z",
+  "sealedAt": "2026-12-31T18:12:35.931Z",
   "news": {
     "items": [
+      {
+        "id": "topic-c722ce7db2354d93f724",
+        "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579000",
+        "summary": "财联社12月31日电，央行网站发文称，本次中国人民银行法修改，系统总结金融改革发展稳定实践经验，深刻把握新时代金融发展规律和中央银行使命任务，主要从以下方面完善中央银行制度： 一是明确中央银行工作总体要求。践行金融工作的政治性、人民性，明确中国人民银行坚持党中央对金融工作的集中…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-31T15:35:12.000Z",
+        "date": "2026-12-31",
+        "time": "23:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579000"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612313969575688.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 70.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 29,
+          "recency": 24.2,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 1,
+        "importance": "重磅"
+      },
       {
         "id": "topic-5cf24f0da2b2609c05f3",
         "title": "国际地缘局势紧张推升供应担忧 布伦特原油期货涨6%",
@@ -29,16 +65,16 @@
           }
         ],
         "sourceCount": 2,
-        "score": 77.2,
+        "score": 68.5,
         "signals": {
           "coverage": 17.5,
           "engagement": 29,
-          "recency": 24.2,
+          "recency": 15.6,
           "emphasis": 6.5
         },
         "category": "行业",
         "sectors": [],
-        "rank": 1,
+        "rank": 2,
         "importance": "重磅"
       },
       {
@@ -63,17 +99,51 @@
           }
         ],
         "sourceCount": 2,
-        "score": 68.3,
+        "score": 58.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 26.8,
-          "recency": 24,
+          "engagement": 25.9,
+          "recency": 15.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [],
-        "rank": 2,
+        "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-4bcca1e1de5c9f107bd0",
+        "title": "美股三大指数集体收跌 热门科技股普跌",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2577815",
+        "summary": "美股三大指数集体收跌，道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%，热门科技股普跌，英伟达、Meta、SpaceX、Arm跌超2%，博通、谷歌、英特尔、超微电脑、苹果跌超1%，Anthropic涨超2%。加密矿企、稀土概念、贵金属跌幅居前，HUT8跌超7%，C…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-30T21:00:39.000Z",
+        "date": "2026-12-31",
+        "time": "05:00",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2577815"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313968508020.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 54.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 25.4,
+          "recency": 5.1,
+          "emphasis": 6.5
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-b0d8f9e6b6d009b0dc96",
@@ -97,19 +167,19 @@
           }
         ],
         "sourceCount": 2,
-        "score": 59.4,
+        "score": 53.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 28.9,
-          "recency": 13,
+          "engagement": 27.9,
+          "recency": 8.4,
           "emphasis": 0
         },
         "category": "行业",
         "sectors": [
           "有色金属"
         ],
-        "rank": 3,
-        "importance": "重磅"
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-c109a8c6df2fa15d932a",
@@ -133,16 +203,136 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.4,
+        "score": 52.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 27.9,
-          "recency": 13,
+          "engagement": 26.9,
+          "recency": 8.4,
           "emphasis": 0
         },
         "category": "政策",
         "sectors": [],
-        "rank": 4,
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-2cfafe9df33c36fdbcd9",
+        "title": "美国白宫经济顾问哈塞特谈网络安全问题时表示正尽可能密切地关注事态发展",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969567368.html",
+        "summary": "美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁时的水平。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T15:17:16.000Z",
+        "date": "2026-12-31",
+        "time": "23:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969567368.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 50.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.8,
+          "recency": 23.6,
+          "emphasis": 0
+        },
+        "category": "宏观",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-6629e18d11e8345f3791",
+        "title": "证监会就金通灵、美尚生态、锦州港证券虚假陈述诉讼案件答记者问",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969409579.html",
+        "summary": "【中国证监会有关部门负责人答记者问】问：2026年12月，南京中院、深圳中院、沈阳中院先后就金通灵、美尚生态、锦州港三个证券虚假陈述责任纠纷特别代表人诉讼案件作出一审宣判。作为证券监管机构，如何评论？答：金通灵、美尚生态、锦州港等上市公司的证券虚假陈述行为，严重扰乱资本市场秩序…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T13:06:23.000Z",
+        "date": "2026-12-31",
+        "time": "21:06",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969409579.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.7,
+          "recency": 19.6,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-2efaf96c1c6892fc9d03",
+        "title": "宇信科技旗下微通新成中标某头部城商行密评密码算法组件服务项目",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969414170.html",
+        "summary": "据宇信科技消息，近日，宇信科技控股子公司北京微通新成网络科技有限公司（简称“微通新成”）成功中标某头部城市商业银行2026年密评密码算法组件服务采购项目。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T13:17:39.000Z",
+        "date": "2026-12-31",
+        "time": "21:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969414170.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 29.1,
+          "recency": 20,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-ff46c61a45b5c39b7a72",
+        "title": "北交所就修订《北京证券交易所证券发行与承销管理细则》等2件业务规则公开征求意见",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612313969460269.html",
+        "summary": "北京证券交易所修订了《北京证券交易所证券发行与承销管理细则》，会同中国证券登记结算有限责任公司修订了《北京证券交易所股票向不特定合格投资者公开发行与承销业务实施细则》，自2026年12月31日起向社会公开征求意见。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T13:56:14.000Z",
+        "date": "2026-12-31",
+        "time": "21:56",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612313969460269.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 49,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.9,
+          "recency": 21.1,
+          "emphasis": 0
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -167,51 +357,263 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58,
+        "score": 48.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.1,
-          "recency": 24.5,
+          "engagement": 15.5,
+          "recency": 15.7,
           "emphasis": 0
         },
         "category": "公司",
         "sectors": [],
-        "rank": 5,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
-        "id": "topic-4bcca1e1de5c9f107bd0",
-        "title": "美股三大指数集体收跌 热门科技股普跌",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2577815",
-        "summary": "美股三大指数集体收跌，道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%，热门科技股普跌，英伟达、Meta、SpaceX、Arm跌超2%，博通、谷歌、英特尔、超微电脑、苹果跌超1%，Anthropic涨超2%。加密矿企、稀土概念、贵金属跌幅居前，HUT8跌超7%，C…",
+        "id": "topic-b767d6f942357b2a9ade",
+        "title": "锦州港特别代表人诉讼案一审落槌：A股3万余名投资者获判赔超0.9亿元 B股投资者获判赔210余万美元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969477334.html",
+        "summary": "记者获悉，沈阳市中级人民法院今日对中证中小投资者服务中心提起的锦州港证券虚假陈述责任纠纷特别代表人诉讼案作出一审判决：公司原董事长徐健、原副董事长兼总经理刘辉及公司，被判向A股3万余名投资者赔偿人民币超0.9亿元，对B股近7000名投资者赔偿210余万美元，其余20名被告按过错…",
         "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T21:00:39.000Z",
+        "publishedAt": "2026-12-31T14:06:42.000Z",
         "date": "2026-12-31",
-        "time": "05:00",
+        "time": "22:06",
         "relatedSources": [
           {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577815"
-          },
-          {
             "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313968508020.html"
+            "url": "https://finance.eastmoney.com/a/202612313969477334.html"
           }
         ],
-        "sourceCount": 2,
-        "score": 57.8,
+        "sourceCount": 1,
+        "score": 48.7,
         "signals": {
-          "coverage": 17.5,
-          "engagement": 25.8,
-          "recency": 8,
-          "emphasis": 6.5
+          "coverage": 0,
+          "engagement": 27.3,
+          "recency": 21.4,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7d29a8e244272a240271",
+        "title": "国际油价涨幅扩大",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969561934.html",
+        "summary": "国际油价涨幅扩大，截至目前，WTI原油期货价格涨6.65%，报81.436美元/桶；布伦特原油期货价格涨6.67%，报89.948美元/桶。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T15:08:55.000Z",
+        "date": "2026-12-31",
+        "time": "23:08",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969561934.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.6,
+          "recency": 23.3,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-2bfc89eae8bb6b071805",
+        "title": "12月31日东方财富财经晚报（附新闻联播）",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969386522.html",
+        "summary": "1、国常会部署“两重”建设有关工作，要深入实施就业优先战略。2、全国人大常委会会议表决通过金融法，明年4月1日起施行。3、沪深交易所完善LOF相关安排，助力基金市场平稳健康发展。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T13:00:21.000Z",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969386522.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 47.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.8,
+          "recency": 19.5,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3baff8f0c141bc20da10",
+        "title": "高端光模块出口飙涨超10000% AI算力硬件全球爆单",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969372881.html",
+        "summary": "2026年，我国AI相关算力硬件产品，成为拉动外贸增长的新动能。在四川，AI算力核心零部件企业聚焦集成电路研发制造；在广东，用于算力服务器散热的液冷产品加紧生产发往海外；在武汉，光模块生产线24小时不停机，龙头企业800G以上高端光模块出口同比增长超过100倍。采购端也在发生变…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T11:58:00.000Z",
+        "date": "2026-12-31",
+        "time": "19:58",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969372881.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.8,
+          "recency": 17.9,
+          "emphasis": 0
         },
         "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-aa230bf426bb1cefb179",
+        "title": "金蝶最高400万年薪招产品安全总经理 应对AI时代安全问题",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969369725.html",
+        "summary": "近期，国内50余家第三方支付机构的银企直连业务端口及相关结算账户，遭到黑客借助AI工具入侵。涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。12月31日，财闻在招聘平台看到，金蝶软件在当日发布一个名为产品安全部总经理的职位…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T11:51:13.000Z",
+        "date": "2026-12-31",
+        "time": "19:51",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969369725.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 46.2,
+        "signals": {
+          "coverage": 0,
+          "engagement": 28.5,
+          "recency": 17.7,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-df0d5d39b879563b2e1d",
+        "title": "慧博云通：深交所中止审核公司发行股份购买资产事项",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969393924.html",
+        "summary": "慧博云通(301316.SZ)公告称，公司拟通过发行股份方式向乐山高新投资发展(集团)有限公司等57名交易对方购买其合计持有的宝德计算机系统股份有限公司65.47%股份，并向实际控制人余浩发行股份募集配套资金。公司于2026年12月31日收到深交所通知，因本次交易申请文件中记载…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T12:28:02.000Z",
+        "date": "2026-12-31",
+        "time": "20:28",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969393924.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 27.3,
+          "recency": 18.6,
+          "emphasis": 0
+        },
+        "category": "公司",
         "sectors": [],
-        "rank": 6,
-        "importance": "关注"
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ee8e143ce2123986916e",
+        "title": "山鹰国际：收到上交所终止上市事先告知书",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969558769.html",
+        "summary": "山鹰国际(600567.SH)公告称，公司于2026年12月31日收到上海证券交易所上市公司管理一部下发的《关于山鹰国际控股股份公司的终止上市事先告知书》。截至2026年12月31日，公司股票已连续20个交易日的每日股票收盘价均低于1元，触及终止上市情形，上交所将根据相关规定对…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T15:02:44.000Z",
+        "date": "2026-12-31",
+        "time": "23:02",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969558769.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 45,
+        "signals": {
+          "coverage": 0,
+          "engagement": 21.9,
+          "recency": 23.1,
+          "emphasis": 0
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-21a44b0e10fdd950fc53",
+        "title": "北京中科信半导体股份有限公司科创板IPO获受理",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202612313969386836.html",
+        "summary": "北京中科信半导体股份有限公司科创板IPO获受理，公司拟融资金额30亿元。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T12:17:24.000Z",
+        "date": "2026-12-31",
+        "time": "20:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202612313969386836.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 44.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 26.4,
+          "recency": 18.4,
+          "emphasis": 0
+        },
+        "category": "公司",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 19,
+        "importance": "一般"
       },
       {
         "id": "topic-551340354915fe66c877",
@@ -235,422 +637,24 @@
           }
         ],
         "sourceCount": 2,
-        "score": 53.9,
+        "score": 44.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 11.8,
-          "recency": 24.7,
+          "engagement": 11.4,
+          "recency": 15.9,
           "emphasis": 0
         },
         "category": "行业",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-925e3995235d8295745f",
-        "title": "长存控股IPO审核状态变更为“中止” 财务资料已过有效期需补充提交",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969297020.html",
-        "summary": "12月31日消息，上交所长江存储控股股份有限公司首次公开发行股票并在科创板上市IPO审核状态变更为中止。长江存储控股股份有限公司因发行上市申请文件中记载的财务资料已过有效期，需要补充提交。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T10:03:37.000Z",
-        "date": "2026-12-31",
-        "time": "18:03",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969297020.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 53,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.3,
-          "recency": 23.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-1099a85fefc69371a16a",
-        "title": "*ST闻泰：公司与安世荷兰方谈判无实质进展",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969305065.html",
-        "summary": "*ST闻泰(600745.SH)公告称，公司因2025年度财务会计报告及内部控制均被出具无法表示意见的审计报告，自2026年5月6日起被实施退市风险警示并叠加其他风险警示。截至公告日，公司与安世荷兰方谈判无实质进展，无法表示意见所涉事项尚未消除。若2026年度财务报告被出具保留…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T10:13:24.000Z",
-        "date": "2026-12-31",
-        "time": "18:13",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969305065.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.8,
-          "recency": 24,
-          "emphasis": 0
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 9,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-065f8906feb735a20576",
-        "title": "财政部：1-11月国有企业利润总额38346亿元 同比增长1.4%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969259292.html",
-        "summary": "1-11月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.3%，利润总额同比增长1.4%。1-11月，国有企业应交税费55609.8亿元，同比增长4.3%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:30:35.000Z",
-        "date": "2026-12-31",
-        "time": "17:30",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969259292.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.7,
-          "recency": 22.6,
-          "emphasis": 0
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 10,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-918c787d32de627cba8b",
-        "title": "2026收官！A股先扬后抑 全年40只股翻倍",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969222119.html",
-        "summary": "【十张图看懂2026年A股：科创板市值占比创新高 2027年机会在哪？】2026年A股先扬后抑，科创市值占比12.4%，创历史新高。各大机构对2027年的展望，整体积极乐观，风格偏大盘、价值、红利。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T08:45:16.000Z",
-        "date": "2026-12-31",
-        "time": "16:45",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969222119.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 51.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 29.8,
-          "recency": 21.3,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 11,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-1057b52a782251526992",
-        "title": "亿纬锂能：预计2026年净利润同比增长46.00%-56.00% Q4净利润预计环比下降37%-58%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969262774.html",
-        "summary": "亿纬锂能(300014.SZ)公告称，预计2026年归属于上市公司股东的净利润为60.36亿元-64.50亿元，同比增长46.00%-56.00%。业绩变动主要系公司坚持产品迭代、服务升级与流程优化，把握市场增长机遇，销售收入预计超1000亿元；多元业务矩阵和全球制造网络成型，…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:30:49.000Z",
-        "date": "2026-12-31",
-        "time": "17:30",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969262774.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.1,
-          "recency": 22.6,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-65383717137662da4fdc",
-        "title": "中际旭创12月31日耗资约3亿元回购82.29万股A股",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969228190.html",
-        "summary": "12月31日，中际旭创(03308.HK)公布，2026年12月31日耗资约3亿元回购82.29万股A股股份。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T08:54:07.000Z",
-        "date": "2026-12-31",
-        "time": "16:54",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969228190.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 50.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.8,
-          "recency": 21.5,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 13,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-fdbe0347e9b01782246a",
-        "title": "3天2板奇安信：股票交易异常波动 不存在应披露而未披露重大事项",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969281982.html",
-        "summary": "奇安信(688561.SH)公告称，公司关注到近期AI相关网络安全问题受到广泛关注，但截至目前AI安全相关产品收入占营收比例较小，未来新增订单规模尚存在不确定性。公司股价短期上涨幅度较大，存在回调风险，敬请投资者注意二级市场交易风险，理性决策，审慎投资。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:44:55.000Z",
-        "date": "2026-12-31",
-        "time": "17:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969281982.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.4,
-        "signals": {
-          "coverage": 0,
-          "engagement": 26.3,
-          "recency": 23.1,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 14,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-f750e9d204ad27293dd3",
-        "title": "山鹰国际：连续20个交易日收盘价低于1元触及交易类强制退市 1月4日起停牌",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969221756.html",
-        "summary": "山鹰国际(600567.SH)公告称，截至2026年12月31日，公司股票收盘价0.34元，已连续20个交易日每日收盘价均低于1元，触及交易类强制退市情形，公司股票可能被上交所终止上市交易。根据《股票上市规则》，公司股票自2027年1月4日开市起停牌，上交所将在公司触及交易类强…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T08:43:36.000Z",
-        "date": "2026-12-31",
-        "time": "16:43",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969221756.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 28.1,
-          "recency": 21.2,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-3818bbca9b54bc50214b",
-        "title": "美股光通信股盘前普跌",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969228512.html",
-        "summary": "Lumentum跌1.29%，康宁跌0.79%，Coherent跌1.04%，应用光电跌1.99%，博通跌1.12%，迈威尔科技跌1.50%。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:02:46.000Z",
-        "date": "2026-12-31",
-        "time": "17:02",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969228512.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 49.1,
-        "signals": {
-          "coverage": 0,
-          "engagement": 27.3,
-          "recency": 21.8,
-          "emphasis": 0
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 16,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-44f4b03c8561b5ae739f",
-        "title": "材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313968496764.html",
-        "summary": "随着功能材料被写入工业和信息化部等九部门印发的《国家人形机器人产业标准体系建设指南（2026版）》（以下简称《指南》），以碳纤维、PEEK（聚醚醚酮）、镁合金等为代表的轻量化材料，正从产业链的隐形配角变成决定人形机器人续航、负载与安全冗余的关键一环。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T22:20:19.000Z",
-        "date": "2026-12-31",
-        "time": "06:20",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313968496764.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577830"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 48.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 22.2,
-          "recency": 8.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-8e0014e2a0c377f2b260",
-        "title": "栖霞建设：股票收盘价首次低于1元 存在可能被终止上市风险",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969268134.html",
-        "summary": "栖霞建设(600533.SH)公告称，公司股票2026年12月31日收盘价为0.96元/股，首次低于1元。根据上交所股票上市规则，如公司股票连续20个交易日的每日收盘价均低于1元，将触及交易类强制退市情形，公司股票存在可能因股价低于1元而终止上市的风险。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:32:25.000Z",
-        "date": "2026-12-31",
-        "time": "17:32",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969268134.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 25.1,
-          "recency": 22.7,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-86ded597f65aa67d3af0",
-        "title": "东南亚六大股市2026年表现分化 泰股一枝独秀 印尼股市重挫四成",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2578739",
-        "summary": "财联社12月31日电，东南亚六大主要股市2026年全年表现明显分化。泰国SET指数全年累计上涨18.06%，在六个市场中表现最佳；富时新加坡海峡时报指数上涨4.3%。下跌市场中，马来西亚KLCI指数全年累计下跌4.7%，菲律宾主要股指下跌5.4%，越南VN指数下跌11.46%，…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-31T10:11:08.000Z",
-        "date": "2026-12-31",
-        "time": "18:11",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2578739"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 47.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.6,
-          "recency": 23.9,
-          "emphasis": 0
-        },
-        "category": "行业",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-4b58bd1783316991eaec",
-        "title": "周四你需要知道的隔夜全球要闻：美联储会议纪要显示所有与会者均支持加息；美股三大指数集体收跌；欧洲股市连涨九日 有望连续第四年上涨",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2577824",
-        "summary": "1、美联储会议纪要显示，所有与会者均支持在12月会议上提高利率，几乎所有与会者都认为进一步加息是恰当的。2、俄罗斯总统助理乌沙科夫表示，俄罗斯总统普京与美国总统特朗普商定于明年1月在阿联酋阿布扎比举行新一轮乌克兰问题谈判。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T22:05:26.000Z",
-        "date": "2026-12-31",
-        "time": "06:05",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2577824"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313968523266.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 46.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 13.9,
-          "recency": 8.8,
-          "emphasis": 6.5
-        },
-        "category": "海外",
         "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-31T10:42:00.405Z",
-    "collectedAt": "2026-12-31T10:42:00.405Z",
-    "latestPublishedAt": "2026-12-31T10:41:13.000Z",
-    "totalCandidates": 341,
-    "financeCandidates": 206,
+    "asOf": "2026-12-31T18:12:35.939Z",
+    "collectedAt": "2026-12-31T18:12:35.939Z",
+    "latestPublishedAt": "2026-12-31T15:48:18.000Z",
+    "totalCandidates": 428,
+    "financeCandidates": 263,
     "sources": [
       {
         "id": "cls",
@@ -658,9 +662,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
-        "count": 20,
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -669,8 +673,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -680,7 +684,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -691,8 +695,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -710,7 +714,8 @@
     "mode": "aggregate",
     "demo": false,
     "date": "2026-12-31",
-    "intervalSeconds": 300
+    "intervalSeconds": 300,
+    "cutoffAt": "2026-12-31T16:00:00.000Z"
   },
   "snapshot": {
     "date": "2026-12-31",
@@ -4317,5 +4322,12 @@
       "status": "locked",
       "lockedAt": "2026-12-30T22:52:05.289Z"
     }
+  },
+  "dayEnd": {
+    "cutoffAt": "2026-12-31T16:00:00.000Z",
+    "completedAt": "2026-12-31T18:12:39.675Z",
+    "newsCollectedAt": "2026-12-31T18:12:35.939Z",
+    "marketCollectedAt": "2026-12-31T10:42:00.451Z",
+    "note": "统计区间截至北京时间当日24:00；跨日补采只纳入截止前发布的标题，行情保留各市场最后实际报价时间。"
   }
 }

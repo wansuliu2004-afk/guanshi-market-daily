@@ -2,11 +2,11 @@
   "version": 4,
   "date": "2026-12-31",
   "cutoffAt": "2026-12-31T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2026-12-31T18:12:39.675Z",
   "createdAt": "2026-12-30T17:27:15.774Z",
-  "updatedAt": "2026-12-31T10:42:16.452Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2026-12-31T18:12:39.731Z",
+  "finalizedAt": "2026-12-31T18:12:39.731Z",
+  "status": "final",
   "news": {
     "date": "2026-12-31",
     "cutoffAt": "2026-12-31T16:00:00.000Z",
@@ -36,7 +36,7 @@
         "score": 65.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.2,
+          "engagement": 24.1,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
@@ -68,10 +68,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 60.4,
+        "score": 60,
         "signals": {
           "coverage": 17.5,
-          "engagement": 11.6,
+          "engagement": 11.2,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -103,10 +103,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 58.2,
+        "score": 57.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 21.5,
+          "engagement": 21.2,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
@@ -115,6 +115,43 @@
         "sectors": [],
         "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-c722ce7db2354d93f724",
+        "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579000",
+        "summary": "财联社12月31日电，央行网站发文称，本次中国人民银行法修改，系统总结金融改革发展稳定实践经验，深刻把握新时代金融发展规律和中央银行使命任务，主要从以下方面完善中央银行制度： 一是明确中央银行工作总体要求。践行金融工作的政治性、人民性，明确中国人民银行坚持党中央对金融工作的集中…",
+        "summarySource": "财联社",
+        "publishedAt": "2026-12-31T15:35:12.000Z",
+        "date": "2026-12-31",
+        "time": "23:35",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579000"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202612313969575688.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 56.6,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 4,
+        "importance": "关注"
       },
       {
         "id": "topic-c109a8c6df2fa15d932a",
@@ -138,17 +175,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 55.7,
+        "score": 54.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
+          "engagement": 22.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "政策",
         "sectors": [],
-        "rank": 4,
+        "rank": 5,
         "importance": "关注"
       },
       {
@@ -169,10 +206,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 49.1,
+        "score": 48.5,
         "signals": {
           "coverage": 0,
-          "engagement": 17.9,
+          "engagement": 17.2,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 15
@@ -181,7 +218,7 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 5,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -206,10 +243,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 44.6,
+        "score": 43.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 24.1,
+          "engagement": 23.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -218,7 +255,7 @@
         "sectors": [
           "有色金属"
         ],
-        "rank": 6,
+        "rank": 7,
         "importance": "关注"
       },
       {
@@ -243,17 +280,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 42.8,
+        "score": 42.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 22.3,
+          "engagement": 21.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 7,
+        "rank": 8,
         "importance": "关注"
       },
       {
@@ -274,17 +311,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 40.7,
+        "score": 39.9,
         "signals": {
           "coverage": 0,
-          "engagement": 21.4,
+          "engagement": 20.7,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 8,
+        "rank": 9,
         "importance": "关注"
       },
       {
@@ -309,18 +346,49 @@
           }
         ],
         "sourceCount": 2,
-        "score": 40.2,
+        "score": 39.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 10.7,
+          "engagement": 10.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "政策",
         "sectors": [],
-        "rank": 9,
+        "rank": 10,
         "importance": "关注"
+      },
+      {
+        "id": "topic-6629e18d11e8345f3791",
+        "title": "证监会就金通灵、美尚生态、锦州港证券虚假陈述诉讼案件答记者问",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969409579.html",
+        "summary": "【中国证监会有关部门负责人答记者问】问：2026年12月，南京中院、深圳中院、沈阳中院先后就金通灵、美尚生态、锦州港三个证券虚假陈述责任纠纷特别代表人诉讼案件作出一审宣判。作为证券监管机构，如何评论？答：金通灵、美尚生态、锦州港等上市公司的证券虚假陈述行为，严重扰乱资本市场秩序…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T13:06:23.000Z",
+        "date": "2026-12-31",
+        "time": "21:06",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969409579.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-74ceba4b45b77527a0a2",
@@ -352,8 +420,8 @@
         "sectors": [
           "银行"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-1741be789a040bbbf961",
@@ -373,17 +441,48 @@
           }
         ],
         "sourceCount": 1,
-        "score": 39.3,
+        "score": 39.4,
         "signals": {
           "coverage": 0,
-          "engagement": 24.3,
+          "engagement": 24.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
-        "rank": 11,
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-40c03ab31a82f3e46fd9",
+        "title": "白宫：特朗普计划于2028年1月1日起将精炼铜关税提高至30%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969017546.html",
+        "publishedAt": "2026-12-31T02:45:15.000Z",
+        "date": "2026-12-31",
+        "time": "10:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969017546.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "行业",
+        "sectors": [
+          "有色金属"
+        ],
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -408,48 +507,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 39,
+        "score": 38.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 18.5,
+          "engagement": 17.6,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-40c03ab31a82f3e46fd9",
-        "title": "白宫：特朗普计划于2028年1月1日起将精炼铜关税提高至30%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612313969017546.html",
-        "publishedAt": "2026-12-31T02:45:15.000Z",
-        "date": "2026-12-31",
-        "time": "10:45",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969017546.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 38.5,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.5,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "行业",
-        "sectors": [
-          "有色金属"
-        ],
-        "rank": 13,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -474,17 +542,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.9,
+        "score": 37.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 5.4,
+          "engagement": 5.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
-        "rank": 14,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -509,10 +577,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.5,
+        "score": 37.1,
         "signals": {
           "coverage": 17.5,
-          "engagement": 12.5,
+          "engagement": 12.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -521,7 +589,40 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 15,
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-3baff8f0c141bc20da10",
+        "title": "高端光模块出口飙涨超10000% AI算力硬件全球爆单",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612313969372881.html",
+        "summary": "2026年，我国AI相关算力硬件产品，成为拉动外贸增长的新动能。在四川，AI算力核心零部件企业聚焦集成电路研发制造；在广东，用于算力服务器散热的液冷产品加紧生产发往海外；在武汉，光模块生产线24小时不停机，龙头企业800G以上高端光模块出口同比增长超过100倍。采购端也在发生变…",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T11:58:00.000Z",
+        "date": "2026-12-31",
+        "time": "19:58",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202612313969372881.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 36,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -546,10 +647,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 37.2,
+        "score": 35.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.7,
+          "engagement": 15.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -558,7 +659,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 16,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -579,110 +680,13 @@
           }
         ],
         "sourceCount": 1,
-        "score": 35.9,
+        "score": 35.8,
         "signals": {
           "coverage": 0,
-          "engagement": 23.9,
+          "engagement": 23.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
-        },
-        "category": "政策",
-        "sectors": [],
-        "rank": 17,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-544b425cb79ffae7d2fc",
-        "title": "大唐电信：筹划向控股股东转让控股子公司大唐联诚不超44%股权 预计构成重大资产重组",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2578761",
-        "summary": "财联社12月31日电，大唐电信(600198.SH)公告称，公司正在筹划向控股股东中国信科集团或其指定的下属企业转让所持控股子公司大唐联诚信息系统技术有限公司不超过44%股权，交易对方以现金方式支付交易对价。本次交易前，公司持有大唐联诚95.001%股权；交易完成后，大唐联诚仍…",
-        "summarySource": "财联社",
-        "publishedAt": "2026-12-31T10:26:56.000Z",
-        "date": "2026-12-31",
-        "time": "18:26",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2578761"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612313969313926.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 33.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 13.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "公司",
-        "sectors": [],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-423c15d95c6ce9966ba3",
-        "title": "SpaceX早期投资人：2027年太空经济十大预测",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202612303968368833.html",
-        "summary": "据SpaceCapital统计，2026年全球太空经济领域的私人投资首次突破1000亿美元，远超2025年创下的607亿美元的历史纪录。今年还有超过50家太空企业跻身独角兽行列，数量同样创下历史新高。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-30T22:10:47.000Z",
-        "date": "2026-12-31",
-        "time": "06:10",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202612303968368833.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 31.9,
-        "signals": {
-          "coverage": 0,
-          "engagement": 19.9,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "宏观",
-        "sectors": [],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-809d344b7b37517e29f5",
-        "title": "本周央行公开市场开展了15640亿元逆回购操作",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202612313969232760.html",
-        "summary": "数据显示，本周央行公开市场开展了15640亿元逆回购操作（其中13640亿元隔夜、2000亿元7天期），因本周有7885亿元逆回购到期（其中3885亿元隔夜、4000亿元14天期），本周实现净投放7755亿元。央行公开市场下周一有9935亿元隔夜逆回购到期，下周二有2000亿元…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T09:06:15.000Z",
-        "date": "2026-12-31",
-        "time": "17:06",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202612313969232760.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 31.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 16.7,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
         },
         "category": "政策",
         "sectors": [],
@@ -690,11 +694,11 @@
         "importance": "一般"
       }
     ],
-    "asOf": "2026-12-31T10:42:00.405Z",
-    "collectedAt": "2026-12-31T10:42:00.405Z",
-    "latestPublishedAt": "2026-12-31T10:41:13.000Z",
-    "totalCandidates": 341,
-    "financeCandidates": 206,
+    "asOf": "2026-12-31T18:12:35.939Z",
+    "collectedAt": "2026-12-31T18:12:35.939Z",
+    "latestPublishedAt": "2026-12-31T15:48:18.000Z",
+    "totalCandidates": 428,
+    "financeCandidates": 263,
     "sources": [
       {
         "id": "cls",
@@ -702,9 +706,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
-        "count": 20,
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
+        "count": 11,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -713,8 +717,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -724,7 +728,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -735,8 +739,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2026-12-31T10:42:00.405Z",
-        "lastSuccessAt": "2026-12-31T10:42:00.405Z",
+        "checkedAt": "2026-12-31T18:12:35.939Z",
+        "lastSuccessAt": "2026-12-31T18:12:35.939Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -752,8 +756,8 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2026-12-31T18:12:39.731Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-30T17:27:12.350Z"
