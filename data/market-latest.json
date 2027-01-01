@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "demo": false,
   "status": "awaiting-data",
   "version": "live",
   "previousClose": 3583.57,
   "asOf": "2026-12-31T08:14:27.000Z",
-  "collectedAt": "2027-01-01T12:14:10.761Z",
+  "collectedAt": "2027-01-02T07:26:38.040Z",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -132,7 +132,7 @@
       "rawValue": 7265.61,
       "previousClose": 7331.44,
       "change": -0.9,
-      "time": "05:30:26",
+      "time": "01-01 05:30:26",
       "asOf": "2026-12-31T21:30:26.000Z",
       "sourceLocalTime": "2026-12-31 16:30:26",
       "exchangeTimezone": "America/New_York",
@@ -158,7 +158,7 @@
       "rawValue": 24493.17,
       "previousClose": 24729.82,
       "change": -0.96,
-      "time": "06:15:59",
+      "time": "01-01 06:15:59",
       "asOf": "2026-12-31T22:15:59.000Z",
       "sourceLocalTime": "2026-12-31 17:15:59",
       "exchangeTimezone": "America/New_York",
@@ -276,9 +276,9 @@
       "rawValue": 777.25,
       "previousClose": 758.82,
       "change": 2.43,
-      "time": "12-31 15:33:11",
-      "asOf": "2026-12-31T07:33:11.000Z",
-      "sourceLocalTime": "20261231153311",
+      "time": "12-31 15:33:32",
+      "asOf": "2026-12-31T07:33:32.000Z",
+      "sourceLocalTime": "20261231153332",
       "exchangeTimezone": "Asia/Shanghai",
       "source": "腾讯财经",
       "status": "quoted",
@@ -322,7 +322,7 @@
       "rawValue": 49520.78,
       "previousClose": 49962.51,
       "change": -0.88,
-      "time": "05:30:41",
+      "time": "01-01 05:30:41",
       "asOf": "2026-12-31T21:30:41.000Z",
       "sourceLocalTime": "2026-12-31 16:30:41",
       "exchangeTimezone": "America/New_York",
@@ -419,16 +419,16 @@
       "name": "美元 / 离岸人民币",
       "code": "USD / CNH",
       "category": "商品汇率",
-      "value": "6.6680",
+      "value": "6.6681",
       "change": 0,
-      "time": "20:13:01",
-      "asOf": "2027-01-01T12:13:01.000Z",
+      "time": "05:58:59",
+      "asOf": "2027-01-01T21:58:59.000Z",
       "source": "东方财富",
       "status": "quoted",
       "trend": [],
-      "quoteDate": "2027-01-01",
+      "quoteDate": "2027-01-02",
       "reference": false,
-      "quoteLabel": "报价 · 2027-01-01",
+      "quoteLabel": "报价 · 2027-01-02",
       "group": "汇率",
       "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
     },
@@ -904,37 +904,37 @@
       "id": "quotes",
       "name": "腾讯财经",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "trends",
       "name": "腾讯财经分钟线",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "extra",
       "name": "东方财富跨市场",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "intraday",
       "name": "东方财富分时",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "candles",
       "name": "东方财富日 K",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "sectors",
       "name": "东方财富板块",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "up",
@@ -961,14 +961,14 @@
       "id": "bond",
       "name": "东方财富国债收益率",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T12:14:10.761Z"
+      "lastSuccessAt": "2027-01-02T07:26:38.040Z"
     },
     {
       "id": "breadth",
       "name": "东方财富全 A 股情绪",
       "status": "error",
       "lastSuccessAt": null,
-      "message": "HTTP 502"
+      "message": "有效当日报价不足，未计算情绪指标"
     }
   ],
   "limitThemes": [],
@@ -987,7 +987,7 @@
   },
   "recap": {
     "regime": "等待当日行情",
-    "summary": "今日 A 股行情尚未取得",
+    "summary": "周末 · 暂无当日交易数据",
     "turnover": "—",
     "turnoverDelta": "",
     "mainline": null,
@@ -996,8 +996,8 @@
     "paragraphs": [
       {
         "title": "今日盘面",
-        "brief": "今日 A 股行情尚未取得。仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-01 行情。",
-        "full": "今日 A 股行情尚未取得。仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-01 行情。"
+        "brief": "周末 · 暂无当日交易数据。仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-02 行情。",
+        "full": "周末 · 暂无当日交易数据。仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-02 行情。"
       },
       {
         "title": "板块观察",
@@ -1012,11 +1012,11 @@
     ]
   },
   "marketContext": {
-    "phase": "awaiting-data",
-    "label": "今日 A 股行情尚未取得",
+    "phase": "non-trading",
+    "label": "周末 · 暂无当日交易数据",
     "hasTodayQuote": false,
     "quoteDate": "2026-12-31",
-    "message": "仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-01 行情。"
+    "message": "仅有 2026-12-31 报价，属于上一交易日参考，不代表 2027-01-02 行情。"
   },
   "sourceLinks": {
     "price": {

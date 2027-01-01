@@ -1,0 +1,1273 @@
+{
+  "version": 4,
+  "date": "2027-01-02",
+  "cutoffAt": "2027-01-02T16:00:00.000Z",
+  "dayEndCompletedAt": null,
+  "createdAt": "2027-01-01T19:53:16.545Z",
+  "updatedAt": "2027-01-02T07:26:54.176Z",
+  "finalizedAt": null,
+  "status": "developing",
+  "news": {
+    "date": "2027-01-02",
+    "cutoffAt": "2027-01-02T16:00:00.000Z",
+    "items": [
+      {
+        "id": "topic-9cd5445312e258e6fe80",
+        "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579287",
+        "summary": "财联社1月2日电，马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指令，协调人形机器人…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T16:55:20.000Z",
+        "date": "2027-01-02",
+        "time": "00:55",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579287"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969901979.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 41.9,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 21.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-dba7e0c797d85ffa3d10",
+        "title": "奇瑞集团2026年全年销售汽车3023728辆 同比增长7.7%",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579473",
+        "summary": "财联社1月2日电，奇瑞集团公布2026年度销量：集团全年销售汽车3,023,728辆，同比增长7.7%。其中，出口汽车2,109,728辆，同比增长56.9%；新能源汽车销量1,254,724辆，同比增长38.8%。截至2026年底，奇瑞集团全球累计汽车用户突破2155万，其中…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-02T06:42:22.000Z",
+        "date": "2027-01-02",
+        "time": "14:42",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579473"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969967936.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 40.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 20,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 2,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-fac0f914a53f36188bfe",
+        "title": "股市“吹哨人”突然发声！预计2027年AI芯片融资将暴增135% 美联储加息三次",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202701013969892853.html",
+        "summary": "【股市“吹哨人”突然发声！】国际大行，最新判断来了！被市场称作股市“吹哨人”的投行巨头摩根士丹利近日就美联储2027年加息路径以及2027年全球AI领域芯片融资发表了最新的判断。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-01T16:10:00.000Z",
+        "date": "2027-01-02",
+        "time": "00:10",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202701013969892853.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 39.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 24.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体",
+          "人工智能"
+        ],
+        "rank": 3,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-85b65afcd8e7b72becba",
+        "title": "伊朗证券交易所今日照常开市 证券交易监管机构呼吁维护市场秩序",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202701023969959291.html",
+        "summary": "伊朗证券交易组织称，鉴于银行值班网点正常运营，今日伊朗各证券交易所将按照日常安排正常开展交易。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T04:35:18.000Z",
+        "date": "2027-01-02",
+        "time": "12:35",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202701023969959291.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 32.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 20.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "政策",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-3401447c6276de207c20",
+        "title": "突发！原油暗盘直线拉升！特朗普下令对伊朗发动新一轮大规模空袭 伊朗多地传出爆炸声",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969916979.html",
+        "summary": "央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-01T23:11:28.000Z",
+        "date": "2027-01-02",
+        "time": "07:11",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969916979.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 29.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 5,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-060529b81bd82533a2d5",
+        "title": "江苏省：2027年对个人消费者报废个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价12%给予补助 每辆补助不超过2万元",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969954617.html",
+        "summary": "支持乘用车新能源替代。对个人消费者报废个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价12%给予补助，每辆补助不超过2万元；对个人消费者置换个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价8%给予补助，每辆补助不超过1.5万元；对个人消费者新购新能源…",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T03:53:02.000Z",
+        "date": "2027-01-02",
+        "time": "11:53",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969954617.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 26.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 14.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [
+          "新能源",
+          "食品饮料"
+        ],
+        "rank": 6,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-681ebf6d3cc6a31d3d9d",
+        "title": "古巴军方官员：遭美军空袭企业所产装备仅用于防御",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579293",
+        "summary": "财联社1月2日电，古巴军方官员1月1日说，遭美军轰炸的格拉玛军工企业生产的军用装备仅用于防御性目的。古巴军方官员、格拉玛军工企业总经理拉萨罗·埃尔南德斯·戈麦斯当天在位于古巴首都哈瓦那的企业受袭现场说，据统计，在2026年12月28日凌晨美军对古巴发动的军事打击中，有16枚炸弹…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T18:55:32.000Z",
+        "date": "2027-01-02",
+        "time": "02:55",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579293"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969902780.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 25.5,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-aa9ff011faf627e2880a",
+        "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969944248.html",
+        "summary": "市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T02:32:09.000Z",
+        "date": "2027-01-02",
+        "time": "10:32",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969944248.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 25.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.3,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-7a5193e9f7842c41cec4",
+        "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969948030.html",
+        "summary": "国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T02:55:45.000Z",
+        "date": "2027-01-02",
+        "time": "10:55",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969948030.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 23.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 16.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-03be53dcf5caac297704",
+        "title": "国模算力收紧 先卡了老年大学的脖子",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969946158.html",
+        "summary": "国产模型免费算力收紧后，徐豫鄂感觉自己的老年大学AI（人工智能）班快要办不下去了。2025年，国产AI大模型有大量免费使用额度，徐豫鄂可以充分利用这些额度，教老人们用AI生成图片、视频。但现在，免费额度越来越少，等待回复的时间也越来越长。一堂课，只能展示两到三个视频。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T02:50:06.000Z",
+        "date": "2027-01-02",
+        "time": "10:50",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969946158.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 22.7,
+        "signals": {
+          "coverage": 0,
+          "engagement": 15.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 10,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-5e7cb90522e9ad2f1fb6",
+        "title": "始祖鸟羊年限定冲锋衣多店售罄：原价8200元被炒至1万6 年消费6000元才能抢",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969932564.html",
+        "summary": "新年第一天，始祖鸟生肖限定冲锋衣便遭到抢购。1月1日，始祖鸟羊年限定冲锋衣正式发售，单件售价8200元。今年，始祖鸟将生肖限定款重新定在了旗下旗舰产品Alpha SV上，衣身内外藏有三只山羊图案，寓意“三羊开泰”。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T04:00:30.000Z",
+        "date": "2027-01-02",
+        "time": "12:00",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969932564.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 22.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 19.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "食品饮料"
+        ],
+        "rank": 11,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-0f3f648bfb66b618816f",
+        "title": "融资热、产业冷 固态电池“2027年量产”恐难兑现",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969946263.html",
+        "summary": "基于业界对固态电池的期待，相关企业在资本市场上受到追捧。除卫蓝新能源获得融资外，清陶能源、辉能科技、太蓝新能源等在2026年均保持融资活跃度，前两者估值均达到近300亿元。然而产业端，固态电池领域至今仍没有真正可交付的全固态产品，主流产品仍停留在混合固液电池阶段。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T02:47:40.000Z",
+        "date": "2027-01-02",
+        "time": "10:47",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969946263.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 20.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 12,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-e417e21598a502ab04e8",
+        "title": "德黑兰证券交易所综合指数开盘下跌52.5万点 回落至1127.4万点",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://stock.eastmoney.com/a/202701023969964027.html",
+        "summary": "德黑兰证券交易所综合指数开盘下跌52.5万点，回落至1127.4万点。等权重指数下跌14.4万点，触及350万点通道底部。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T05:46:46.000Z",
+        "date": "2027-01-02",
+        "time": "13:46",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://stock.eastmoney.com/a/202701023969964027.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 20.9,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17.9,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 13,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-4e4fd8e5774273f02c5f",
+        "title": "莫德纳涨764%领衔2026年美股十大牛股！2027年华尔街和科技圈十大预测出炉",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969956196.html",
+        "summary": "2026年，美股告别了过去几年一路高歌猛进的行情。尽管标普500、纳指和道指连续第四年上涨，但全年涨幅均创下2022年以来新低。莫德纳凭借癌症疫苗研发进展大涨764.7%，成为年度涨幅冠军；AI服务器、存储和网络安全企业则占据十大牛股中的七席。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T04:20:47.000Z",
+        "date": "2027-01-02",
+        "time": "12:20",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969956196.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 20,
+        "signals": {
+          "coverage": 0,
+          "engagement": 17,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 14,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-215523560b0ade86077c",
+        "title": "韩国2026年出口额突破万亿美元 创历史新高：半导体同比猛增208%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969948531.html",
+        "summary": "韩国产业通商资源部1月1日发布的数据显示，2026年全年韩国出口额同比增长68.2%，达到1.19万亿美元，创下历史新高，较2025年7093亿美元的前期纪录多出4838亿美元。报道称，半导体是本轮出口冲高的核心动力。2026年韩国半导体出口额5342亿美元，较上年1734亿美…",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T03:10:28.000Z",
+        "date": "2027-01-02",
+        "time": "11:10",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969948531.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 19.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 7.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "海外",
+        "sectors": [
+          "半导体"
+        ],
+        "rank": 15,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-2aef65c732e5e52a640c",
+        "title": "英国海上贸易行动办公室发布霍尔木兹海峡航行安全警告",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969963616.html",
+        "summary": "当地时间1月2日，英国海上贸易行动办公室发布安全通告称，霍尔木兹海峡目前存在重大军事活动，可能引发包括船舶自动识别系统在内的导航及通信系统电子干扰（通告地图以绿色区域标示出海峡周边重点海域）。英国海上贸易行动办公室提醒海员对该区域保持高度关注、谨慎通行，并报告任何可疑活动、军事…",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T05:27:59.000Z",
+        "date": "2027-01-02",
+        "time": "13:27",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969963616.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 19.1,
+        "signals": {
+          "coverage": 0,
+          "engagement": 7.1,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 16,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-8e052959e26eac60fde4",
+        "title": "AI网络攻击席卷美国政府系统 已有五州宣布进入紧急状态",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579286",
+        "summary": "财联社1月2日电，人工智能(AI)正在成为网络安全领域的一把“双刃剑”。随着黑客利用AI工具提高攻击效率，美国多个州的政府系统接连遭到网络攻击，失业救济、社会福利及公共服务平台受到波及。当地时间周四，美国弗吉尼亚州州长阿比盖尔·斯潘伯格宣布进入紧急状态，并动员州国民警卫队协助应…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T16:34:22.000Z",
+        "date": "2027-01-02",
+        "time": "00:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579286"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 18,
+        "signals": {
+          "coverage": 0,
+          "engagement": 15,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [
+          "人工智能"
+        ],
+        "rank": 17,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-31fd5bc52f397aaa2d15",
+        "title": "布伦特原油期货暗盘涨超5%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969918077.html",
+        "summary": "布伦特原油期货暗盘涨超5%，报94.5美元/桶。消息面上，美以对伊朗境内多个目标发动袭击，伊朗称已向敌方发射导弹。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-01T23:17:19.000Z",
+        "date": "2027-01-02",
+        "time": "07:17",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969918077.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 17.3,
+        "signals": {
+          "coverage": 0,
+          "engagement": 9.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 7.5
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 18,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-ec42432bea0d8a9178cb",
+        "title": "中国援古85兆瓦光伏电站设备项目全部电站并网发电",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701023969930316.html",
+        "summary": "中国援古巴85兆瓦光伏电站设备项目全部电站实现并网发电，项目竣工仪式1月1日在距离古巴首都哈瓦那约84公里的阿特米萨省坎德拉里亚市举行。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-02T00:40:14.000Z",
+        "date": "2027-01-02",
+        "time": "08:40",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701023969930316.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 16.4,
+        "signals": {
+          "coverage": 0,
+          "engagement": 13.4,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [
+          "新能源"
+        ],
+        "rank": 19,
+        "importance": "一般"
+      },
+      {
+        "id": "topic-7cfaed883894588d2d5c",
+        "title": "国内品牌金饰克价集体上调！2027年金价还能重回巅峰吗？",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701013969883649.html",
+        "summary": "机构普遍认为，经过充分溢价出清后，2027年贵金属市场将迎来修复窗口，但复刻2025年火热行情难度较大。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-01T16:45:10.000Z",
+        "date": "2027-01-02",
+        "time": "00:45",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969883649.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 14.6,
+        "signals": {
+          "coverage": 0,
+          "engagement": 11.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "行业",
+        "sectors": [],
+        "rank": 20,
+        "importance": "一般"
+      }
+    ],
+    "asOf": "2027-01-02T07:26:37.986Z",
+    "collectedAt": "2027-01-02T07:26:37.986Z",
+    "latestPublishedAt": "2027-01-02T07:23:58.000Z",
+    "totalCandidates": 233,
+    "financeCandidates": 33,
+    "sources": [
+      {
+        "id": "cls",
+        "name": "财联社",
+        "home": "https://www.cls.cn/telegraph",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2027-01-02T07:26:37.986Z",
+        "lastSuccessAt": "2027-01-02T07:26:37.986Z",
+        "count": 16,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "eastmoney",
+        "name": "东方财富",
+        "home": "https://kuaixun.eastmoney.com/",
+        "kind": "快讯",
+        "status": "ok",
+        "checkedAt": "2027-01-02T07:26:37.986Z",
+        "lastSuccessAt": "2027-01-02T07:26:37.986Z",
+        "count": 100,
+        "message": "提取标题、可用来源摘要及原文链接"
+      },
+      {
+        "id": "wallstreet",
+        "name": "华尔街见闻",
+        "home": "https://wallstreetcn.com/live/global",
+        "kind": "快讯",
+        "status": "error",
+        "checkedAt": "2027-01-02T07:26:37.986Z",
+        "lastSuccessAt": "2026-11-24T04:41:08.064Z",
+        "count": 0,
+        "message": "fetch failed"
+      },
+      {
+        "id": "cctv",
+        "name": "央视新闻联播",
+        "home": "https://tv.cctv.com/lm/xwlb/",
+        "kind": "权威发布",
+        "status": "empty",
+        "checkedAt": "2027-01-02T07:26:37.986Z",
+        "lastSuccessAt": "2027-01-02T07:26:37.986Z",
+        "count": 0,
+        "message": "暂无带独立标题的可用条目"
+      }
+    ],
+    "ranking": {
+      "name": "全日重要度",
+      "description": "从所选北京时间日期内全部已采集的财经标题筛选前 20：跨站覆盖 35%、源内互动分位 25%、来源重点标记 25%、宏观政策及行业影响关键词 15%。不做时效衰减，早间重要消息与晚间消息使用相同口径；跨站近似去重后保留出处。算法筛选并非人工定论，也不代表全网完整覆盖。缺少的互动信号计 0。",
+      "weights": {
+        "coverage": 35,
+        "engagement": 25,
+        "emphasis": 25,
+        "impact": 15,
+        "recency": 0
+      }
+    },
+    "status": "developing",
+    "finalizedAt": null,
+    "mode": "daily",
+    "legacy": false,
+    "coverageStart": "2027-01-01T19:53:11.249Z"
+  },
+  "close": null,
+  "closeStatus": "weekend",
+  "marketOverview": {
+    "date": "2027-01-02",
+    "collectedAt": "2027-01-02T07:26:38.040Z",
+    "markets": [
+      {
+        "id": "sh",
+        "name": "上证指数",
+        "code": "000001.SH",
+        "category": "A股",
+        "value": "3,610.97",
+        "rawValue": 3610.97,
+        "previousClose": 3583.57,
+        "change": 0.76,
+        "time": "12-31 16:14:27",
+        "asOf": "2026-12-31T08:14:27.000Z",
+        "sourceLocalTime": "20261231161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000001"
+      },
+      {
+        "id": "sz",
+        "name": "深证成指",
+        "code": "399001.SZ",
+        "category": "A股",
+        "value": "10,497.77",
+        "rawValue": 10497.77,
+        "previousClose": 10324.18,
+        "change": 1.68,
+        "time": "12-31 16:14:48",
+        "asOf": "2026-12-31T08:14:48.000Z",
+        "sourceLocalTime": "20261231161448",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399001"
+      },
+      {
+        "id": "cy",
+        "name": "创业板指",
+        "code": "399006.SZ",
+        "category": "A股",
+        "value": "2,227.20",
+        "rawValue": 2227.2,
+        "previousClose": 2195.34,
+        "change": 1.45,
+        "time": "12-31 16:14:03",
+        "asOf": "2026-12-31T08:14:03.000Z",
+        "sourceLocalTime": "20261231161403",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sz399006"
+      },
+      {
+        "id": "kc",
+        "name": "科创 50",
+        "code": "000688.SH",
+        "category": "A股",
+        "value": "1,238.45",
+        "rawValue": 1238.45,
+        "previousClose": 1217.91,
+        "change": 1.69,
+        "time": "12-31 16:14:09",
+        "asOf": "2026-12-31T08:14:09.000Z",
+        "sourceLocalTime": "20261231161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000688"
+      },
+      {
+        "id": "hk",
+        "name": "恒生指数",
+        "code": "HSI · 延迟",
+        "category": "全球",
+        "value": "22,773.48",
+        "rawValue": 22773.48,
+        "previousClose": 22723.81,
+        "change": 0.22,
+        "time": "12-31 18:31:29",
+        "asOf": "2026-12-31T10:31:29.000Z",
+        "sourceLocalTime": "2026/12/31 18:31:29",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-31",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSI"
+      },
+      {
+        "id": "sp",
+        "name": "标普 500",
+        "code": "SPX",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-12-31",
+        "expectedTradeDate": "2026-12-31",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.INX",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-31",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-12-31",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "nas",
+        "name": "纳斯达克",
+        "code": "IXIC",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-12-31",
+        "expectedTradeDate": "2026-12-31",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.IXIC",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-31",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-12-31",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "hs300",
+        "name": "沪深 300",
+        "code": "000300.SH",
+        "category": "A股",
+        "value": "3,985.80",
+        "rawValue": 3985.8,
+        "previousClose": 3950.52,
+        "change": 0.89,
+        "time": "12-31 16:14:09",
+        "asOf": "2026-12-31T08:14:09.000Z",
+        "sourceLocalTime": "20261231161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000300"
+      },
+      {
+        "id": "sz50",
+        "name": "上证 50",
+        "code": "000016.SH",
+        "category": "A股",
+        "value": "2,817.38",
+        "rawValue": 2817.38,
+        "previousClose": 2794.98,
+        "change": 0.8,
+        "time": "12-31 16:14:27",
+        "asOf": "2026-12-31T08:14:27.000Z",
+        "sourceLocalTime": "20261231161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000016"
+      },
+      {
+        "id": "zz500",
+        "name": "中证 500",
+        "code": "000905.SH",
+        "category": "A股",
+        "value": "6,444.33",
+        "rawValue": 6444.33,
+        "previousClose": 6311.39,
+        "change": 2.11,
+        "time": "12-31 16:14:09",
+        "asOf": "2026-12-31T08:14:09.000Z",
+        "sourceLocalTime": "20261231161409",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000905"
+      },
+      {
+        "id": "zz1000",
+        "name": "中证 1000",
+        "code": "000852.SH",
+        "category": "A股",
+        "value": "6,007.67",
+        "rawValue": 6007.67,
+        "previousClose": 5879.39,
+        "change": 2.18,
+        "time": "12-31 16:14:27",
+        "asOf": "2026-12-31T08:14:27.000Z",
+        "sourceLocalTime": "20261231161427",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/sh000852"
+      },
+      {
+        "id": "bj50",
+        "name": "北证 50",
+        "code": "899050.BJ",
+        "category": "A股",
+        "value": "777.25",
+        "rawValue": 777.25,
+        "previousClose": 758.82,
+        "change": 2.43,
+        "time": "12-31 15:33:32",
+        "asOf": "2026-12-31T07:33:32.000Z",
+        "sourceLocalTime": "20261231153332",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": true,
+        "quoteLabel": "上一交易日参考 · 2026-12-31",
+        "group": "A股",
+        "sourceUrl": "https://gu.qq.com/bj899050"
+      },
+      {
+        "id": "hktech",
+        "name": "恒生科技",
+        "code": "HSTECH · 延迟",
+        "category": "全球",
+        "value": "3,528.55",
+        "rawValue": 3528.55,
+        "previousClose": 3525.4,
+        "change": 0.09,
+        "time": "12-31 11:59:59",
+        "asOf": "2026-12-31T03:59:59.000Z",
+        "sourceLocalTime": "2026/12/31 11:59:59",
+        "exchangeTimezone": "Asia/Shanghai",
+        "source": "腾讯财经",
+        "status": "delayed",
+        "trend": [],
+        "turnoverYuan": null,
+        "quoteDate": "2026-12-31",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-31",
+        "group": "港股",
+        "sourceUrl": "https://gu.qq.com/hkHSTECH"
+      },
+      {
+        "id": "dji",
+        "name": "道琼斯",
+        "code": "DJI",
+        "category": "全球",
+        "group": "美股",
+        "value": "—",
+        "rawValue": null,
+        "change": null,
+        "asOf": null,
+        "quoteDate": "2026-12-31",
+        "expectedTradeDate": "2026-12-31",
+        "overnight": true,
+        "status": "unavailable",
+        "frequency": "daily-close",
+        "time": "隔夜收盘待确认",
+        "source": "腾讯财经日 K",
+        "sourceUrl": "https://gu.qq.com/us.DJI",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-31",
+        "exchangeTimezone": "America/New_York",
+        "exchangeQuoteDate": "2026-12-31",
+        "exchangeQuoteTime": null,
+        "sessionLabel": "隔夜收盘待确认"
+      },
+      {
+        "id": "oil",
+        "name": "布伦特原油",
+        "code": "USD / 桶 · 期货",
+        "category": "商品汇率",
+        "value": "90.17",
+        "rawValue": 90.17,
+        "change": 6.93,
+        "time": "03:59:59",
+        "asOf": "2026-12-31T19:59:59.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2027-01-01",
+        "reference": false,
+        "quoteLabel": "报价 · 2027-01-01",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_OIL"
+      },
+      {
+        "id": "gold",
+        "name": "纽约黄金",
+        "code": "USD / 盎司 · 期货",
+        "category": "商品汇率",
+        "value": "3,590.27",
+        "rawValue": 3590.27,
+        "change": 1.6,
+        "time": "05:59:58",
+        "asOf": "2026-12-31T21:59:58.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2027-01-01",
+        "reference": false,
+        "quoteLabel": "报价 · 2027-01-01",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_GC"
+      },
+      {
+        "id": "copper",
+        "name": "LME 铜",
+        "code": "USD / 吨",
+        "category": "商品汇率",
+        "value": "12,455.92",
+        "rawValue": 12455.92,
+        "change": -0.2,
+        "time": "02:59:43",
+        "asOf": "2026-12-31T18:59:43.000Z",
+        "source": "腾讯财经",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2027-01-01",
+        "reference": false,
+        "quoteLabel": "报价 · 2027-01-01",
+        "group": "商品",
+        "sourceUrl": "https://gu.qq.com/hf_CAD"
+      },
+      {
+        "id": "nk",
+        "name": "日经 225",
+        "code": "N225",
+        "category": "全球",
+        "value": "61,060.46",
+        "change": 0.5,
+        "time": "14:30:00",
+        "asOf": "2026-12-30T06:30:00.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2026-12-30",
+        "reference": false,
+        "quoteLabel": "报价 · 2026-12-30",
+        "group": "亚太",
+        "sourceUrl": "https://quote.eastmoney.com/gb/zsN225.html"
+      },
+      {
+        "id": "fx",
+        "name": "美元 / 离岸人民币",
+        "code": "USD / CNH",
+        "category": "商品汇率",
+        "value": "6.6681",
+        "change": 0,
+        "time": "05:58:59",
+        "asOf": "2027-01-01T21:58:59.000Z",
+        "source": "东方财富",
+        "status": "quoted",
+        "trend": [],
+        "quoteDate": "2027-01-02",
+        "reference": false,
+        "quoteLabel": "报价 · 2027-01-02",
+        "group": "汇率",
+        "sourceUrl": "https://quote.eastmoney.com/forex/USDCNH.html"
+      },
+      {
+        "id": "bond",
+        "name": "中国 10Y 国债",
+        "code": "到期收益率 · 日度",
+        "category": "商品汇率",
+        "value": "1.5641%",
+        "rawValue": 1.5641,
+        "change": 0.0052,
+        "time": "12-31 · 日度",
+        "asOf": null,
+        "quoteDate": "2026-12-31",
+        "frequency": "daily",
+        "source": "东方财富",
+        "status": "daily",
+        "trend": [],
+        "reference": false,
+        "quoteLabel": "日度 · 2026-12-31",
+        "group": "利率",
+        "sourceUrl": "https://data.eastmoney.com/cjsj/zmgzsyl.html"
+      }
+    ],
+    "sources": [
+      {
+        "id": "quotes",
+        "name": "腾讯财经",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "trends",
+        "name": "腾讯财经分钟线",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "extra",
+        "name": "东方财富跨市场",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "intraday",
+        "name": "东方财富分时",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "candles",
+        "name": "东方财富日 K",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "sectors",
+        "name": "东方财富板块",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "up",
+        "name": "东方财富涨停池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "down",
+        "name": "东方财富跌停池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "broken",
+        "name": "东方财富炸板池",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "当日涨跌停数据暂无"
+      },
+      {
+        "id": "bond",
+        "name": "东方财富国债收益率",
+        "status": "ok",
+        "lastSuccessAt": "2027-01-02T07:26:38.040Z"
+      },
+      {
+        "id": "breadth",
+        "name": "东方财富全 A 股情绪",
+        "status": "error",
+        "lastSuccessAt": null,
+        "message": "有效当日报价不足，未计算情绪指标"
+      },
+      {
+        "id": "overnight",
+        "name": "腾讯财经 · 隔夜日 K 收盘",
+        "status": "waiting",
+        "lastSuccessAt": null
+      }
+    ],
+    "overnight": {
+      "policy": "previous-us-session-close",
+      "aShareDate": "2027-01-02",
+      "usTradeDate": "2026-12-31",
+      "status": "waiting",
+      "lockedAt": null
+    },
+    "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
+  },
+  "closeMessage": "周末无 A 股收盘记录",
+  "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
+}

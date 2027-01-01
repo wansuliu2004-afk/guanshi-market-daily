@@ -2,52 +2,15 @@
   "version": 4,
   "date": "2027-01-01",
   "cutoffAt": "2027-01-01T16:00:00.000Z",
-  "dayEndCompletedAt": null,
+  "dayEndCompletedAt": "2027-01-01T19:53:16.504Z",
   "createdAt": "2026-12-31T18:12:39.731Z",
-  "updatedAt": "2027-01-01T12:14:25.126Z",
-  "finalizedAt": null,
-  "status": "developing",
+  "updatedAt": "2027-01-01T19:53:16.545Z",
+  "finalizedAt": "2027-01-01T19:53:16.545Z",
+  "status": "final",
   "news": {
     "date": "2027-01-01",
     "cutoffAt": "2027-01-01T16:00:00.000Z",
     "items": [
-      {
-        "id": "topic-a8fa714cf0f048a0a9e7",
-        "title": "泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
-        "source": "财联社",
-        "sourceId": "cls",
-        "sourceUrl": "https://www.cls.cn/detail/2579229",
-        "summary": "财联社1月1日电，泰国自2027年1月1日起对进口电动汽车实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。特斯拉成为首批调整售价的汽车品牌之一。2027年1月1日，特斯拉泰国上调Model 3和Model Y共7款车型的售价，新订单售…",
-        "summarySource": "财联社",
-        "publishedAt": "2027-01-01T08:34:54.000Z",
-        "date": "2027-01-01",
-        "time": "16:34",
-        "relatedSources": [
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2579229"
-          },
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202701013969849797.html"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 50.9,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 21.4,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 12
-        },
-        "category": "行业",
-        "sectors": [
-          "食品饮料"
-        ],
-        "rank": 1,
-        "importance": "重磅"
-      },
       {
         "id": "topic-f2b6deeece11dd5757bc",
         "title": "美联储1月加息25个基点的概率为87.3%",
@@ -70,16 +33,53 @@
           }
         ],
         "sourceCount": 2,
-        "score": 50.2,
+        "score": 50.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.7,
+          "engagement": 18,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "海外",
         "sectors": [],
+        "rank": 1,
+        "importance": "重磅"
+      },
+      {
+        "id": "topic-a8fa714cf0f048a0a9e7",
+        "title": "泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579229",
+        "summary": "财联社1月1日电，泰国自2027年1月1日起对进口电动汽车实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。特斯拉成为首批调整售价的汽车品牌之一。2027年1月1日，特斯拉泰国上调Model 3和Model Y共7款车型的售价，新订单售…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T08:34:54.000Z",
+        "date": "2027-01-01",
+        "time": "16:34",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579229"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969849797.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 49,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 19.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 12
+        },
+        "category": "行业",
+        "sectors": [
+          "食品饮料"
+        ],
         "rank": 2,
         "importance": "重磅"
       },
@@ -105,10 +105,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 48.2,
+        "score": 45.8,
         "signals": {
           "coverage": 17.5,
-          "engagement": 23.2,
+          "engagement": 20.8,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -119,6 +119,78 @@
         ],
         "rank": 3,
         "importance": "重磅"
+      },
+      {
+        "id": "topic-1de9f4f37882d04ec1cb",
+        "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579272",
+        "summary": "财联社1月1日电，沃尔沃汽车韩国公司1月1日表示，在其中一个计算机系统遭到黑客攻击后，公司正在调查客户个人信息可能泄露一事。该公司在发给客户的通知中称，此次泄露事件疑似发生于周三，当时一个经销商管理系统遭到了未经授权方入侵。据悉，受影响的个人信息包括姓名、电子邮箱地址、电话号码…",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T12:21:02.000Z",
+        "date": "2027-01-01",
+        "time": "20:21",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579272"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969879068.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 44.1,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 23.6,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 4,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-21b76354c97a0b895e04",
+        "title": "安全事件发生后 币安钱包暂停加密货币中继服务",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579273",
+        "summary": "财联社1月1日电，币安钱包1月1日表示，在发生一起安全事件后，已暂停由第三方“Relay Protocol”所提供的服务。该安全事件导致Relay停止了所有受支持区块链上的运营。",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T12:36:55.000Z",
+        "date": "2027-01-01",
+        "time": "20:36",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579273"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969881257.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 42.7,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 22.2,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 5,
+        "importance": "关注"
       },
       {
         "id": "topic-7fd532fc6f52ee6c46ef",
@@ -142,17 +214,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 43,
+        "score": 42.6,
         "signals": {
           "coverage": 17.5,
-          "engagement": 1.8,
+          "engagement": 1.4,
           "recency": 0,
           "emphasis": 16.3,
           "impact": 7.5
         },
         "category": "海外",
         "sectors": [],
-        "rank": 4,
+        "rank": 6,
         "importance": "关注"
       },
       {
@@ -177,10 +249,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.4,
+        "score": 38.7,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.9,
+          "engagement": 18.2,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
@@ -189,7 +261,106 @@
         "sectors": [
           "传媒"
         ],
-        "rank": 5,
+        "rank": 7,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-2dc730ac73c7323eebe4",
+        "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://forex.eastmoney.com/a/202701013969805573.html",
+        "summary": "在刚刚过去的2026年最后一个交易日，随着中东地缘局势再度引爆油价，利率期货交易员大幅上调了对美联储进一步收紧货币政策的押注——市场眼下普遍预计，美联储决策者将在2027年上半年加快抗击通胀的步伐，年中前极有可能累计加息三次，每次25个基点。",
+        "summarySource": "东方财富",
+        "publishedAt": "2027-01-01T00:10:01.000Z",
+        "date": "2027-01-01",
+        "time": "08:10",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://forex.eastmoney.com/a/202701013969805573.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 38.5,
+        "signals": {
+          "coverage": 0,
+          "engagement": 23.5,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 8,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-1b88289931d2d42b3cfb",
+        "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
+        "source": "财联社",
+        "sourceId": "cls",
+        "sourceUrl": "https://www.cls.cn/detail/2579279",
+        "summary": "财联社1月1日电，美军中央司令部2026年12月31日通报，美方过去2个月内查获一批关联伊朗中央银行的加密货币资产，价值1.25亿美元。加上2026年10月通报的一批，美国政府过去一年扣押的“关联伊朗”加密货币资产累计达4.75亿美元。",
+        "summarySource": "财联社",
+        "publishedAt": "2027-01-01T13:33:13.000Z",
+        "date": "2027-01-01",
+        "time": "21:33",
+        "relatedSources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2579279"
+          },
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969885324.html"
+          }
+        ],
+        "sourceCount": 2,
+        "score": 38.3,
+        "signals": {
+          "coverage": 17.5,
+          "engagement": 17.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 3
+        },
+        "category": "宏观",
+        "sectors": [
+          "银行"
+        ],
+        "rank": 9,
+        "importance": "关注"
+      },
+      {
+        "id": "topic-f241fab05bcc8db50122",
+        "title": "美国总统特朗普将加拿大汽车关税设定为35%",
+        "source": "东方财富",
+        "sourceId": "eastmoney",
+        "sourceUrl": "https://finance.eastmoney.com/a/202701013969615378.html",
+        "summary": "美国总统特朗普表示，他计划将加拿大制造的汽车和汽车零部件关税提高至35%。这一消息是在华盛顿时间周四下午发布的一份总统公告中宣布的，该公告随后被从白宫网站上撤下。白宫之后发布了一份内容类似的情况说明文件。",
+        "summarySource": "东方财富",
+        "publishedAt": "2026-12-31T21:21:20.000Z",
+        "date": "2027-01-01",
+        "time": "05:21",
+        "relatedSources": [
+          {
+            "name": "东方财富",
+            "url": "https://finance.eastmoney.com/a/202701013969615378.html"
+          }
+        ],
+        "sourceCount": 1,
+        "score": 37.8,
+        "signals": {
+          "coverage": 0,
+          "engagement": 22.8,
+          "recency": 0,
+          "emphasis": 0,
+          "impact": 15
+        },
+        "category": "海外",
+        "sectors": [],
+        "rank": 10,
         "importance": "关注"
       },
       {
@@ -214,80 +385,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 38.4,
+        "score": 34.4,
         "signals": {
           "coverage": 17.5,
-          "engagement": 17.9,
+          "engagement": 13.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 6,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-2dc730ac73c7323eebe4",
-        "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://forex.eastmoney.com/a/202701013969805573.html",
-        "summary": "在刚刚过去的2026年最后一个交易日，随着中东地缘局势再度引爆油价，利率期货交易员大幅上调了对美联储进一步收紧货币政策的押注——市场眼下普遍预计，美联储决策者将在2027年上半年加快抗击通胀的步伐，年中前极有可能累计加息三次，每次25个基点。",
-        "summarySource": "东方财富",
-        "publishedAt": "2027-01-01T00:10:01.000Z",
-        "date": "2027-01-01",
-        "time": "08:10",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://forex.eastmoney.com/a/202701013969805573.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 38.3,
-        "signals": {
-          "coverage": 0,
-          "engagement": 23.3,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 7,
-        "importance": "关注"
-      },
-      {
-        "id": "topic-f241fab05bcc8db50122",
-        "title": "美国总统特朗普将加拿大汽车关税设定为35%",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202701013969615378.html",
-        "summary": "美国总统特朗普表示，他计划将加拿大制造的汽车和汽车零部件关税提高至35%。这一消息是在华盛顿时间周四下午发布的一份总统公告中宣布的，该公告随后被从白宫网站上撤下。白宫之后发布了一份内容类似的情况说明文件。",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T21:21:20.000Z",
-        "date": "2027-01-01",
-        "time": "05:21",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202701013969615378.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 37.6,
-        "signals": {
-          "coverage": 0,
-          "engagement": 22.6,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 15
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 8,
-        "importance": "关注"
+        "rank": 11,
+        "importance": "一般"
       },
       {
         "id": "topic-fbd51842e14e5d226930",
@@ -311,18 +420,18 @@
           }
         ],
         "sourceCount": 2,
-        "score": 36.6,
+        "score": 33,
         "signals": {
           "coverage": 17.5,
-          "engagement": 16.1,
+          "engagement": 12.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 9,
-        "importance": "关注"
+        "rank": 12,
+        "importance": "一般"
       },
       {
         "id": "topic-0ba3860e0262e8129f18",
@@ -346,10 +455,10 @@
           }
         ],
         "sourceCount": 2,
-        "score": 34.2,
+        "score": 32.9,
         "signals": {
           "coverage": 17.5,
-          "engagement": 9.2,
+          "engagement": 7.9,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -358,8 +467,8 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 10,
-        "importance": "关注"
+        "rank": 13,
+        "importance": "一般"
       },
       {
         "id": "topic-5e09160e92d18100e0ff",
@@ -379,10 +488,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.3,
+        "score": 32.4,
         "signals": {
           "coverage": 0,
-          "engagement": 20.3,
+          "engagement": 20.4,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -391,7 +500,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 11,
+        "rank": 14,
         "importance": "一般"
       },
       {
@@ -412,17 +521,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 32.2,
+        "score": 32.3,
         "signals": {
           "coverage": 0,
-          "engagement": 17.2,
+          "engagement": 17.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 15
         },
         "category": "行业",
         "sectors": [],
-        "rank": 12,
+        "rank": 15,
         "importance": "一般"
       },
       {
@@ -447,17 +556,17 @@
           }
         ],
         "sourceCount": 2,
-        "score": 31.8,
+        "score": 31.5,
         "signals": {
           "coverage": 17.5,
-          "engagement": 11.3,
+          "engagement": 11,
           "recency": 0,
           "emphasis": 0,
           "impact": 3
         },
         "category": "行业",
         "sectors": [],
-        "rank": 13,
+        "rank": 16,
         "importance": "一般"
       },
       {
@@ -478,10 +587,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 31.3,
+        "score": 31.5,
         "signals": {
           "coverage": 0,
-          "engagement": 19.3,
+          "engagement": 19.5,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
@@ -490,7 +599,7 @@
         "sectors": [
           "人工智能"
         ],
-        "rank": 14,
+        "rank": 17,
         "importance": "一般"
       },
       {
@@ -511,10 +620,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 30.4,
+        "score": 30.5,
         "signals": {
           "coverage": 0,
-          "engagement": 22.9,
+          "engagement": 23,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -523,42 +632,7 @@
         "sectors": [
           "半导体"
         ],
-        "rank": 15,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-f757b36a54fc6e031729",
-        "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202701013969618577.html",
-        "summary": "美国电力公司Xcel Energy本月与一家超大规模计算服务商签署了为期20年的供电协议，将为其AI数据中心供电，涉及约80亿美元的新增资本投资。该项目将配套新增约4.4吉瓦（440万千瓦）发电能力，其中约3吉瓦来自Xcel Energy自有发电设施，其余约1.4吉瓦将通过与其…",
-        "summarySource": "东方财富",
-        "publishedAt": "2026-12-31T21:44:18.000Z",
-        "date": "2027-01-01",
-        "time": "05:44",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202701013969618577.html"
-          },
-          {
-            "name": "财联社",
-            "url": "https://www.cls.cn/detail/2579086"
-          }
-        ],
-        "sourceCount": 2,
-        "score": 29.7,
-        "signals": {
-          "coverage": 17.5,
-          "engagement": 9.2,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "海外",
-        "sectors": [],
-        "rank": 16,
+        "rank": 18,
         "importance": "一般"
       },
       {
@@ -579,17 +653,17 @@
           }
         ],
         "sourceCount": 1,
-        "score": 29.2,
+        "score": 29.3,
         "signals": {
           "coverage": 0,
-          "engagement": 17.2,
+          "engagement": 17.3,
           "recency": 0,
           "emphasis": 0,
           "impact": 12
         },
         "category": "行业",
         "sectors": [],
-        "rank": 17,
+        "rank": 19,
         "importance": "一般"
       },
       {
@@ -610,10 +684,10 @@
           }
         ],
         "sourceCount": 1,
-        "score": 29,
+        "score": 28.6,
         "signals": {
           "coverage": 0,
-          "engagement": 21.5,
+          "engagement": 21.1,
           "recency": 0,
           "emphasis": 0,
           "impact": 7.5
@@ -623,79 +697,15 @@
           "半导体",
           "食品饮料"
         ],
-        "rank": 18,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-e5b25ec9fb3c691d4c78",
-        "title": "极狐、享界齐发力，北汽新能源年销27.76万辆创新高",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202701013969837085.html",
-        "summary": "北汽新能源2026年全年销量277610辆，创历史新高，同比增长32.46%，增速高于乘用车大盘50个百分点，连续三年保持大幅增长。",
-        "summarySource": "东方财富",
-        "publishedAt": "2027-01-01T06:28:24.000Z",
-        "date": "2027-01-01",
-        "time": "14:28",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202701013969837085.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 28.7,
-        "signals": {
-          "coverage": 0,
-          "engagement": 21.2,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 7.5
-        },
-        "category": "行业",
-        "sectors": [
-          "新能源"
-        ],
-        "rank": 19,
-        "importance": "一般"
-      },
-      {
-        "id": "topic-0f1c9f940dd4a16fe4d1",
-        "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
-        "source": "东方财富",
-        "sourceId": "eastmoney",
-        "sourceUrl": "https://finance.eastmoney.com/a/202701013969826494.html",
-        "summary": "中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。",
-        "summarySource": "东方财富",
-        "publishedAt": "2027-01-01T04:00:58.000Z",
-        "date": "2027-01-01",
-        "time": "12:00",
-        "relatedSources": [
-          {
-            "name": "东方财富",
-            "url": "https://finance.eastmoney.com/a/202701013969826494.html"
-          }
-        ],
-        "sourceCount": 1,
-        "score": 27.8,
-        "signals": {
-          "coverage": 0,
-          "engagement": 24.8,
-          "recency": 0,
-          "emphasis": 0,
-          "impact": 3
-        },
-        "category": "行业",
-        "sectors": [],
         "rank": 20,
         "importance": "一般"
       }
     ],
-    "asOf": "2027-01-01T12:14:10.716Z",
-    "collectedAt": "2027-01-01T12:14:10.716Z",
-    "latestPublishedAt": "2027-01-01T12:11:40.000Z",
-    "totalCandidates": 282,
-    "financeCandidates": 120,
+    "asOf": "2027-01-01T19:53:10.309Z",
+    "collectedAt": "2027-01-01T19:53:10.309Z",
+    "latestPublishedAt": "2027-01-01T15:50:41.000Z",
+    "totalCandidates": 304,
+    "financeCandidates": 132,
     "sources": [
       {
         "id": "cls",
@@ -703,9 +713,9 @@
         "home": "https://www.cls.cn/telegraph",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2027-01-01T12:14:10.716Z",
-        "lastSuccessAt": "2027-01-01T12:14:10.716Z",
-        "count": 11,
+        "checkedAt": "2027-01-01T19:53:10.309Z",
+        "lastSuccessAt": "2027-01-01T19:53:10.309Z",
+        "count": 15,
         "message": "提取标题、可用来源摘要及原文链接"
       },
       {
@@ -714,8 +724,8 @@
         "home": "https://kuaixun.eastmoney.com/",
         "kind": "快讯",
         "status": "ok",
-        "checkedAt": "2027-01-01T12:14:10.716Z",
-        "lastSuccessAt": "2027-01-01T12:14:10.716Z",
+        "checkedAt": "2027-01-01T19:53:10.309Z",
+        "lastSuccessAt": "2027-01-01T19:53:10.309Z",
         "count": 100,
         "message": "提取标题、可用来源摘要及原文链接"
       },
@@ -725,7 +735,7 @@
         "home": "https://wallstreetcn.com/live/global",
         "kind": "快讯",
         "status": "error",
-        "checkedAt": "2027-01-01T12:14:10.716Z",
+        "checkedAt": "2027-01-01T19:53:10.309Z",
         "lastSuccessAt": "2026-11-24T04:41:08.064Z",
         "count": 0,
         "message": "fetch failed"
@@ -736,8 +746,8 @@
         "home": "https://tv.cctv.com/lm/xwlb/",
         "kind": "权威发布",
         "status": "empty",
-        "checkedAt": "2027-01-01T12:14:10.716Z",
-        "lastSuccessAt": "2027-01-01T12:14:10.716Z",
+        "checkedAt": "2027-01-01T19:53:10.309Z",
+        "lastSuccessAt": "2027-01-01T19:53:10.309Z",
         "count": 0,
         "message": "暂无带独立标题的可用条目"
       }
@@ -753,14 +763,14 @@
         "recency": 0
       }
     },
-    "status": "developing",
-    "finalizedAt": null,
+    "status": "final",
+    "finalizedAt": "2027-01-01T19:53:16.545Z",
     "mode": "daily",
     "legacy": false,
     "coverageStart": "2026-12-31T18:12:37.001Z"
   },
   "close": null,
-  "closeStatus": "awaiting-close",
+  "closeStatus": "unavailable",
   "marketOverview": {
     "date": "2027-01-01",
     "collectedAt": "2027-01-01T12:14:10.761Z",
@@ -1306,6 +1316,6 @@
     },
     "scope": "以 A 股日期为主键：美股固定绑定此前最近已完成交易日的日 K 收盘，保存后不改写；其他市场保留各自来源日期与时间。"
   },
-  "closeMessage": "等待四个 A 股指数收盘报价、15:00 分时及当日日 K 到齐",
+  "closeMessage": "未保存到可核对的当日收盘数据，不使用其他日期替代",
   "scope": "全日统计截至北京时间当日24:00，跨日补采后固定新闻榜单；A 股收盘盘面独立锁定，美股固定绑定此前最近已完成交易日收盘，其他市场标注各自来源日期与时间。"
 }
